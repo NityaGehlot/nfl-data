@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:50:22Z",
+  "generated_at": "2026-11-29T00:01:21Z",
   "season": 2026,
   "week": 12,
   "season_type": "regular",
@@ -907,47 +907,6 @@
       ]
     },
     {
-      "player_id": "10226",
-      "gsis_id": null,
-      "full_name": "Andrei Iosivas",
-      "team": "CIN",
-      "position": "WR",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Thumb",
-      "status_note": null,
-      "notes": "Surgery",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-11-24",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-25",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-26",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-27",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-28",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
       "player_id": "11592",
       "gsis_id": null,
       "full_name": "Erick All Jr.",
@@ -1000,47 +959,6 @@
       "injury": "Pectoral",
       "status_note": null,
       "notes": "Strain",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-11-24",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-25",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-26",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-27",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-11-28",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
-      "player_id": "12472",
-      "gsis_id": null,
-      "full_name": "Raheim Sanders",
-      "team": "CLE",
-      "position": "RB",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Hip",
-      "status_note": null,
-      "notes": null,
       "injury_start_date": null,
       "history": [
         {
@@ -2260,6 +2178,50 @@
       ]
     },
     {
+      "player_id": "10214",
+      "gsis_id": null,
+      "full_name": "Davis Allen",
+      "team": "LAR",
+      "position": "TE",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Ankle",
+      "status_note": null,
+      "notes": "Sprain",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Rams TE Davis Allen headed to IR with high-ankle sprain",
+        "source": "Yahoo Sports",
+        "published": "2026-11-28",
+        "impact": "negative",
+        "summary": "Davis Allen is dealing with an injury (ankle) that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzNMTktoUGlYYzRHSUJINWw1LXJyMmFVTW92UzdMNE95TVZEcmRYLXJpN0M3c1dFY3hYbnBrR0NtU3BBcjQ2RUMyVDQtSmQ2R05fYW0zQ283alNuWmtCal96Um5leTFSQTVQYU9uaDBkWGJwRzFRZnVMQXhBVWI0azlDMU1RQQ?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-11-25",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-11-26",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-11-27",
+          "day": "Fri",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-11-28",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
       "player_id": "13315",
       "gsis_id": null,
       "full_name": "Dean Connors",
@@ -2665,6 +2627,61 @@
         {
           "date": "2026-11-28",
           "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
+      "player_id": "5859",
+      "gsis_id": "00-0035676",
+      "full_name": "A.J. Brown",
+      "team": "NE",
+      "position": "WR",
+      "status": "IR",
+      "game_status": "OUT",
+      "practice_status": "DNP",
+      "injury": "Hamstring",
+      "status_note": "From this week's official injury report.",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Patriots' A.J. Brown Injury Leaves Tommy DeVito in Difficult Position",
+        "source": "Yahoo Sports",
+        "published": "2026-11-28",
+        "impact": "slightly_negative",
+        "summary": "A.J. Brown has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUE1WVFhTDJHdTNia3dTc202SHg1YlU0WmpzMzQ2Vk95SHJqZE9fdm9BVlhzam1ibTBRQ1BBUmY0OGRoQm11MTI3bW5fai1SajJhY3FZendybk91TDNIbFRhamhHejRvWkZmeXhGMlI2UmFuT2p6bnFvN2psVGpsVXVlVEtvaWV0TGNV?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-11-24",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-11-25",
+          "day": "Wed",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-11-26",
+          "day": "Thu",
+          "practice_status": "DNP",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-11-27",
+          "day": "Fri",
+          "practice_status": "DNP",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-11-28",
+          "day": "Sat",
+          "practice_status": "DNP",
+          "game_status": "OUT",
           "status": "IR"
         }
       ]
@@ -5416,50 +5433,6 @@
       ]
     },
     {
-      "player_id": "10214",
-      "gsis_id": null,
-      "full_name": "Davis Allen",
-      "team": "LAR",
-      "position": "TE",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Ankle",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": "Sprain",
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Rams TE Davis Allen headed to IR with high-ankle sprain",
-        "source": "Yahoo Sports",
-        "published": "2026-11-28",
-        "impact": "negative",
-        "summary": "Davis Allen is dealing with an injury (ankle) that could keep him out. Check his status before lineups lock.",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzNMTktoUGlYYzRHSUJINWw1LXJyMmFVTW92UzdMNE95TVZEcmRYLXJpN0M3c1dFY3hYbnBrR0NtU3BBcjQ2RUMyVDQtSmQ2R05fYW0zQ283alNuWmtCal96Um5leTFSQTVQYU9uaDBkWGJwRzFRZnVMQXhBVWI0azlDMU1RQQ?oc=5"
-      },
-      "history": [
-        {
-          "date": "2026-11-25",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-11-26",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-11-27",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-11-28",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "13275",
       "gsis_id": null,
       "full_name": "Ty Simpson",
@@ -5671,61 +5644,6 @@
         {
           "date": "2026-11-28",
           "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
-      "player_id": "5859",
-      "gsis_id": "00-0035676",
-      "full_name": "A.J. Brown",
-      "team": "NE",
-      "position": "WR",
-      "status": "OUT",
-      "game_status": "OUT",
-      "practice_status": "DNP",
-      "injury": "Hamstring",
-      "status_note": "From this week's official injury report.",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Patriots' A.J. Brown Injury Leaves Tommy DeVito in Difficult Position",
-        "source": "Yahoo Sports",
-        "published": "2026-11-28",
-        "impact": "slightly_negative",
-        "summary": "A.J. Brown has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUE1WVFhTDJHdTNia3dTc202SHg1YlU0WmpzMzQ2Vk95SHJqZE9fdm9BVlhzam1ibTBRQ1BBUmY0OGRoQm11MTI3bW5fai1SajJhY3FZendybk91TDNIbFRhamhHejRvWkZmeXhGMlI2UmFuT2p6bnFvN2psVGpsVXVlVEtvaWV0TGNV?oc=5"
-      },
-      "history": [
-        {
-          "date": "2026-11-24",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-11-25",
-          "day": "Wed",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "DOUBTFUL"
-        },
-        {
-          "date": "2026-11-26",
-          "day": "Thu",
-          "practice_status": "DNP",
-          "status": "DOUBTFUL"
-        },
-        {
-          "date": "2026-11-27",
-          "day": "Fri",
-          "practice_status": "DNP",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-11-28",
-          "day": "Sat",
-          "practice_status": "DNP",
-          "game_status": "OUT",
           "status": "OUT"
         }
       ]
@@ -6380,6 +6298,47 @@
           "date": "2026-11-27",
           "day": "Fri",
           "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-11-28",
+          "day": "Sat",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "10226",
+      "gsis_id": null,
+      "full_name": "Andrei Iosivas",
+      "team": "CIN",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Thumb",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Surgery",
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-11-24",
+          "day": "Tue",
+          "status": "IR"
+        },
+        {
+          "date": "2026-11-25",
+          "day": "Wed",
+          "status": "IR"
+        },
+        {
+          "date": "2026-11-26",
+          "day": "Thu",
+          "status": "IR"
+        },
+        {
+          "date": "2026-11-27",
+          "day": "Fri",
+          "status": "IR"
         },
         {
           "date": "2026-11-28",
