@@ -3587,12 +3587,22 @@
       "date": "2026-11-24",
       "day": "Tue",
       "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
     }
   ],
   "13306": [
     {
       "date": "2026-11-24",
       "day": "Tue",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
       "status": "OUT"
     }
   ],
@@ -4077,7 +4087,7 @@
     {
       "date": "2026-11-29",
       "day": "Sun",
-      "status": "DOUBTFUL"
+      "status": "OUT"
     }
   ],
   "12670": [
@@ -4150,13 +4160,18 @@
     {
       "date": "2026-11-29",
       "day": "Sun",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "12541": [
     {
       "date": "2026-11-24",
       "day": "Tue",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
       "status": "OUT"
     }
   ],
@@ -4645,6 +4660,11 @@
       "date": "2026-11-24",
       "day": "Tue",
       "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
     }
   ],
   "13047": [
@@ -4750,12 +4770,22 @@
       "date": "2026-11-24",
       "day": "Tue",
       "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
     }
   ],
   "13418": [
     {
       "date": "2026-11-24",
       "day": "Tue",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
       "status": "OUT"
     }
   ],
@@ -5360,7 +5390,7 @@
     {
       "date": "2026-11-29",
       "day": "Sun",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "7757": [
@@ -5624,6 +5654,11 @@
       "day": "Thu",
       "practice_status": "LP",
       "practice_source": "news",
+      "status": "QUESTIONABLE"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
       "status": "QUESTIONABLE"
     }
   ],
@@ -5913,6 +5948,11 @@
       "date": "2026-11-27",
       "day": "Fri",
       "status": "QUESTIONABLE"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
     }
   ],
   "9488": [
@@ -6090,6 +6130,11 @@
       "day": "Fri",
       "practice_status": "LP",
       "practice_source": "news",
+      "status": "QUESTIONABLE"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
       "status": "QUESTIONABLE"
     }
   ],
@@ -6551,6 +6596,104 @@
       "date": "2026-11-29",
       "day": "Sun",
       "status": "OUT"
+    }
+  ],
+  "13428": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "8122": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "9480": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "10234": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "11610": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "11650": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "6770": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "11647": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "12495": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "4177": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "12545": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "12481": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "9753": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "13301": [
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "status": "QUESTIONABLE"
     }
   ]
 }
