@@ -850,7 +850,7 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "12486": [
@@ -1048,6 +1048,8 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "OUT"
     }
   ],
@@ -1083,7 +1085,7 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "3161": [
@@ -1237,8 +1239,6 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
-      "practice_status": "FP",
-      "practice_source": "news",
       "status": "OUT"
     }
   ],
@@ -1330,6 +1330,8 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -1358,7 +1360,7 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "12481": [
@@ -1421,7 +1423,16 @@
     {
       "date": "2026-12-01",
       "day": "Tue",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
+    }
+  ],
+  "5854": [
+    {
+      "date": "2026-12-01",
+      "day": "Tue",
+      "status": "IR"
     }
   ]
 }
