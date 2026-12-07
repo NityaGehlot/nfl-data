@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:59:54Z",
+  "generated_at": "2026-12-07T23:18:46Z",
   "season": 2026,
   "week": 13,
   "season_type": "regular",
@@ -5635,7 +5635,7 @@
       "latest_news": {
         "title": "Jahan Dotson Ruled out again",
         "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-04",
+        "published": "2026-12-05",
         "impact": "negative",
         "summary": "Jahan Dotson is dealing with an injury that could keep him out. Check his status before lineups lock.",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObk56eTlaeVdad0d0WFRJZmJjVFNwdk9vdDVYd0d6T3IwTGhlS1l6cDFOeExZeVRsSVMyOWxzcENQME9BUEF3b1FIaWtsWFFneXNZcUtqQ2hSdWp3MjZKMXRnYTVLOUlNWTR3RnYwWUhyZmVtbXBNZ2NCcHpySWFrS0U4RkZYdw?oc=5"
@@ -5837,14 +5837,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason",
-        "source": "ESPN",
-        "published": "2026-12-07",
-        "impact": "slightly_negative",
-        "summary": "Keon Coleman has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
-      },
       "history": [
         {
           "date": "2026-12-06",
@@ -6005,19 +5997,21 @@
       "position": "WR",
       "status": "OUT",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Hamstring",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Final Week 13 injury status of Bengals’ Tee Higgins vs. Browns after Zac Taylor tease",
-        "source": "Yahoo Sports",
-        "published": "2026-12-06",
+        "title": "Rapoport: Bengals WR Tee Higgins (hamstring) did not practice Wednesday | 'GMFB'",
+        "source": "NFL.com",
+        "published": "2026-12-07",
         "impact": "slightly_negative",
-        "summary": "Tee Higgins has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQk1BYlJTX0ptZXFSUHhtaHVLcjJGSnVwT054VF9QMlNwbTBya213MFNfMDBfaUYwSHJKWDd2bEE2T0gyZDhkcG9xbW9LRTdzX3RtWks0RjYwd3BEWVE0cFh4Q3hCY2E4anBDYldTeEFTWVE4bDBUdDB0NXN6XzBFQkU4OVBDN00?oc=5"
+        "summary": "Tee Higgins wasn't practicing (hamstring). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmhZYkpkWXEyQlNuTng0ZlRoRHZOLVlFYXF3SlhXdEtnRDUxTFQ2QllKU0RySXV3ZmkwLXVIT2h1b0FMMUFDTjk0ZjdCM3ZSV3hNVUptQmFNWXozSWtXWWg4U0hJamVXVjVGTjRQMGdWbzg1THl0MV9sUUZyY290NndkcXprUWFkTVVnUjZ1TkJManRObEZDWFpXYlcyVWw3aGc?oc=5",
+        "practice": "DNP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-01",
@@ -6054,6 +6048,8 @@
         {
           "date": "2026-12-07",
           "day": "Mon",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "OUT"
         }
       ]
@@ -7427,6 +7423,32 @@
       ]
     },
     {
+      "player_id": "13429",
+      "gsis_id": null,
+      "full_name": "Seydou Traore",
+      "team": "MIA",
+      "position": "TE",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Calf",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-06",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-07",
+          "day": "Mon",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "3161",
       "gsis_id": "00-0032950",
       "full_name": "Carson Wentz",
@@ -8158,11 +8180,11 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Steelers RB Rico Dowdle ruled out with concussion vs. Texans",
+        "title": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
         "source": "ESPN",
         "published": "2026-12-07",
-        "impact": "negative",
-        "summary": "Serious injury news for Rico Dowdle (concussion). Expect him to miss significant time.",
+        "impact": "slightly_negative",
+        "summary": "Rico Dowdle has an injury note (concussion). Monitor practice reports before kickoff.",
         "link": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans"
       },
       "history": [
@@ -8510,14 +8532,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Stinger",
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Commanders vs. Titans Friday injury report: Luke McCaffrey among four ruled out",
-        "source": "Yahoo Sports",
-        "published": "2026-12-04",
-        "impact": "negative",
-        "summary": "Serious injury news for Luke McCaffrey. Expect him to miss significant time.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXNvemNtcTZXSW9RVkw1RklBMV92N0taekg5V1lMZnUxcy1idk9jR0JnVXc2VVpFeGdBMnM0ZTl2eDVJcjRiSVlRUkduZ1dvWnNTWERsaVRjbC14OGY3eWk3M3FZaHhmdEZvcE8xVVlweXp6WFhreHRWU3RzckdMSXpaYmFmZlZNR1M2SVRneWM?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-01",
@@ -8653,12 +8667,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Drake London questionable to return with shoulder injury",
-        "source": "NBC Sports",
-        "published": "2026-12-06",
+        "title": "Drake London shakes off early injury, goes for 88 yards vs. DET",
+        "source": "Yahoo Sports",
+        "published": "2026-12-07",
         "impact": "slightly_negative",
-        "summary": "Drake London has an injury note (shoulder). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGhHVUU0TkFFNTUyaFVRa25pUHhXcGExNV9iQ2UzQ09RY19KVnhudTJYV0pHWmFSVjJfQTcwMWVTNWxBcHRCYUtLNFBhSldmMHkyQXcyd0FPMlR1dThmdDAxX2t2VU43T1JWOEFPSEJfaGRwcFdxRlhSTldHRklJWjQ2RTU3UFdudWFmZnR4MGJ0QVVTYUFmV0FfNGFfVG92Qlp3YjZzc0hma1dmYnk0MmZRTHQ2YWtYSWc?oc=5"
+        "summary": "Drake London has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0tYTWFzTlpRb2IxSEt1WThVakQ2TEx5RDNiWVFFd0U4NVBITTVLQ1RRc1ZQRDZ2VkRUajRZNmxOVzBsYzlvYVBIZ3p2Z2d3c3c1dXFaSjdHTVBlaWVrZjB3WXdBUkhJRzRPVkQ4QnFpemRuWlpVbklHQzFWYUV5N0xrZzB4VlVWNGc?oc=5"
       },
       "history": [
         {
@@ -8737,14 +8751,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Caleb Williams Discusses Playing With Finger Injury, Recovery Timeline After Bears Beat Jags",
-        "source": "Sports Illustrated",
-        "published": "2026-12-07",
-        "impact": "slightly_negative",
-        "summary": "Caleb Williams has an injury note (finger). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN21sTFFDbnpYd0ZMWUViTnZjWmRORGgwcl80SFZ5elhnT2RITmRZV0k0OTlnYjBubFZoSklxSnhxa293R2dYd19CQ0lrVGJocEhraWdUVUR2S0lBNXZVZGt2cy1fZDJEZ1d5SFJvU1NYY0lUdEJ5VThkcnRWTENWRzEtbDV1QkVJeHhnQjVURER4UzhJLVZxaHl3?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-01",
@@ -9137,6 +9143,34 @@
       ]
     },
     {
+      "player_id": "8150",
+      "gsis_id": null,
+      "full_name": "Kyren Williams",
+      "team": "LAR",
+      "position": "RB",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Toe",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-01",
+          "day": "Tue",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-07",
+          "day": "Mon",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "421",
       "gsis_id": "00-0026498",
       "full_name": "Matthew Stafford",
@@ -9283,32 +9317,6 @@
           "day": "Mon",
           "practice_status": "LP",
           "practice_source": "news",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "13429",
-      "gsis_id": null,
-      "full_name": "Seydou Traore",
-      "team": "MIA",
-      "position": "TE",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Calf",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-06",
-          "day": "Sun",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-07",
-          "day": "Mon",
           "status": "QUESTIONABLE"
         }
       ]
@@ -9692,14 +9700,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Texans Face David Montgomery Injury Concern Before Steelers Game",
-        "source": "bsinews.id",
-        "published": "2026-12-07",
-        "impact": "slightly_negative",
-        "summary": "David Montgomery has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dEE2ZmwwU1pEZXItdHFXWU9HSFpFNGNpQnVFTXpHS09tbzQxUld6Z3VEcGxnQkhERHBZRWthN3VXcHE4Y1JlcWlQQVkzTl9Nb1Z3T0NzZHZMR0ZpU3MzcWlvM1BOLUJocHBaNA?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-02",
@@ -9811,14 +9811,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Patrick Mahomes returns to Los Angeles eight years after one of NFL's wildest games",
-        "source": "Yahoo Sports",
-        "published": "2026-12-03",
-        "impact": "positive",
-        "summary": "Positive health update for Patrick Mahomes. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHJNVkNTVXppMFdoNVZiQzhwZWVaOHNSdXVoeG1rclBYMHoxekxmbTlwQ0RhOHJNVk1XVllWbmlWYlNvbzAtSFlhSFk0YkFlSm15N3pwUXE4MUFVWFd3VEdaelcxY1VMTVF3ZlFQSWhRZlF5VlFfUUR3N2F0SXBNX3hLeHd6aXAxd3N5dlcxd3UyQQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-02",
@@ -9871,15 +9863,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "“You try your best with limited resources”: Travis Kelce’s mother Donna Kelce on how limited money influe",
-        "source": "The Times of India",
-        "published": "2026-12-06",
-        "impact": "slightly_negative",
-        "summary": "Travis Kelce has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNMEVETkJMOG4yQlhteDF0MTZ6ZkJTdjRYdTBWNTJSeEUxNjN4V1hFcDVZSXZCY19QS0NQaXdBZUptUmhkakFZZXY2VHZ6Y0U5SXZhMFBQLU1sa0FZcHZWaFlxVDl5YmFVWGEtMGNwMUFJbG5DNkFqclNUZFJFNEpyUnpqM2toVUxBa2pzZUtqdHR1Z0Y5SUotSEo3ZElyQ295cFRvcjhHX3hMLVg2bXMwRktMS1doRjUwZjN0ZWdESVgzbEdkM2hEdkRscVBIU0dPNXA3YVI2RFdqeFVDdmRRa0R6YW0wU3hxdFlCa2pwTzNvb2xnRDRoYXVaSDQxWXJDN0Q0QjBVenB5bGtJN0RSelg4cnM2WVJwS0d0VDRUV3BJX2lzSk1rVnREVXM2OUE3OG16eVMyQ196Rm1rRnl0aG9vZ9IByAJBVV95cUxQTktkaWhIYUY0MDlzWmhkbnlSQThMWmF2NlQ2aUs1bU5FeEFVUWZLbVpFWHVRZzhDcUdFM0RtLXk5Z1NIWlh1U3pUcGd1N01ZUEdyYXZuTG0tREFEdE9TVVJReFRqd2tQdXVmV1RraHJPbWZZRkxSd2ZSang0QWgxZ1k2VDQzdEwyVjB5eldTZ2JZY0p1SlkyMlFvVk5aTXI0UEFqSzJXeUUtYkYtYVNZanJzNjQ5RURMMkVkaGdzMzZjQ2NGeGVMZjg1dVlaMlo2bFpzYlBqYlREWXZIQlRTTFVfZ3dmYnkzVWphSVNrWnBJVE9vWjFxaVg1SGNJbTU5dGVLd24wSUF6d2VSSzJCS1VwRE9lWjR1S0NIbVEyYXFiWW84VVNkNzZGeV9FRnNaM09LNEQwX0JpX2ZObUxyNHBoNmRXV0pR?oc=5",
-        "practice": "LP"
-      },
       "history": [
         {
           "date": "2026-12-02",
@@ -9935,7 +9918,7 @@
       "latest_news": {
         "title": "Rams RB Kyren Williams, TE Tyler Higbee have no injury status heading into 'TNF' matchup vs. Chiefs | 'The NFL Report'",
         "source": "NFL.com",
-        "published": "2026-12-06",
+        "published": "2026-12-03",
         "impact": "positive",
         "summary": "Positive health update for Tyler Higbee. He is trending toward playing.",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFVrQWVQcVRtN25xUTBSYlYyLUZzTHN6X1RqdDd3MjJzNHdVMUNPenRrTmZjQWdJZ1E1eW4xVzBSbkFCZlE3c0dILVo5V0VUdFRsMFp0SjM4Z29Keng4NVdxa2d1U3VfbXo3cXIyVHNEcF9INTkzQ1NjYl9rd2ZrOENKMzlPUE94dWtybU1hS3lUajlTakEwMDQ1OTJsZHZSLVQ0ZnNJYUJTX3VXeDg3WXJ0RkNlaU1XdnRmd0lhRlhGb2JkZE5zSGx1Wi01ZEdHdTBn?oc=5"
@@ -9999,14 +9982,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Mack Hollins (ankle) removed from injury report",
-        "source": "NBC Sports",
-        "published": "2026-12-05",
-        "impact": "slightly_negative",
-        "summary": "Mack Hollins has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFlWSmdwbGxoX2xVeldJR1ZoNzhHTTd6OXpRQU9tSXFDM3V6c0R4NWx0UXBRb1picGVES2ZVYTdRd3d3bHJXdVBuNE8wSk82N0gzUXlwVDcxTk5Lamk0TklhS3JRdDRVenY1bGRaUnVnSHVIdkt5a2MybkQ4RFE4dnZfZEdCbVdLeF9Ga09vN3FxU212Wm13Mi16dVNtU09xV2REa1AtZGtxV1hUanBFXw?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-01",
@@ -10122,6 +10097,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Jameis Winston Cleared for Sunday",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-04",
+        "impact": "positive",
+        "summary": "Positive health update for Jameis Winston. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzZpRVlwQS1EZE9YZDJjb1hnZ2ZsQzlFQmo0LXEtYzU2SHN0M0dIUjFNdm1mal91ZW8zVE1VQzZCX01GUHlYSzlGT1g0cnAwTFh0dllDcGdTV040akFmbmdzYlFRcjkxekJsekMzLWdjYXoxUUNlRGRRT3pybzI2VzZHMUJ4UnNsSFVzMg?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-02",
@@ -10238,12 +10221,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "DK Metcalf Cleared for Sunday",
+        "title": "DK Metcalf Added to injury report",
         "source": "Fantasy Footballers Podcast",
         "published": "2026-12-04",
-        "impact": "positive",
-        "summary": "Positive health update for DK Metcalf. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDZfQ0oxRFRaaWd4S3lfdWlfSFZXODZHRUE2S0lXZFdncnIxR2dSSUE2V2JzQmFRenhPblhyODMxeXdIcHF6NVJWRUdsSFdYSTQwR0dCZ0U5amwtMHFhTTFxYVVBNFNKQTNkWGRkVzB1akFMVVJiakZ1TDJiNGl4X2c5X0xWSmM?oc=5"
+        "impact": "slightly_negative",
+        "summary": "DK Metcalf has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcXJQeW92VEZ2N29xX256bFhxRWQ1NlBUc0wtX3JwbWdNenhfUVM5bmExM1pMeTVZeXhRWTZoSlhMczgtQ2tnbGo1VW9Dcksya1B2UGlZVTdoVjJmUjRqaG5OQTByOS0wc2ZudWU1UWJSdUo1ZHk1ZVdpc2hnRmtFOFVQdnNvY1h1aUY2RA?oc=5"
       },
       "history": [
         {
@@ -10291,12 +10274,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Cooper Kupp (hip) not on injury report for Week 13",
-        "source": "NBC Sports",
-        "published": "2026-12-06",
-        "impact": "positive",
-        "summary": "Positive health update for Cooper Kupp (hip). He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTY3WWc4YVdUQ0FqdFpTSTBoSWtJQlFnRFBXZ2tFc01nZ3lPR2dKM1A4YVBnb01iYkRyTVkwODcwNzdvOHBEVkxqLVozc2poRHludkhRSk5YMFVrdXZNaDFMYjd3WG5kTjVES2s0U3I4YXVjcmVDMGVyd1NEdjFjbVZPSFN3S0hBZDNUR1MwNDBRMHBWZGFndHhuZHBGeGVNLWFaRkFQTXRiS3ViT0ltdGkwV3M?oc=5"
+        "title": "Seahawks’ Jadarian Price, Cooper Kupp injury updates are concerning vs. Cowboys",
+        "source": "Yahoo Sports",
+        "published": "2026-12-05",
+        "impact": "slightly_negative",
+        "summary": "Cooper Kupp has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEk0VXQ0TjJFV1RUVFRZTTR0VHRCekZHb005dF9FWkFfVDBMd1d0ZTVBbHNVOENELUtrWVZVNTRKblBZUlhpWFdnWHlQOWJ6cnBZOExiVkJNbW8wd2FGNHdoOVQ3YTJvUzZJMnVSZ2RIZzhmQ0xtTEtUOGVFYTNTTzhBb01MQkptYzlUOFdScUZSdw?oc=5"
       },
       "history": [
         {

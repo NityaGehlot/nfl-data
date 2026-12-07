@@ -4173,6 +4173,8 @@
     {
       "date": "2026-12-07",
       "day": "Mon",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "OUT"
     }
   ],
@@ -6104,6 +6106,11 @@
       "day": "Tue",
       "practice_status": "LP",
       "practice_source": "news",
+      "status": "QUESTIONABLE"
+    },
+    {
+      "date": "2026-12-07",
+      "day": "Mon",
       "status": "QUESTIONABLE"
     }
   ],
@@ -8112,7 +8119,7 @@
     {
       "date": "2026-12-07",
       "day": "Mon",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13533": [
