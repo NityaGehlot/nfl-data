@@ -1067,7 +1067,7 @@
     {
       "date": "2026-12-08",
       "day": "Tue",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "3161": [
@@ -1375,6 +1375,8 @@
     {
       "date": "2026-12-08",
       "day": "Tue",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -1423,6 +1425,20 @@
     }
   ],
   "5288": [
+    {
+      "date": "2026-12-08",
+      "day": "Tue",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "8849": [
+    {
+      "date": "2026-12-08",
+      "day": "Tue",
+      "status": "OUT"
+    }
+  ],
+  "6786": [
     {
       "date": "2026-12-08",
       "day": "Tue",
