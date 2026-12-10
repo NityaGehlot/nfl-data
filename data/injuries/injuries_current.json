@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:54:31Z",
+  "generated_at": "2026-12-10T15:46:06Z",
   "season": 2026,
   "week": 14,
   "season_type": "regular",
@@ -4084,11 +4084,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Hamstring",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Jahan Dotson Limited in return to practice",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-09",
+        "impact": "positive",
+        "summary": "Positive health update for Jahan Dotson. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnRvZ0xCdWpvd3FZY3pwZGNFQl91VWtxWXJhVEN2cGdNVExGZVJmLTl4dV8yRTl2YV9TZVpNbEFaRUFtUXdTYkw5bmdqN2dpeXh1aXh2c2lvLUJTN0lNTWc4YjFtUmUtSTgta2JWSC1QSkdKc2pmc1ZIU3JsYjY5Yy04cFZtUzJjM21GN0lNTTdlZHIzN3F3cw?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -4105,6 +4115,8 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4157,12 +4169,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Zachariah Branch Turns in limited practice",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Zachariah Branch (hamstring) limited to begin week",
+        "source": "NBC Sports",
         "published": "2026-12-09",
         "impact": "slightly_negative",
-        "summary": "Zachariah Branch has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemFyNFFMbWFOcVc5SFFDZC1MWTZocEdZM0pJZVV1ZW03RkxIdEdfbGFCZkZaUEI0RHZ3eVBrdzhjNTBwbWg2blh0czVqV3RxVExaQndHRTJhSENSSDBZcEpFTkVBODllTExZMTFSVnpvYnpBS21aSDRuUWpVYjdaVW9aT1hlYzVQVmdzU3lxNDBUX2t5MW1TSA?oc=5",
+        "summary": "Zachariah Branch has an injury note (hamstring). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpYa0xDcGlFYzhvWWp3XzBNYi1Rd3pjc1ZIU2ZjN1Y4Si1kS192dUtsUWhISi1vdFlVamVvdXY1d284TjJmd2VmQVRXb2ROU2hDWG5peFdtZjhuU3VnUXNSNjhsUUlqVFdIN0xqWUFuOVhHenlzRDhpVjFCVTNld1BQY3JWbEk0ZXk0emNJeG95bGNZckhlQlR4X2tLTThoRTRQMWlBdm9CWDVKdWtxT1RGcVo?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -4305,12 +4317,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tee Higgins, Joe Burrow get initial injury updates for Bengals-Chiefs showdown",
-        "source": "Yahoo Sports",
+        "title": "NFL Week 14 Picks From the MMQB Staff: Patrick Mahomes Predicted to Hand Joe Burrow Another Loss",
+        "source": "Sports Illustrated",
         "published": "2026-12-10",
         "impact": "slightly_negative",
-        "summary": "Joe Burrow has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXZCeDY4ZFV4NWY1cFlyV1pGT3JpVXNib3UwdTBIdDF5Q0lwSjZ2TWZkN3doRGl2REV6QVd2T0VLellMZ21uX0dNNHdicU5aM0JuU0pqQUZFWFY0WmVfOWRQOGt2MklwMjUxWnVrUkQtaFdqNDJzbmZZV05KM0M3R0E5TElmSHlpU2s0?oc=5"
+        "summary": "Joe Burrow has an injury note (hand). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQlVOV2FBRnFCaGRjaXJPelVkeGlFeGRXOU5YVUpYc3E4VllSSWhzX2lQelpHVlNVNk9tRzQtWDlFdzc3ak1rajVHQXJvS1VSQmhLdjlhSjlyNjFGS29LaFgyYTRhQQ?oc=5"
       },
       "history": [
         {
@@ -4613,6 +4625,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Fantasy Football Injury Update: CeeDee Lamb Has Ankle Injury, Expected to Play in Fantasy Football Playoffs",
+        "source": "Sports Illustrated",
+        "published": "2026-12-09",
+        "impact": "slightly_negative",
+        "summary": "CeeDee Lamb has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVzJ3bm96LWo4QXh6THh4ajhJMFpMSGRTYXVqcE5zR0RneU13TWhZeWoxaGJ6OXR3VVZaeHJxcENUV0xteFVNNV85ZlljcDBTUDF3OGdDRzBVbGFmaXFJd294ZzBQTXdCSGs3V25HZ2ZzZzgzM1JyVC11NVlQMm9qSXVfNmY5Z2JlZHZFUHhVcDROSi1WMjNmUzVrYWg5bFNSV2FNNnNPSEZKTzltTVpQaDlTT2xhZFM5SGd4Sk1MVE1BdE1DYXVXRU5ZRER5QVJKT3dQamZhakMyTl8wcnpr?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-08",
@@ -4644,14 +4664,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Javonte Williams (ankle) fine for Week 15",
-        "source": "NBC Sports",
-        "published": "2026-12-09",
-        "impact": "slightly_negative",
-        "summary": "Javonte Williams has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcE1zRHY5MWpiNnludGM5bVItU2VpRXY3LXpUUmY1WllUdVhab3JacUJxOUlqLVc5a290QkpWMy1RZU4yMEZCSHJHY204bHBCdUNZSXM4dmVyOTVxQ0htck92cENWOUNzMmdmb0oxTUFSX1FNXzJNZjl1RlU1OENfV2ExVnZzRXF3UTRicmJ6N3RMQnNWR0plNjVPbmtKNDU2S3ZmWjlOLVI?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-09",
@@ -4673,21 +4685,19 @@
       "position": "RB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": null,
       "injury": "Ankle",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jahmyr Gibbs did not practice on Wednesday 'The NFL Report'",
-        "source": "Yahoo Sports",
+        "title": "NFL Week 14 Injury Report: Michael Penix out, all eyes on Jahmyr Gibbs (ankle), Tee Higgins (hamstring)",
+        "source": "NBC Sports",
         "published": "2026-12-10",
         "impact": "slightly_negative",
-        "summary": "Jahmyr Gibbs wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZU9kdHNwWWx4RENQMGJKc3hNYS1KRHpqMWpQZVVjdWZTS01naTlqT20tVWxORmNjWUF3djEwT2QybGpoWUJRbkgwTXhDSG00Zk9MdmFTRzJxdFpJVTVxNHRVRGliQ2taaHpUbEZGcWN0SDVrNDhpTS00dzZpWEg4dUIxaWNhZTdJSV92UA?oc=5",
-        "practice": "DNP"
+        "summary": "Jahmyr Gibbs has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHVWY2xOSmFVTkFhVTdkdXZIQWxYRmxUdHRaVlV5cTJWa1RLSm9iQXZnSFdUV1BuYnctaWJ2T19EbV93RzRWRGp3TFRCVkFFYkxhZWZETUlDbnVRa0hERFhUcnVGOUxWZlNNOU1CZjR5SnJIOWRoOGUxZEstbXBXUlpVTWFPQUoxVmxQeGpYT1BuUTdfLUx5UG9XaWNnNjd5V3U2RUVnWjA4OEJUQjhDc1hpWUk5WDh5OGxhQ3FDZndZNXJUbks5Y2poMWN0QktwNy03ZXYzSEN0Rmph?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -4702,8 +4712,6 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4951,12 +4959,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tank Dell Not Spotted at Practice on Wednesday - NFL News | Fantasy Football",
-        "source": "RotoBaller",
+        "title": "Tank Dell (shoulder) not present at practice",
+        "source": "NBC Sports",
         "published": "2026-12-09",
         "impact": "slightly_negative",
-        "summary": "Tank Dell wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmo2cTZnVnE0bHB0X3lVejRRMXNNOV9TR0IyTnhPNVZJMW0yWTl6c2QxU0UyZzRrdE9VSzFNeVZMSzhpRzUyOFR3Vi1OWkhabFpveW1hWWJRdURIek9odkpSX250bFY2RUNEdmdiYVJKT2NHNHV4SWpEbDVJU2xUVXhkaGkxLVVLbnp3dGoydzd3Z1JYMnpmMHBoZHoyQ01QeFZhRndSR1I4ZU9CMmZwRXZObXhkM0d1SGc?oc=5",
+        "summary": "Tank Dell wasn't practicing (shoulder). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVZOQXhSeWpRZFVnQWtoWi1rcHZ1aVN0cWtBaEdjRDZobU1iRDNnUVZpREtJYW5VdllhbUdCUHNBVE9ma2o2MWpsLXp2NE5jTkZLYzJJX1NkV0NVZmYtMUtPN3JQaUJPY3NFRm1nTGRBNzQ3eEdqUi12MjZyNEQtNmx4V05wVndfeGxrV0VEdHoxeDhtOXdYeWhudHBhZHNwb2c3aVZCb0QxRUxk?oc=5",
         "practice": "DNP"
       },
       "practice_source": "news",
@@ -5841,12 +5849,12 @@
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Deebo Samuel Sr. No practice Wednesday",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Deebo Samuel Sr. (shoulder) not practicing Wednesday",
+        "source": "FantasyPros",
         "published": "2026-12-09",
-        "impact": "neutral",
-        "summary": "General news mentioning Deebo Samuel Sr..",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3k2Q05JcmdlRjRJb2d1SU9QTmF0V2hHanFtbVBITWJubWFSZGd0YmhIb05CclJSSEhyNk5pLTZoU0lCeGhVZUIweVkzM0RqOXJ1LUppOVV2ZzFlV2JLQlU4cEhZbTQzb0tHenp0TUotNUN1NXFVYWxIWVloWFVJMFRkOUJqTnBZQzcwdm9R?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Deebo Samuel Sr. has an injury note (shoulder). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3Flb2pwTWxMMUdLenBaTER1RFJMaTU5RzBvNGxreVpZVkVUS05DWTJJMnBrVTBkTUdmVWphazRBVnJfS3U2bFlUSGFFUTRRM2FoNEJER195LVFQOW5JcHl4V3F6cVZWZER5N3c4T18yZlJVaW40ZGFPd0NRRkQzNDVndTZDOG9YLUpuSF9CbTl0aW1GVTlGVXAzc1czZ9IBowFBVV95cUxOVXZnOFZhLWd4WXJKS2VTVnJVQ2Y3dWZzbmJGNFVkYWRwVkc5UHN3U0MtaF9CdFpxVWtfSnBGNHhwaW00RF8tZl9fYlMwX2tZTWZ2VWVuenNScDVxNDJfRWlrUzNSelFNZWF4Nm9RZjEtYnFkNjM1dFlTUjZYZTBnN1VNclhkdFRET1JhVUxOQmFoRGhWOEFKYl8zcV94REJBY1Jz?oc=5"
       },
       "history": [
         {
@@ -6022,12 +6030,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jayden Daniels Injury Update: Latest Report Offers Promising Update",
+        "title": "Sports Doctor Gives Commanders QB Jayden Daniels Injury Outlook for Week 14",
         "source": "Yahoo Sports",
         "published": "2026-12-10",
         "impact": "slightly_negative",
         "summary": "Jayden Daniels has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBkRmN2VS1mZUFGZUk3WTU1YnZsWU9uQWh2ZklFUFVPVVFrand5VEhiZ2g3YzJyNnRmcmhPcjZkMTJSX01YdkhpRi1IODN4YS1pZ1lJY1hDR0FQMHFBV25FOXhKV3BaU0pxMmswVHpDYkctSnMxNElCc2VJSnR3Q094RTFyeGFYWVU5YkpzNFNCdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSld0WVdSd3o1djFOVXh1Z1FnWHc1ZFl6NXRoR3RFR3ZGQWN4cmJRT1Z3VHUzaWFmckxVTnVld3hmN0FvQnpON0lBTVJXdWZHd1U2eUFhSDA0bTlSSWJNWHVTMWpjSGViV3pndVo0R3NHOTQwb2ZfejRmRVBiSTVUMjlzRTZZXzBneFBGeUcyUQ?oc=5"
       },
       "history": [
         {
@@ -6092,12 +6100,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Chiefs star Patrick Mahomes will love Trey Smith injury update before Bengals game",
-        "source": "Yahoo Sports",
+        "title": "NFL Week 14 Picks From the MMQB Staff: Patrick Mahomes Predicted to Hand Joe Burrow Another Loss",
+        "source": "Sports Illustrated",
         "published": "2026-12-10",
         "impact": "slightly_negative",
-        "summary": "Patrick Mahomes has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFNMMVdRbVNaWkdsNGxsNUh1NVhrbF96aF9NdDA0LXhVc2xQWHRaaEU0WW5qV21veUQ4OWVnLUFwUTV2NW92cjhOdExZeHdONjRhV3NMMFE0S1lJRnltdG9NSVNGS3FrZERQXy1nTXZ2RGdNZFNiQUtlNWpoTmtPczkxYXc0NnF3eHVRNmd3?oc=5"
+        "summary": "Patrick Mahomes has an injury note (hand). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQlVOV2FBRnFCaGRjaXJPelVkeGlFeGRXOU5YVUpYc3E4VllSSWhzX2lQelpHVlNVNk9tRzQtWDlFdzc3ak1rajVHQXJvS1VSQmhLdjlhSjlyNjFGS29LaFgyYTRhQQ?oc=5"
       },
       "history": [
         {
