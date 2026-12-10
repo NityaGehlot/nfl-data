@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:47:31Z",
+  "generated_at": "2026-12-10T12:54:31Z",
   "season": 2026,
   "week": 14,
   "season_type": "regular",
@@ -4084,21 +4084,11 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Hamstring",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Jahan Dotson Limited in return to practice",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-09",
-        "impact": "positive",
-        "summary": "Positive health update for Jahan Dotson. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnRvZ0xCdWpvd3FZY3pwZGNFQl91VWtxWXJhVEN2cGdNVExGZVJmLTl4dV8yRTl2YV9TZVpNbEFaRUFtUXdTYkw5bmdqN2dpeXh1aXh2c2lvLUJTN0lNTWc4YjFtUmUtSTgta2JWSC1QSkdKc2pmc1ZIU3JsYjY5Yy04cFZtUzJjM21GN0lNTTdlZHIzN3F3cw?oc=5",
-        "practice": "LP"
-      },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -4115,8 +4105,6 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4163,11 +4151,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Hamstring",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Zachariah Branch Turns in limited practice",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-09",
+        "impact": "slightly_negative",
+        "summary": "Zachariah Branch has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemFyNFFMbWFOcVc5SFFDZC1MWTZocEdZM0pJZVV1ZW03RkxIdEdfbGFCZkZaUEI0RHZ3eVBrdzhjNTBwbWg2blh0czVqV3RxVExaQndHRTJhSENSSDBZcEpFTkVBODllTExZMTFSVnpvYnpBS21aSDRuUWpVYjdaVW9aT1hlYzVQVmdzU3lxNDBUX2t5MW1TSA?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-09",
@@ -4179,6 +4177,8 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4416,21 +4416,19 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": null,
       "injury": "Groin",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Harold Fannin Jr. did not practice on Wednesday",
-        "source": "Yahoo Sports",
-        "published": "2026-12-09",
+        "title": "Is Harold Fannin Jr. Playing Today? (Injury Update, Betting Impact for Bengals vs. Browns in NFL Week 13)",
+        "source": "Sports Illustrated",
+        "published": "2026-12-06",
         "impact": "slightly_negative",
-        "summary": "Harold Fannin Jr. wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHlUSm5UQ0pqTFhKTklsNVB6cmstendSN1lvRzJoYUxzdF81RHRSMHlTemxkeXVlQUVKTnhoTndDR2hpQVVnRGdzYUw2a2VCTlhEdEYwLTNGaEtzVW1qVjhGM3RSVHJXSGFKbzZZSTQ4aVNOVlRLREJncUF2VWtyQUhHUQ?oc=5",
-        "practice": "DNP"
+        "summary": "Harold Fannin Jr. has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHRvM04xcERjMVZWMnNQeG1mQ0J1YThuOXowS0NKSkxnbkxnT3VzZVQzdjRtYmhVY1BJdjZQdS1PdmJuUlhWZE5xTXN2R2lwbk83Q0hGLUVEWHJ2TGFwUnBZa083WnR4TEVKVXlLcENROFBEWEdfV0RSek8ycnliMmI4cWI2Tm15OXI3RkpRNE5xRTRlQmtVMEg5NVlJZ0UtZWJwbl82aUF3Yjh0T0QxTlB2SkI?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-09",
@@ -4442,8 +4440,6 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4617,14 +4613,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "CeeDee Lamb ankle injury not an issue for Week 15",
-        "source": "NBC Sports",
-        "published": "2026-12-09",
-        "impact": "slightly_negative",
-        "summary": "CeeDee Lamb has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXJQc2s5Zm9LWmpuUk5OS0NiZG43YldrM2xkY0ZKS3gzUEhLQXZ3bzBqTXJDU1ltZnROTWJTcE5SNnpCNXBJSE5mRjVjdkJXZ2dOX1h4T2pYUk8tb2NyZ24yT3huNjZvb09OdEZveEctT0ZHRnJ6bjNoLTFGWlN1LTJNeFVIWV9JSWl2aHRQR1NjaDVrQnNGX25UUFpqdGxwUDRJS1doX1R0Z2tl?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-08",
@@ -4728,19 +4716,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Ribs",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare",
-        "source": "ESPN",
-        "published": "2026-12-07",
+        "title": "Christian Watson (ribs) limited on Wednesday",
+        "source": "NBC Sports",
+        "published": "2026-12-10",
         "impact": "slightly_negative",
-        "summary": "Christian Watson has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more"
+        "summary": "Christian Watson has an injury note (ribs). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODhZei1jemRvZDN0b2dsQlNuYlRVa3BEYnRpMEdOSWlQakJJV2NsSUJaT3RmcHVUcngtTDE5cWY3aDdobVh1T2gxUG9HVG9GR1JuMnp1alduY1h5M2FpWHR2RGt3Ri14RkRsSnNhSUNfMFVYTThwOTZ1NS0tSXhENExlZkR1M0pDa2xHb1BmNUZuXzRseWxOeS1IQkc0WUkyN2hqbFFXYUFyTFVs?oc=5",
+        "practice": "LP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-09",
@@ -4752,6 +4742,8 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4852,6 +4844,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Packers list Lukas Van Ness, Aaron Banks, Skyy Moore as out in Dec. 9 injury report",
+        "source": "Yahoo Sports",
+        "published": "2026-12-09",
+        "impact": "slightly_negative",
+        "summary": "Skyy Moore has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://sports.yahoo.com/nfl/articles/packers-list-lukas-van-ness-225715402.html"
+      },
       "history": [
         {
           "date": "2026-12-09",
@@ -4945,11 +4945,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Shoulder",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Tank Dell Not Spotted at Practice on Wednesday - NFL News | Fantasy Football",
+        "source": "RotoBaller",
+        "published": "2026-12-09",
+        "impact": "slightly_negative",
+        "summary": "Tank Dell wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmo2cTZnVnE0bHB0X3lVejRRMXNNOV9TR0IyTnhPNVZJMW0yWTl6c2QxU0UyZzRrdE9VSzFNeVZMSzhpRzUyOFR3Vi1OWkhabFpveW1hWWJRdURIek9odkpSX250bFY2RUNEdmdiYVJKT2NHNHV4SWpEbDVJU2xUVXhkaGkxLVVLbnp3dGoydzd3Z1JYMnpmMHBoZHoyQ01QeFZhRndSR1I4ZU9CMmZwRXZObXhkM0d1SGc?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -4964,6 +4974,8 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5377,21 +5389,19 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Ankle",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Brock Bowers (ankle) officially limited in practice Wednesday",
-        "source": "FantasyPros",
+        "title": "Raiders TE Brock Bowers expected to play vs. Chargers, coach Klint Kubiak says",
+        "source": "KTNV Las Vegas",
         "published": "2026-12-10",
-        "impact": "slightly_negative",
-        "summary": "Brock Bowers has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmtRR3ZOMTZ3MEdlaWw1aENVSkpOdXVkdkVvd0ZOeWNLZ0RtRm9rTERGWGFndUluejdwVi10bDc0VzQwbXlrOWVfSXAtamxHbkhXZUF0dXVpRG84enhrVW45Zy1sMm1UcGJ1WHN1eTVFdUJjUDVhdEJmM0pqLS1wN0NQZG1jR1dGNmFFdVJfUkhHcXVyUVpqRE5HZXRia0NZVVBUdWNyMNIBrAFBVV95cUxPcko2RkpRTFU5TGh3VDlja2pmc1U0WWJxS2lBSk9iXy1EREhMcmE0cFhCUlZIc3BvcVNIUFJLNDZ3SWpCeDB4cFVYekhHdnpZdlVhSTl0Tm1JbTNFQUJNeEZyOW5IY3hYVnl3QkZNRDVBYnYtOHBnQUpmWTQ0VjBTMnNheUJsN2RPLXF1ZzlnQWlUeng4MTlqelJoOWdoYnNleUJHYjM0UkVGTmpm?oc=5",
-        "practice": "LP"
+        "impact": "positive",
+        "summary": "Positive health update for Brock Bowers. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTE2Ymt3RGZMa2h1dDVrWTFnaDRnNFA2WEtFXzVWVi1Oc3dmeHo1anFwc0V0STQ0eV90bDF4Sk00OVo0R203QTVUREZEY1VYWkhXbkVYZ2h2Q0h1aWdfLTJ6ZHVQQ3Zqc2JIbldRSWluWG9KSGJnMndfZGtQak9sM1hEV3pfU1owVE01Y0NDM05oMFNOLXd6a3hUWktKNVZNTGNreUxja0tuZ181RVhCMkZR?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -5406,8 +5416,6 @@
         {
           "date": "2026-12-10",
           "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5833,12 +5841,12 @@
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Deebo Samuel Sr. (shoulder) not practicing Wednesday",
-        "source": "FantasyPros",
+        "title": "Deebo Samuel Sr. No practice Wednesday",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-09",
-        "impact": "slightly_negative",
-        "summary": "Deebo Samuel Sr. has an injury note (shoulder). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3Flb2pwTWxMMUdLenBaTER1RFJMaTU5RzBvNGxreVpZVkVUS05DWTJJMnBrVTBkTUdmVWphazRBVnJfS3U2bFlUSGFFUTRRM2FoNEJER195LVFQOW5JcHl4V3F6cVZWZER5N3c4T18yZlJVaW40ZGFPd0NRRkQzNDVndTZDOG9YLUpuSF9CbTl0aW1GVTlGVXAzc1czZ9IBowFBVV95cUxOVXZnOFZhLWd4WXJKS2VTVnJVQ2Y3dWZzbmJGNFVkYWRwVkc5UHN3U0MtaF9CdFpxVWtfSnBGNHhwaW00RF8tZl9fYlMwX2tZTWZ2VWVuenNScDVxNDJfRWlrUzNSelFNZWF4Nm9RZjEtYnFkNjM1dFlTUjZYZTBnN1VNclhkdFRET1JhVUxOQmFoRGhWOEFKYl8zcV94REJBY1Jz?oc=5"
+        "impact": "neutral",
+        "summary": "General news mentioning Deebo Samuel Sr..",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3k2Q05JcmdlRjRJb2d1SU9QTmF0V2hHanFtbVBITWJubWFSZGd0YmhIb05CclJSSEhyNk5pLTZoU0lCeGhVZUIweVkzM0RqOXJ1LUppOVV2ZzFlV2JLQlU4cEhZbTQzb0tHenp0TUotNUN1NXFVYWxIWVloWFVJMFRkOUJqTnBZQzcwdm9R?oc=5"
       },
       "history": [
         {
@@ -6114,13 +6122,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Matthew Stafford Full practice Wednesday",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Rams QB Matthew Stafford feeling ready after shoulder scare",
+        "source": "Orange County Register",
         "published": "2026-12-10",
-        "impact": "positive",
-        "summary": "Positive health update for Matthew Stafford. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUZkN2hHelctSThZTjRwNFN0OGdHTmlCLTY5OXV1d1RVTko4OXR6MzNpUTV0Z01RajNzTEVYQ0ktUkVvNVFYSmdFZm5CSTMzam9sNW5tbFpuc1p0ZmJXcElpQXNyVndyNUJMdWRCeWhOTWVFUFRwUmcwS1llcmVZMWo1NkFOSlJSV0M4LXRfV296R05HaEE?oc=5",
-        "practice": "FP"
+        "impact": "slightly_negative",
+        "summary": "Matthew Stafford has an injury note (shoulder). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDZMZ0VZeEdYaU1VUjgzbVZLNEFjLXlyNlI2T2FOYWp3T2h4aDgwejlWQTJjTGoxLXpzd2hoZ0p3VTZuSHp3SEFuN2M1T3hmQVRIa1c2cmtRQTFRWEdsOUdoU3poa3N0aEFmY3Boa1U5LVFvTXR4d3JsZkFmeXkyU0txVUk3YzllbkpIdzFDNWtXQTQzSVBoeU43bXlBMzQ?oc=5"
       },
       "history": [
         {
