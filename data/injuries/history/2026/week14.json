@@ -3382,7 +3382,7 @@
       "day": "Sat",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "8002": [
@@ -5624,6 +5624,13 @@
       "day": "Sat",
       "practice_status": "DNP",
       "status": ""
+    }
+  ],
+  "2750": [
+    {
+      "date": "2026-12-12",
+      "day": "Sat",
+      "status": "QUESTIONABLE"
     }
   ]
 }

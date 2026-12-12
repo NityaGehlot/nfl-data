@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:45:49Z",
+  "generated_at": "2026-12-12T18:47:08Z",
   "season": 2026,
   "week": 14,
   "season_type": "regular",
@@ -5105,6 +5105,59 @@
       ]
     },
     {
+      "player_id": "13424",
+      "gsis_id": null,
+      "full_name": "Seth McGowan",
+      "team": "IND",
+      "position": "RB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": "DNP",
+      "injury": "Hamstring",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "McGowan (hamstring) questionable, LP, DNP, DNP",
+        "source": "NBC Sports",
+        "published": "2026-12-12",
+        "impact": "negative",
+        "summary": "Seth McGowan wasn't practicing (hamstring). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnp1bDJnMGpRNVFSVC01SnQ5bzVaU2pBRnNUaXdITHU0TUVmVHZkWUtQWWRTNkZKT0pkR1Noa1FFQm82Q0J1WlFYMTRHcjZOVUoyRWpaTnUwVjVQOE83cU81bWVjXy10aWR0dzFCWFNoTUFXek5sc2FXSXZWOWVSeXhqT29sQlM4R0ZWdFRtTjdpR1dTdjI2NkJobERGUTk4aEVxUjZXbC1zWXM?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-09",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-10",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-11",
+          "day": "Fri",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-12",
+          "day": "Sat",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "10220",
       "gsis_id": null,
       "full_name": "Will Mallory",
@@ -5117,14 +5170,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Colts Injury Report: Arden Key, Will Mallory Ruled Out Ahead of Eagles Matchup",
-        "source": "Yahoo Sports",
-        "published": "2026-12-11",
-        "impact": "negative",
-        "summary": "Will Mallory is dealing with an injury that could keep him out. Check his status before lineups lock.",
-        "link": "https://sports.yahoo.com/nfl/articles/colts-injury-report-arden-key-224251806.html"
-      },
       "history": [
         {
           "date": "2026-12-08",
@@ -5971,6 +6016,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Soreness",
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Ollie Gordon II Doubtful for Week 14",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-11",
+        "impact": "slightly_negative",
+        "summary": "Ollie Gordon II has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1NiTzhLX2FoNEJjck9HaU5VdzJWN2NZVmo5M21oaG5hdE1DVVBLNGZ6dkdqWU5fRWdpUTVSWF9KeV9ZMWpoZ3VvLTlKVGdqX0l3Y01fa3ZaM3pHR2xPZkVUclAxb2M1bXhZT3pUb0xMZC1IWnczY09yalV2Um85NWllaDc2QjNyMHZsMXFWN2M?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-08",
@@ -6272,6 +6325,27 @@
       ]
     },
     {
+      "player_id": "2750",
+      "gsis_id": "00-0031763",
+      "full_name": "DeAndre Carter",
+      "team": "DET",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Abdomen",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-12",
+          "day": "Sat",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "9221",
       "gsis_id": null,
       "full_name": "Jahmyr Gibbs",
@@ -6336,12 +6410,12 @@
       "notes": "Fracture",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Josh Jacobs listed as questionable for Week 14",
-        "source": "Yahoo Sports",
+        "title": "Josh Jacobs (finger/ankle) questionable vs. Bills",
+        "source": "NBC Sports",
         "published": "2026-12-12",
         "impact": "slightly_negative",
-        "summary": "Josh Jacobs has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHlvYjdlOGo3azNPREJoWnpvemVkRUx0X0xJZVFlcnR3bmNISW10NDEtOEVoRnhQWXhFYjUxd0pjbUZLMkptU2ZTRW9zUHlzcER0d0dMQnk4RTJBSndHa295VUtTYk1JUFpWNFdoMEkwU3JsSFdfaXRtN0ZwN0xWSTFob1Z1Xy10MTd1dGRGSmVNbXc?oc=5"
+        "summary": "Josh Jacobs has an injury note (finger). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0lNX3JIckZIdzc3OFpnd1hHREN5NF9qcGFWT3NMMmxEY3JZdlMzUTVfQ0M1QWxNUlhCbzdLd3lNeUhjVlVxZXVZLXptY3hNOUQzMzZGVGxMNU1uVTZJdDJVVHlEbmRDQlZZRmZ3UGxIMzZiQUsxY2JjdFd3YUh0ZzdpYzBoY2dCQU5NaVNLOFBhSXV0WDAwTGk4MExNQlI0VHNRNG9QWlBHWlkyYmZsblFn?oc=5"
       },
       "history": [
         {
@@ -6453,59 +6527,6 @@
       ]
     },
     {
-      "player_id": "13424",
-      "gsis_id": null,
-      "full_name": "Seth McGowan",
-      "team": "IND",
-      "position": "RB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": "DNP",
-      "injury": "Hamstring",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "McGowan (hamstring) questionable, LP, DNP, DNP",
-        "source": "NBC Sports",
-        "published": "2026-12-12",
-        "impact": "negative",
-        "summary": "Seth McGowan wasn't practicing (hamstring). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnp1bDJnMGpRNVFSVC01SnQ5bzVaU2pBRnNUaXdITHU0TUVmVHZkWUtQWWRTNkZKT0pkR1Noa1FFQm82Q0J1WlFYMTRHcjZOVUoyRWpaTnUwVjVQOE83cU81bWVjXy10aWR0dzFCWFNoTUFXek5sc2FXSXZWOWVSeXhqT29sQlM4R0ZWdFRtTjdpR1dTdjI2NkJobERGUTk4aEVxUjZXbC1zWXM?oc=5",
-        "practice": "DNP"
-      },
-      "practice_source": "news",
-      "history": [
-        {
-          "date": "2026-12-08",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-09",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-10",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-11",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-12",
-          "day": "Sat",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
       "player_id": "12490",
       "gsis_id": null,
       "full_name": "Bhayshul Tuten",
@@ -6519,12 +6540,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jahmyr Gibbs, D’Andre Swift, Bhayshul Tuten & more RB injury updates for Week 14",
+        "title": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) 'close' to returning for MNF",
         "source": "Yahoo Sports",
         "published": "2026-12-12",
-        "impact": "slightly_negative",
-        "summary": "Bhayshul Tuten has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMkE0a2xNOHBrT3pCa1cxWHhXTTFCSjlPcXZINTZsSEs0SUNwSm0tZ0FRaGpJamx1bXdFSzJoVjBpZG11dWFseHZ6WnE0MDlsZ1BMbUI2ZlNsZktoeU0tM1p3NF9fcTVZUzlYOGJFaXQzTnlkWTd1RTNoVUpLZ19jMlIya1Q0R2VFaGtn?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Bhayshul Tuten (ankle). He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOeFYwS0o4ZTlqRUd5UllIMGpwb3htVVFfNThEVFJUdm9oT3NZd3NzUUNHbWtCbDVYaGRUV1Bwd0tQQzlFU0tWdGVRM0Q1T05hVnZ5RVJIOE8tcWlDT0NpTnR1VmNLLU9JUUk3eE45dXM3Z2hDOXlYZ1NCNTd3eWNGcWxrWWNqOWVCWFZYWnJHM25rakNCVE5JZzdOeHM5UmNwX2VyY05HUURjc2ZpWmE3ZFdEV3RYdnhmTVF3V0I4U1hQRkVqUzdGVnlNMnY1em55aC1uSlNJSmdaQ0pRRk1PNXFzM3hIVFdWdGkteU9vZHFIbDhqYkNidFNaVEZsdkIwUjdiQ2IyMnl5SzB6ZW13SVREdnVfMmkzNVpKbTZidDNoUGt0LUNjNTEzbHNKOVpNSXo1Y2dzWUtzM0tGZm9RU2ZXTVNFcTYzem50RFdn?oc=5"
       },
       "history": [
         {
@@ -6788,12 +6809,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Will Brock Bowers play for the Raiders against the Chargers? What we know about the Las Vegas TE’s injury",
-        "source": "Diario AS",
+        "title": "Is Brock Bowers Playing Week 14? (Fantasy Football Injury Update)",
+        "source": "FantasyPros",
         "published": "2026-12-12",
         "impact": "slightly_negative",
         "summary": "Brock Bowers has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGRtTkE0aDA5UWZYZDhvSzEzUmprQklYeDFkak0xNzlSemthUUZKSUQ1aldCUDhway1lWFR6emxnNWFKQWk5X2g0cG9SS3RfQmtudGZyVUMwNTlwNnVEenJFa1JyT0JyX0otc2F3REMwanFLYUN5YVNTRzFIUUR1M28zY282Vm1ueU5ZVGEzRmNxcG9IcEIyMWp1cktFbUMyZnphRHdVeHFFSGJPYlQxZ29KV2dsbHI1VXc4a0x0VVNWS0FZdE8ta3U3Yy04S25YMlHSAeYBQVVfeXFMUFdqd005WWVYOG5OOTdGT0s0S09aSWQ4cWNYUXUzM05JOHV5OE5rT3VKbDE5cG12a1U1Z2I3UWFvUXhoRnFxZkdJUWpzb2IwRVFIQTNwVVIyejJiZ0JwUnd1UHY1c2FrVE8yYTR1clN1LWtScXZoY2d1WE5qcjVFWnZJUHJjb0lYQXBNa01LUEpMRTdvM1U4amJpMkcxRkhQU05EYXlDdUtCOFNXczRjeU9SQkVhT3ktemVxYlBhemN6MzJGaHNsank0cUdOSHRSSFpRMk9NeF9CaUVaTEFFTmhSdWpUMUE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbEFUa3AwcXlHWU1RM3Q3YXduSk5TcGxXQkJHaFI4WjBkVlozZjAwbXd3VFRKVE9ZdGNobnM5d09YSmNNZTNfZDA3QmxMeHpLamp5a0RXcjRzdTZBcXlmOHV4NmhodXlWYnRSNFJZZEhhbjloOXBKTGxWTnNZc1BoQ1FFSFg5N1NtWTI1NE5fbkNzc3Y3WVBkelVPV21jZTZjRzRZT3pNNNIBrAFBVV95cUxNYlVndjZTam8zUzhWSVAxWnNSQ0V6MUpzbXVVZlUwM0RIYzhsVUZjenhCVGRscDRLR2g4UmZLa2tEcF9kVWlOQndsU0NoVzZBVUpOQXJ0QmVOUWVDTmpvTTU2d3BreWU4Q3VPejR1dy1kSWdTQVdsdU44ZlpfdEI3WG9kTkVLSTlaT1dpSE01LWE4bHU3Z0FiZW1wR2JmSzJSRWhpTFByb2QtU1Iy?oc=5"
       },
       "history": [
         {
@@ -6838,6 +6859,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Charlie Smyth Questionable to face Carolina",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-11",
+        "impact": "slightly_negative",
+        "summary": "Charlie Smyth has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://www.thefantasyfootballers.com/news/652675/charlie-smyth-questionable-to-face-carolina/"
+      },
       "history": [
         {
           "date": "2026-12-09",
