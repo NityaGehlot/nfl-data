@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:46:10Z",
+  "generated_at": "2026-12-13T01:04:35Z",
   "season": 2026,
   "week": 14,
   "season_type": "regular",
@@ -3280,47 +3280,6 @@
       ]
     },
     {
-      "player_id": "11655",
-      "gsis_id": null,
-      "full_name": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "position": "RB",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Hamstring",
-      "status_note": null,
-      "notes": "Strain",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-08",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-09",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-10",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-11",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-12",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
       "player_id": "12539",
       "gsis_id": null,
       "full_name": "Arian Smith",
@@ -4223,6 +4182,47 @@
       ]
     },
     {
+      "player_id": "11650",
+      "gsis_id": null,
+      "full_name": "Luke McCaffrey",
+      "team": "WAS",
+      "position": "WR",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Neck",
+      "status_note": null,
+      "notes": "Stinger",
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-08",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-09",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-10",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-11",
+          "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-12",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
       "player_id": "5927",
       "gsis_id": "00-0035659",
       "full_name": "Terry McLaurin",
@@ -4687,12 +4687,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Bears Announce New Colston Loveland Injury Update Ahead of Dolphins Game",
+        "title": "Bears make TE roster adjustments for Dolphins game with Colston Loveland ruled out",
         "source": "Yahoo Sports",
-        "published": "2026-12-11",
-        "impact": "slightly_negative",
-        "summary": "Colston Loveland has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlRZdmxvQWc3RXRaeGU0RktaeC1YbzZPT1lFT291VmJKc00zODdjSlM1d1lrQ3d6TVBHbmxHTDhZZGZreTlLRWktLXhzZ3UwRVBSODdCeU5laU9ldXBRYmJNYkx5NTFvNHh4Ny1VaGRuUlNnMy1kdllQMVJ2UXJIVU1MS0RFVzBJdDZXalhuWERtQTBFZmc?oc=5"
+        "published": "2026-12-12",
+        "impact": "negative",
+        "summary": "Colston Loveland is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSG9tNGlEa0J4eWs5c2I0X1RWRGYtYVBJa1dCTUJ4Y0o5X0JBaWdkck9OSlNnX2F4cXJIRzBjNndNaVhGM25oelBFWUxGZEFWX0tQZ1dxLVJleHVvTnBUR2wySVozdGpCcmEzZkZncnFINVBDSzkxUTZETTduTnBfalpXbDBkb2pXUk85V2ttUlBTUmc?oc=5"
       },
       "history": [
         {
@@ -5891,47 +5891,6 @@
       ]
     },
     {
-      "player_id": "11650",
-      "gsis_id": null,
-      "full_name": "Luke McCaffrey",
-      "team": "WAS",
-      "position": "WR",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Neck",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": "Stinger",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-08",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-09",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-10",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-11",
-          "day": "Fri",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-12",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "7571",
       "gsis_id": null,
       "full_name": "Rashod Bateman",
@@ -5996,12 +5955,12 @@
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Ollie Gordon II Doubtful for Week 14",
+        "title": "Ollie Gordon II Appears doubtful for Sunday",
         "source": "Fantasy Footballers Podcast",
         "published": "2026-12-11",
         "impact": "slightly_negative",
         "summary": "Ollie Gordon II has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1NiTzhLX2FoNEJjck9HaU5VdzJWN2NZVmo5M21oaG5hdE1DVVBLNGZ6dkdqWU5fRWdpUTVSWF9KeV9ZMWpoZ3VvLTlKVGdqX0l3Y01fa3ZaM3pHR2xPZkVUclAxb2M1bXhZT3pUb0xMZC1IWnczY09yalV2Um85NWllaDc2QjNyMHZsMXFWN2M?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnNtWjRVd0VNTUtkbHNnZkhjSGQ1MlpTRHNOYkRSZmdlZnpEWjV5LUY0OTBLUUFNVFJLS2o5X2I0dTF5TVlSRFB0ZEU0bVBXLWhLSHRQdEpSZ2oxYXdkcDZ2REluWkFlUTMycTBQMVlubnc2ZDNoNUpxTWdTbDY4b0NGd3FkUHhCOFJTWkNWZW93SFdoTFJmaUh3?oc=5"
       },
       "history": [
         {
@@ -6224,12 +6183,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Cowboys Give CeeDee Lamb Injury Update After Week 13",
-        "source": "Yahoo Sports",
+        "title": "CeeDee Lamb Nursing ankle injury, should play Week 15",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-09",
         "impact": "slightly_negative",
-        "summary": "CeeDee Lamb has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXZJUEhTbUp2SVZ5Q2NMZWpfTXBkLUVjaTBoSFhNTWJYdldYLTU4T05rcmFqb01IaTVLU0ZIVjF1UFkzNWtEWVRsYU54b0FhNGRsakZpdlJqb0hFV2UtVzZFTWtITzM3dGhSSVU3dWV5SjJ6R3NPM0I1S3d5YnQ0VUhNS2hSMzQxYWk0dQ?oc=5"
+        "summary": "CeeDee Lamb has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXQ3NFBsU19xYnA1ei04dV9KNVkxbE9KcXYtMHJsaW5KNVlnbDZyeWlIcEI4YV84VENoak5nbVV0TjlKWVhpTWRRd1V0RW5iTGRCbVNLTExpTVRxRHF4UlR2VVdDWGFfUXdKcksyOFpIc241bFJpRDUwUEMwLVZEUl9YYlpkMDBHcEdaWDM3cW4yZ2Q0T0lLUTB0NFlFM0ZhWm50WTN3?oc=5"
       },
       "history": [
         {
@@ -6482,19 +6441,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "FP",
       "injury": "Shoulder",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Texans WR Tank Dell is questionable; DE Danielle Hunter is set to return",
-        "source": "NBC Sports",
+        "title": "Tank Dell Questionable despite full practice",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-11",
-        "impact": "slightly_negative",
-        "summary": "Tank Dell has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return"
+        "impact": "positive",
+        "summary": "Positive health update for Tank Dell. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUG9MTUdTU2VBSHJSSEFCdy1vVE11VFpxUlVfdFE4UDVwNHZZWHhfQzFVQU9LMzY2eVZiYWRZMHBwZUY4aXJ2NlNxWXNOYmNBU2p5MC1mcnB4ZUw5UzB1bVpyVVpGNEJSSUo3UlExUzR4RVQ5WUtYdXJSMnVzc1hYQVVpWWhGWkhyV3BKa3g1QTR0YWNDeU5xYV9SSjdnWC1LeEE?oc=5",
+        "practice": "FP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-08",
@@ -6519,6 +6480,8 @@
         {
           "date": "2026-12-12",
           "day": "Sat",
+          "practice_status": "FP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6568,12 +6531,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) 'close' to returning for MNF",
+        "title": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder) ruled out, Bhayshul Tuten (ankle/foot) 'close' to returning for MNF",
         "source": "Yahoo Sports",
         "published": "2026-12-12",
         "impact": "positive",
         "summary": "Positive health update for Bhayshul Tuten (ankle). He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOeFYwS0o4ZTlqRUd5UllIMGpwb3htVVFfNThEVFJUdm9oT3NZd3NzUUNHbWtCbDVYaGRUV1Bwd0tQQzlFU0tWdGVRM0Q1T05hVnZ5RVJIOE8tcWlDT0NpTnR1VmNLLU9JUUk3eE45dXM3Z2hDOXlYZ1NCNTd3eWNGcWxrWWNqOWVCWFZYWnJHM25rakNCVE5JZzdOeHM5UmNwX2VyY05HUURjc2ZpWmE3ZFdEV3RYdnhmTVF3V0I4U1hQRkVqUzdGVnlNMnY1em55aC1uSlNJSmdaQ0pRRk1PNXFzM3hIVFdWdGkteU9vZHFIbDhqYkNidFNaVEZsdkIwUjdiQ2IyMnl5SzB6ZW13SVREdnVfMmkzNVpKbTZidDNoUGt0LUNjNTEzbHNKOVpNSXo1Y2dzWUtzM0tGZm9RU2ZXTVNFcTYzem50RFdn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdXlsTXJXWHdFVFNhWXVkOV9UaEpqVXZJNTRUb1o1Tmk3UXh3TDZWRDZFS1Z2S0stT0RHTzF6LThkeVJLbExqNzVtSFA1X08tS05DUFBBTm9HejlrejlKZWxHS3dNVUJUVzVsU1Fvb25TSjB4VkZscHJEOGxjS1hNSlhCQzhXOTd6Tld1ZGpDeWFmMjRtRFdSbVlUWDNGbjRNQjFzc1d1UmotUXZzNnZ4RWUydmR2RnN3NXhrTlNrRldKVWxFNlNDZ2c3QjBJaFhJTDd0azh1eUd5aFVtUF9ncTJtbHdXMTVxM0xZQzRNRGpJY2JBYWFJd3U5bEZNUTdxSk85WHVHa2Jzc1FBV2ZzRmZiSlJra0E4MnlxeWVRd0d1OTdXaUx0cGh5emxuZXhjVl9ySG5sc0gwNGhfZVdhazJBVGpRNnktcHBJUjNZclliUFp6SDdWMkxZOA?oc=5"
       },
       "history": [
         {
@@ -6598,37 +6561,6 @@
           "day": "Fri",
           "practice_status": "DNP",
           "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-12",
-          "day": "Sat",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "7536",
-      "gsis_id": null,
-      "full_name": "Quintin Morris",
-      "team": "JAX",
-      "position": "TE",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Ankle",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-10",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-11",
-          "day": "Fri",
           "status": "QUESTIONABLE"
         },
         {
@@ -6787,12 +6719,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Saints bring back Louisville Kings Kicker Tanner Brown amid Charlie Smyth's hip injury",
-        "source": "UFL News Hub",
+        "title": "Charlie Smyth Questionable to face Carolina",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-11",
         "impact": "slightly_negative",
-        "summary": "Charlie Smyth has an injury note (hip). Monitor practice reports before kickoff.",
-        "link": "https://uflnewshub.com/ufl/saints-bring-louisville-kings-kicker-tanner-brown-amid-charlie-smyths-hip-injury"
+        "summary": "Charlie Smyth has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://www.thefantasyfootballers.com/news/652675/charlie-smyth-questionable-to-face-carolina/"
       },
       "history": [
         {
@@ -6811,6 +6743,47 @@
           "date": "2026-12-11",
           "day": "Fri",
           "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-12",
+          "day": "Sat",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "11655",
+      "gsis_id": null,
+      "full_name": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "position": "RB",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Hamstring",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Strain",
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-08",
+          "day": "Tue",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-09",
+          "day": "Wed",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-10",
+          "day": "Thu",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-11",
+          "day": "Fri",
+          "status": "IR"
         },
         {
           "date": "2026-12-12",
@@ -6874,12 +6847,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Steelers RB Rico Dowdle is questionable to play on Monday night",
-        "source": "Yahoo Sports",
+        "title": "Rico Dowdle Receives questionable tag",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-12",
         "impact": "slightly_negative",
         "summary": "Rico Dowdle has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdNdUJCU2drX2RaVUZRRzFLMDJmS05KeE5RZ0FRR3RiSTh5NEdxdVJkdm51RlVBVHhHYjBWeGJUS3NDSlRBMkFrdHFEbnEwR2U3eHRJZlhpb1FnMnpXWEpSQlU1SlRSZ2lFdWUyVW5tNkNQcW84VklobXZScHRsbmNiakxSYTZTQ0ZDN0JycWpsckk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3hYaWdHbEtsaGFqd2pmMHhGT2FXbUFlWGtKVFlTYTc1U2gxbmdqUEh2RWZkbWxGZzBaZTdNNVBENEZ4NW04dVF2RDJSanAxRkY2OGpWQ3o1QktXSGMwN2dMOGhVTFViT2VFemwtcWlJVmZjYXB1VGtPWWdLQVBTV2RJMnowLTFjd3BqY2h2Szl1UQ?oc=5"
       },
       "history": [
         {
@@ -6969,14 +6942,6 @@
       "status_note": "From this week's official injury report.",
       "notes": "Tendinitis",
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Mike Evans Injury Update: 49ers WR’s Week 14 Status Revealed",
-        "source": "Yahoo Sports",
-        "published": "2026-12-12",
-        "impact": "slightly_negative",
-        "summary": "Mike Evans has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHdFRzdDbXdXcnV1ZVdud3k1Z0k5VnRGd29LUEFYNlFJWUN2bG5pODFvaDZjbUtuVFp0X3BZMUlsc1BEX3dmakItejRPQ1N1WXI2QlZHenBRSjRTeHN0eDhhTXJwQ0hTS0ZTNjd2RnlnR3ZmTndZTDFRNmFDSGFSWUk5cE4xZw?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-09",

@@ -2102,7 +2102,7 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "status": "IR"
+      "status": "QUESTIONABLE"
     }
   ],
   "12539": [
@@ -4210,7 +4210,7 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "13418": [
@@ -4426,6 +4426,8 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
+      "practice_status": "FP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
