@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:45:23Z",
+  "generated_at": "2026-12-14T01:05:57Z",
   "season": 2026,
   "week": 14,
   "season_type": "regular",
@@ -5309,12 +5309,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Rashod Bateman (illness) officially inactive for Week 14",
-        "source": "FantasyPros",
+        "title": "Rashod Bateman is inactive for Ravens' matchup vs. Bucs in Week 14",
+        "source": "Ravens Wire",
         "published": "2026-12-13",
         "impact": "slightly_negative",
-        "summary": "Rashod Bateman has an injury note (illness). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGdFQkdXY1BWUlpQYW9uWUY2VjZMbHBLOTF6eV9mTUN0TGI2ZU5OanlTcW1tbXJ4NXIwVkRWODZreEV6VnZIYVpzMjU3ZGI5NEJjVnowZDdQTWc1WmV6RnFFanAyNG9hVHYwc1N4TUQ0M0tXbHVTMlVVUG01eXY4WFJOVkd5aVJ0RmtWR1lVaVpUSHFSNVBLYTZnVHROSEHSAaQBQVVfeXFMT1laYUxzaVRYYXUydkNfZUVveS04dk4yOS1uVXhXSGx4ckpZMXNfVUc4aWxlYkNlX3k4dmoyVVBKOEt6LVJVbk53c0lhNU1RVUVEdnFtcEljakwwZXNPZF9SUENONEhXTk5WOUZndHhEUG5pcnc0M19wOXdSUUV0NkVlVVROSTBqUkVGRFFGeVQzeFBWQzhaVHNsZWdkZ3ByWnFSMFI?oc=5"
+        "summary": "Rashod Bateman has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSlFCT3hWT0tJajQtaGMxOEg2OWNTTW16d1RCLVlQOUpSTmJXSjhwRnZ3OEZXcWFQMzhoT3NaREtOenlGLU9oWWEyU2ZRU3JPSTdVcW00YkIxR2VnYmN0dEZKd0lsZVlwN2FjUmpUX1BfUXRxemZJSUt6Y2JBUU5oTUpHWHJEc01xaWZzSXhHX0c3WmQwdXVkY3hTaTE3dkpLbzR4MEJfWjl3bFFZMEZVa2ZfWml2dElhRXZoZFRlRDNDZHg4cERFRXBwT05fN0RLam1Jb3l6SDNrcDZPNEhPN3lR?oc=5"
       },
       "history": [
         {
@@ -5344,6 +5344,27 @@
           "day": "Sat",
           "status": "DOUBTFUL"
         },
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "13402",
+      "gsis_id": null,
+      "full_name": "Skyler Bell",
+      "team": "BUF",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
         {
           "date": "2026-12-13",
           "day": "Sun",
@@ -6046,14 +6067,40 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Detroit Lions Release Troubling Injury Update on Sione Vaki",
-        "source": "Yahoo Sports",
+        "title": "Sione Vaki Won't return Sunday",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Sione Vaki has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEQ2c1czNHd5QjlxQngzUkpmaFEtTmQwaFRJVDUzcTRxUU93dk5CV2FPeVJiVVMxbVVtQ2I5bjF5ZDQ4czdpTElFSm5fb1RoUHFuelJYQi1BcUxaSGRJRXJKRk9TdlpOdGJIWTl1ZE55akpkMlZjTWYyX3ppMnhZZVNoRFFwbV9ITmc4bTVUalEzTE9ET0E?oc=5"
+        "impact": "negative",
+        "summary": "Sione Vaki is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNby1oWFNNWWFYN3poQVd1TGJraEVKLVBwRGZoOFRtcTFCYmVzSTdLak0zcnV1aXdwVFhKcldGcGxCZmRxVHVnUVBIcHdUMWg4QkV0U0RTZm1HMGxMUG03d3lRRFhSTGs5V2FBbHRVVjZhMXBrZU83NDJ5RWgtbVZCTFFUbXFzQzQ?oc=5"
       },
       "history": [
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "11581",
+      "gsis_id": null,
+      "full_name": "MarShawn Lloyd",
+      "team": "GB",
+      "position": "RB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-08",
+          "day": "Tue",
+          "status": "OUT"
+        },
         {
           "date": "2026-12-13",
           "day": "Sun",
@@ -7899,12 +7946,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Dyami Brown Injures knee in Week 14",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Jayden Daniels’ Commanders WR room takes another injury hit with Dyami Brown getting carted to locker room",
+        "source": "Yahoo Sports",
         "published": "2026-12-13",
         "impact": "slightly_negative",
-        "summary": "Dyami Brown has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkRKYTFjZV9zWFlfdExHaTNraER3VVBJb1FYQW1UUGp0b3p0WG85VUVOMkJBQjJtallkS092TWIyMVZ2V0lWU09kR3VxZDRHU0dwX05yOEVaQ2NhNDZLRDFYMXo2aUZlcldTbF9pRlo1NzNpZWhlQ2F5WC00SFVZeGpia25aYmgwSHFQWEhYOA?oc=5"
+        "summary": "Dyami Brown has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVEtTnBYS1lSN3JuTGJMUmVUa0JITHA1TGhMWGloUGVFcF9tei1iYjdUMWtDS0NNUVVOMHJuVWZDb0YtTzY0YVBCTWZaZFgtaUJFYldiVmNwX1Q1ODdNdlVacHE3a3NxX3VrY01FRnBYX0R6d3BpOUVwZ3VkcGJuR051S2FFYnJqai1fNE1hUQ?oc=5"
       },
       "history": [
         {
@@ -7954,12 +8001,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Bears TE Stephen Carlson doubtful to return with knee injury",
+        "title": "Bears TE Crisis Deepens as Stephen Carlson Exits Dolphins Game With Early Injury",
         "source": "Yahoo Sports",
         "published": "2026-12-13",
-        "impact": "negative",
-        "summary": "Stephen Carlson is dealing with an injury (knee) that could keep him out. Check his status before lineups lock.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzNlZGZSZ3RjN0UtWDlhb2x4N0VmYjRWbGktMUVfbnkzMDBqZjRBVFkyNVU5NVJkdXgyeHNqVi1FN043bnZ5Wnd6RGVsdWl2S1dCanh3QjllS1I0d25TbTFkdjMzd3VJeUo4eFd6ckk3YkpaQ1QydEE3NnozV2kyRVBXdXlLUGpUMENzSG5iZw?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Stephen Carlson has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmFFZGRsT0FHaDgycmVnTWRZQ3BPMkx2WDhuc3UzQ1hGNDJJZ3AxTUpGVXc4SjV1cWpudy1UMVZYNHhDaktXMWRJTGZIZkc0Z09yLW1COFk4SEZubXVrNEo1UGUxSXgtM0RybmJSSWt3ZFc3MHF1eDhUWVVHWTRpQU1ndFpENEFfQXE3OA?oc=5"
       },
       "history": [
         {
@@ -8104,15 +8151,15 @@
       "practice_status": "LP",
       "injury": "Finger",
       "status_note": "From this week's official injury report.",
-      "notes": "Fracture",
+      "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Josh Jacobs (finger/ankle) expected to play Sunday",
-        "source": "FantasyPros",
+        "title": "Is Josh Jacobs playing vs. Bills? Final Week 14 injury update for SNF",
+        "source": "Yahoo Sports",
         "published": "2026-12-13",
-        "impact": "positive",
-        "summary": "Positive health update for Josh Jacobs (finger). He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmFSS1pYcHRfN08xdkdYblRhTmlrTDJ5ZkNBRFlmTXBFOGVhUEstNC1abGxRXzNGU25qSHFhaUJkUnlEZVZULWlpTXlpaEdxb25MdXBJa0NPWThlMnA4dUwwMTRIa0FKNXVoLUpWYnJmbEdPQlZodW9ZVHdfcG1URTlrc0ZCMEdzakFIaENIUFJ6V3lSaTNfTTFvTdIBoAFBVV95cUxQTnRUUmxIdmdHX184V0dlS0ViSmlLd1BiWDVuWGxEWmNDWWRoTzd4VGxQTi1jVUpWQ3FENVBKWGxtcUJ1QmtGTmVldUpHa3JVOWl5Z3NSTWRNZm11S3VrZ2FONHlDTnFYRUpLNUlwMVZMRWY5ZGxhSmczM0gtbHZHNXZDZGdNQWlEQ1JsVDFUek9ZOXo2WmZNSkRhYzVOeWZh?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Josh Jacobs has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzE2Zlo3ZGZRT1VqS0VwVnhyb3o2dHNIazZXdEoycjlNRk9QQzFSUTdsY2czSllqSms3N3JheklUOWVFTGVtVjBDUGpYMDR0V2t2bV8zbWxyOVNfaEpaYk9zLTNKeVM5Uk56N3lpaTUtU2FPaWJ3cDVmLUZGYWYtQmJyTXp5Z2s0?oc=5"
       },
       "history": [
         {
@@ -8184,6 +8231,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Ashton Dulin Hurts toe Sunday",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-13",
+        "impact": "slightly_negative",
+        "summary": "Ashton Dulin has an injury note (toe). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkt0TTNxZnNBRFk1Vk83aXM2NV9BT1paek1YOV9HeUQwM2RyYlBQSWdfdUtYdG5yeVJheUwxdXJXcDY3OXp1djZYOVN4RnBQVmxaQmtKemkySW4yUUk3bXNUMk9YYXhHcElZVkU2SzkybUV2U0xySGg1S1VpZVR1R183bkxBTEk?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-13",
@@ -8206,12 +8261,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Will Bhayshul Tuten play in Week 14? Injury update, fantasy advice for Jaguars RB",
-        "source": "The Big Lead",
+        "title": "Is Bhayshul Tuten Playing This Week? Jaguars’ RB Injury Impacts Fantasy Lineups",
+        "source": "Yahoo Sports",
         "published": "2026-12-13",
         "impact": "slightly_negative",
         "summary": "Bhayshul Tuten has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3djZ3ZOd2hqc1BsS1hzMmNiamxjb085UkpOU0V5MDYtYWVjYVpIdXk2dWNQWFBDellOakVROFR2NnVKVGhEeC1yQVpSYkZQbjBPbUpLckdVTjRGZ0NHY0hIdEFGWW9PcXF3T19EZ2pBY1p5YmU4TFgxUmZwbWRwRHVrYVlJOVVxbzlJTkFjUnAxSWlvZDdR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXpnU0hkVTludlN1VTJYZFQ5Z3UtdUswenJsUkNjLVBRR2NBU0FKVkFQaVhPRlhPVWxTMW16R05sTlN4S3N3T1dMOXByUS1vcHRpSy1MUUJvOElIZ0NuWUVKdlN1UnR2bGlpdm1LazVNVzJSM2tsZzhaOU9Kazk5NHhubWptZDVUMnNNRy1VZVZvMUhIRnZz?oc=5"
       },
       "history": [
         {
@@ -8243,6 +8298,75 @@
           "day": "Sat",
           "status": "QUESTIONABLE"
         },
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "4046",
+      "gsis_id": "00-0033873",
+      "full_name": "Patrick Mahomes",
+      "team": "KC",
+      "position": "QB",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": "FP",
+      "injury": "Hamstring",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Patrick Mahomes Talks Injury Scare After Appearing to Hurt Hamstring in Chiefs' Loss to Bengals",
+        "source": "Bleacher Report",
+        "published": "2026-12-13",
+        "impact": "slightly_negative",
+        "summary": "Patrick Mahomes has an injury note (hamstring). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWtwd2tlendialVJQUpNMmpVS3VmbXZxSmltb1ZVQWNMUmpCbWtjcl84NndFTWZLUjYzQW9rbGhzUWNacUk3djhaVXlINmZMZlBGelRKTzA0dkJzRUpCZURkSktya09fTXUwWXBxanY0ZFB6bUQ1eTlCQmZsdUhCWV9oVXlmNjlmeE1qbm9QZWh4Q3paWXo1N0RKZi1IeTktZDVfdUJGbDVNbjc1c3JQUkhvQ0xDZFdRR0o5RWZUQlAxMENLSW5pckJn?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-10",
+          "day": "Thu",
+          "practice_status": "FP",
+          "status": ""
+        },
+        {
+          "date": "2026-12-11",
+          "day": "Fri",
+          "practice_status": "FP",
+          "status": ""
+        },
+        {
+          "date": "2026-12-12",
+          "day": "Sat",
+          "practice_status": "FP",
+          "status": ""
+        },
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "practice_status": "FP",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "12483",
+      "gsis_id": null,
+      "full_name": "Jack Bech",
+      "team": "LV",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Concussion",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
         {
           "date": "2026-12-13",
           "day": "Sun",
@@ -8330,6 +8454,27 @@
       ]
     },
     {
+      "player_id": "7090",
+      "gsis_id": null,
+      "full_name": "Darnell Mooney",
+      "team": "NYG",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "7021",
       "gsis_id": null,
       "full_name": "Rico Dowdle",
@@ -8343,12 +8488,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Steelers RB Rico Dowdle is questionable to play on Monday night",
-        "source": "NBC Sports",
+        "title": "Steelers Injury Report: Two Defenders Out, Rico Dowdle Questionable vs. Jags",
+        "source": "Sports Illustrated",
         "published": "2026-12-12",
         "impact": "slightly_negative",
         "summary": "Rico Dowdle has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjRJb19FS2piS1VNSW5ZeFJYT1ExZVlkUGJTME9YUWZtNGZWRVdnclJQRVIxeExWWDBvSHdLWnVNQlpiX3JKa3dNSzNRQmZnQVRZd1M0aloxdVBtdWJVR1ZERlZwVC1udTNsQzZmV2ZHeDBlalNNaTVra3RVRVljelBsTUg4amg0dmRHek8xdDlpQUhTTDhmRWJQUDh6NWRobFRrWTF1OWg2WnRyRGJZX0x2TUJGUEp5V1E?oc=5"
       },
       "history": [
         {
@@ -8386,6 +8531,52 @@
       ]
     },
     {
+      "player_id": "8861",
+      "gsis_id": null,
+      "full_name": "Irvin Charles",
+      "team": "SEA",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Concussion",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Seahawks WR Irvin Charles ruled OUT with concussion",
+        "source": "Yahoo Sports",
+        "published": "2026-12-13",
+        "impact": "negative",
+        "summary": "Serious injury news for Irvin Charles (concussion). Expect him to miss significant time.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlY4Ty1GaFdaTmdzTHNBNkxzNVJhQjFGdXZlaEt0dFh4MzdyZElMcWUxT3ltMXFWSXZYVkdKU3FtdXdBbHFNcUhBaFNxdWpWWmhreU9QeWh1TEVQY05SZk54Vzg2S19tZlcxb2pNVmduaVlzdHZCdkRCVW5KcEZwb2ZRWFM4WVZ4cnFCRQ?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-09",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-10",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-11",
+          "day": "Fri",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-13",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "5872",
       "gsis_id": "00-0035719",
       "full_name": "Deebo Samuel Sr.",
@@ -8398,14 +8589,6 @@
       "status_note": "From this week's official injury report.",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Is Deebo Samuel Sr. Playing Today? (Injury Update, Betting Impact for Rams vs. 49ers in NFL Week 14)",
-        "source": "Sports Illustrated",
-        "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Deebo Samuel Sr. has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzFsdEZUMWk0aTJCcnczcFlZQ0YwSXcyMkt0ZzhlSDY1R3ByZnlwMklvNnZlVWIzYi10dzhHeGVxWWNUSFlWVnF3cmxtdXJuTEc3YVVvbl9GZDFScmpPQzlJX2xnSnB0T0FlYnRfcEhYQjdRZkdRYXpzdER3Q0kwbGY2MmhQbERDbG1uRm9HUjAzYlZtZmFhdnY3ZUduUzU2SC1ramcwVVM0RmV1b1E?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-08",
@@ -8459,12 +8642,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Mike Evans (Achilles) active for Week 14",
-        "source": "FantasyPros",
+        "title": "Mike Evans will play in Week 14",
+        "source": "Yahoo Sports",
         "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Mike Evans has an injury note (achilles). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUg4c3ZHbjB5ckhLb05LNDJ2NlpqTm4yRFVhdjFpd25wanduUHlTbjJTREpMVkt5cktVZkFMWGpaY0x6eDJqc3ZEdEpEOXEweFZVN0lQU0hzVjVvSDVZU1k3VXpUeHItSGV2V0dMdDhOWkM5QmxydnZ3azFIUzZqMHJyM0pMQjZKeHfSAY8BQVVfeXFMTUJpVHNrc1BMbXYtMnZpdVlVOTBDSmdNcVA5bHJaOFF5R21kdzRLR2wzaEE0VzluZHdRYlV0Q0h5SkVCb3lJMF9ibW9WcFZBcTdmT2J0M3UzbC04Y3ZIb25kT1FIUFJmVmx6RHVSbjlhXzRBZ1JlOWhNc1RjNjFpbTc2X1BrRUVfM2RQb19JZ2s?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Mike Evans. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQm1nazdkYkd2emU3SVV0dWZyMHpuQ3g5QnAyUE5BWTBEaWxPWlRmejl4aW1wTXUtcFg3R2Fmb3ZCcE52bG0zVjdMVzNyNmNQVjNpc0hoM1ktZWVnNlI0N0NlZTVFd3ZSTTVuWnFVX3V2X2FQNmhVUmxLeWZfcmNrdE13?oc=5"
       },
       "history": [
         {
@@ -8597,54 +8780,6 @@
       ]
     },
     {
-      "player_id": "4046",
-      "gsis_id": "00-0033873",
-      "full_name": "Patrick Mahomes",
-      "team": "KC",
-      "position": "QB",
-      "status": "",
-      "game_status": null,
-      "practice_status": "FP",
-      "injury": "Elbow",
-      "status_note": null,
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Will Patrick Mahomes play today? Injury news, update for Chiefs QB",
-        "source": "Yahoo Sports",
-        "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Patrick Mahomes has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-play-today-injury-123053800.html"
-      },
-      "history": [
-        {
-          "date": "2026-12-10",
-          "day": "Thu",
-          "practice_status": "FP",
-          "status": ""
-        },
-        {
-          "date": "2026-12-11",
-          "day": "Fri",
-          "practice_status": "FP",
-          "status": ""
-        },
-        {
-          "date": "2026-12-12",
-          "day": "Sat",
-          "practice_status": "FP",
-          "status": ""
-        },
-        {
-          "date": "2026-12-13",
-          "day": "Sun",
-          "practice_status": "FP",
-          "status": ""
-        }
-      ]
-    },
-    {
       "player_id": "4033",
       "gsis_id": "00-0033885",
       "full_name": "David Njoku",
@@ -8714,12 +8849,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "“He Knows It’ll End His Career” “It’s Over”: Fans React as Insider Speaks Out on Matthew Stafford Playing Through Arm Injury Ahead of 49ers Matchup",
+        "title": "Matthew Stafford cleared for Week 14",
         "source": "Yahoo Sports",
-        "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Matthew Stafford has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/knows-ll-end-career-over-183557637.html"
+        "published": "2026-12-12",
+        "impact": "positive",
+        "summary": "Positive health update for Matthew Stafford. He is trending toward playing.",
+        "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-cleared-week-14-002702575.html"
       },
       "history": [
         {
