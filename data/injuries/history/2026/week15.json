@@ -1095,6 +1095,8 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "OUT"
     }
   ],
@@ -1507,6 +1509,8 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -1515,6 +1519,13 @@
       "date": "2026-12-15",
       "day": "Tue",
       "status": "QUESTIONABLE"
+    }
+  ],
+  "13321": [
+    {
+      "date": "2026-12-15",
+      "day": "Tue",
+      "status": "OUT"
     }
   ]
 }

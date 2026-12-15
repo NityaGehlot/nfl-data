@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:50:06Z",
+  "generated_at": "2026-12-15T21:45:40Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -2998,12 +2998,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "NFL news, live updates: Packers TE Tucker Kraft likely out rest of season with knee injury suffered vs. Bills on SNF",
-        "source": "Yahoo Sports",
+        "title": "NFL Week 15 Injury Report: Tucker Kraft tears MCL, Judkins still in protocol, Trevor Lawrence concussed",
+        "source": "NBC Sports",
         "published": "2026-12-15",
-        "impact": "slightly_negative",
-        "summary": "Tucker Kraft has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHEtVUM1WmlNMFpFQ3hwNHJzQV8zd3RJS283U1VDNlpmYkRLTGZ5clBVX094QXNwVUE1a1FuM0Z4SFNlVnJlaUZ2R1hPTHo0dVVsY2NNdUcyNjd5Y0xKdnZ4RDBQNVRSZ0owVWNlR0JMOGVFNUc1WXFwQjRZQXBZcTFCTk1yU28?oc=5"
+        "impact": "negative",
+        "summary": "Serious injury news for Tucker Kraft (mcl). Expect him to miss significant time.",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3BlNzQ2Z0xsRmkwbHhObGQ4Ym9YQjZlemxXZEZ3aXRZWE1WOWJXems0TzRhX1hwMzlmZVp1R1VBUEpmOEZzNU5tOXozblFTY0VVRHM2d3BxYjl4Qi1Pbl9PV21LVFE3cU1HZkktNzRCRC04RFFablZoS3dfNGZmV3dnUlFDd3dxV082MmZEM0tuTFdBV3RiRVgxRHBDWUhfUUtDWlR1Z3g3R0tOTEE3WEF2d2wyeThSTEhIOEJRTXVLQ2pXd0ZCcWtNQ25abnluemxHSnhBZEkybm45MzhBX1BB?oc=5"
       },
       "history": [
         {
@@ -3352,15 +3352,27 @@
       "position": "WR",
       "status": "OUT",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Back",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Tre' Harris Limited to kick off Week 14 prep",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-15",
+        "impact": "slightly_negative",
+        "summary": "Tre' Harris has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWi1ydDF6QkFyYVY5SFM2ZEFEbHVabTJUX3lKLW41NDBDY0I0TE43dWdISlRyMXdIZnNUaFpFUV9GUnlBN1J3VV94S0l5cWJjVmgyY28wdzdZVzNnMkZ3UUVuNHQwT0c2SFd0cXEtUGR5dkdNM3llSDYwWURiYVhtVzNkX0tyT19oWGdMYTVoS1c4cVlvdkVWYjdB?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
           "day": "Tue",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "OUT"
         }
       ]
@@ -3375,6 +3387,27 @@
       "game_status": null,
       "practice_status": null,
       "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "13321",
+      "gsis_id": null,
+      "full_name": "Dan Villari",
+      "team": "LAR",
+      "position": "TE",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Undisclosed",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
@@ -4468,12 +4501,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Updated injury status of Raiders WR Jack Bech",
-        "source": "Yahoo Sports",
+        "title": "Jack Bech in the NFL's Concussion Protocol - NFL News | Fantasy Football",
+        "source": "RotoBaller",
         "published": "2026-12-14",
         "impact": "slightly_negative",
-        "summary": "Jack Bech has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFExd0xTYmF5c0ZzWWRPTlFmUHNydmZOZi1IcnJad1NJUGJEOHotVmpWYUsybF9YVnkzRlVLYjdfLXhzeGhPcTRCZndqV2xpY3JFam1RRFdJMUZ0ak1aZDZMc3NfUU1YLVQzeXYtcFMybVppZmVFdzN4ODhFYi04b01WXy1EY1lzeXNvc3ZR?oc=5"
+        "summary": "Jack Bech has an injury note (concussion). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFV0a1FaVkhaUEktSmN0OXo3Xy1RYVAtSlJaV2hzbzRzSkZNaWhtT1A4cnN2S240emlzWlRUNFA1VXVGSkEyTG94dnZYdEJLYm9iZUl4cVRoU1FaVDR6TEVtUXd6NHNlTkg2S3BucGtqaXVERUpSLTZqeUxhS0FTNXJGa2tqUQ?oc=5"
       },
       "history": [
         {
@@ -4547,12 +4580,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tommy DeVito clears the air on status for Chiefs game amid rib injury",
-        "source": "Yahoo Sports",
+        "title": "No practice for DeVito (ribs) Tuesday",
+        "source": "NBC Sports",
         "published": "2026-12-15",
         "impact": "slightly_negative",
-        "summary": "Tommy DeVito has an injury note (rib). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEQxLXdEdHhGcFVqV2NrZTA1RDZJd1BJc1c4V0swZ09CZHh3eC1TSUFXSkJxVmYtV0dGbXdSOUpoMmg2Tm5TSlFNMkN2bVA5UlNWaWg3bGVSRDByN3BCV3o5cV84VE1tT2lScDdVb3ZQQkhBR2cxRnMtMmRMZkRGeGlIWmhWU0Z3S2hV?oc=5"
+        "summary": "Tommy DeVito has an injury note (ribs). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXc4akpxX0c1YWx3N0J4QS1NanZiU1Y1Z0dKR0hsRzB6R2d0V2ltSTlVNF9KOHhIZ2FvLU03NzdCUWwzNTBpOGVicDF3VVljaTQ5YzlPRjVCNkVPdWhLNDFGMjV5U0VYWWE4SWFxS2o4dVA0bGZlQnc5bkF0NkdNOFEtUTd1dFZlUHpkVWdPMXJQRkdYR2dwXzY3ODBmZXdoempJ?oc=5"
       },
       "history": [
         {
@@ -4694,15 +4727,27 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Achilles",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Mike Evans (Achilles) listed as DNP on Monday",
+        "source": "NBC Sports",
+        "published": "2026-12-15",
+        "impact": "slightly_negative",
+        "summary": "Mike Evans wasn't practicing (achilles). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUhySWxhQ2hORkVobXpTRnRDTk1uUFFrVzk1em9GRWtKVmQwUlIxYjlobWphZDhKOTNfSk9NUnRSRVpPZ04ya2c4UkxUMFkxVGZJNmtWb25aSmdkQWRyWFdGUnF2b2tlLUNPQ29ubmxqYVZJUUFaNFFWZnBMeVNRVXRuSnRHY3dXN0R4Z3BEUEFnR1IzUjVlaklxcExjT2pRdzI0U2M3U2tjOENVWEE?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
           "day": "Tue",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
