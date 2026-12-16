@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:45:35Z",
+  "generated_at": "2026-12-16T18:46:33Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -2956,12 +2956,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Kraft reportedly suffered significant knee injury",
-        "source": "NBC Sports",
+        "title": "Tucker Kraft Injury: Fantasy Football Waiver Wire Pickups (Week 15)",
+        "source": "FantasyPros",
         "published": "2026-12-15",
         "impact": "slightly_negative",
-        "summary": "Tucker Kraft has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0xZbzQtUXBveUkwaVdoQTRZQ2dBR0d1YjRjaTJSa1ZlRnFxb2tpOEctSWVZMUV1VHhCVjIxV0NWUHpnUlNmMEpXYUN0MUlqNTZfSlVLQnlHSFV0Uks1Y2VRMmpSM0NpTGhGLWl5V3RJSkh1QTg4REVLYVIxV2JxZ2dIVUJPcnU5cEZrY0FfMmljUm04c3RxbFlvQlozbHVEenB6MF8xSjdfTEhpWUxrbi0yeG9pVFM2cGtfY2hiQVZzZ2JXelVPSnFhOHdfNWpLdXZB?oc=5"
+        "summary": "Tucker Kraft has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenlKN2t3SG5Ba1k4WDQ1ejdKaENURVQzOGlTdVMtR0ZtNG5wQ09UclUzdldmdEpodGMxMmJrNUpxVV9Wd0gtSFdaQmNUUGc4eGFDMnJyVVVlTXJDeDJwTUN6aGJZbm95dGlmUEpFZkJIenVBU19vQ1drRjJfR1pHN2JSekVOclk0SGJpX2ZxOWdfbjJvQ1JKQnZfN3Mwam9ZbFBvakNwcUlTQdIBrwFBVV95cUxOX2NxWXg5RnBQdE5tRzFVRlc0eEVORFIxZzJTcENSLU5vUUJHV19XOEFMR1NhQVRXTDdfZDdiQVFMUVg4MWtlMVNvNFlxWkhnUXFLbmItX2g1SDlVZDZic0pnaV85VVd0cHFrMlFYblhTT2EzTDRkU0lsOGhYRmlHRk51b2NzU3AzZTUzOTBWdy1sMmlmcEU2eS1pMVhVSjNtX2l5VXZiN2tIdjZabkhv?oc=5"
       },
       "history": [
         {
@@ -3316,32 +3316,6 @@
       "injury": "Knee - MCL",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Sprain",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "DOUBTFUL"
-        }
-      ]
-    },
-    {
-      "player_id": "12495",
-      "gsis_id": null,
-      "full_name": "Ollie Gordon II",
-      "team": "MIA",
-      "position": "RB",
-      "status": "DOUBTFUL",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Ankle",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": "Soreness",
       "injury_start_date": null,
       "history": [
         {
@@ -4134,11 +4108,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Back",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Tre' Harris Limited in Tuesday's practice",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-16",
+        "impact": "slightly_negative",
+        "summary": "Tre' Harris has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3pGSGJBOFFPVkQyTy1haERiNFhwSTQ4THprNl9JamZJMm5XNjZ1UndTMDZtNW1jWEtpV2p5Z0twbXMwWUdwRWZZdTVkUFEydXRKWFNIU0tqZ1BVVzBLanFnVVdTN2tqVGpWbFdvbVRrMEZuOXNPZUdKcmVNQlhvSU1Fa3VmYnJQRGY0Ymd3SDZjNzZD?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
@@ -4150,6 +4134,8 @@
         {
           "date": "2026-12-16",
           "day": "Wed",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4201,14 +4187,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Hafley: Caleb Douglas (quad) is day-to-day",
-        "source": "NBC Sports",
-        "published": "2026-12-15",
-        "impact": "slightly_negative",
-        "summary": "Caleb Douglas has an injury note (quad). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWZjQm1vQngzcXF6THpkNTd5NUJYMkxxYXBPV0hodVotZGduLXFiSFdQdjFjRHhMbGtNb0R2ZkpSLUhSS1FPdXhNWV9FX1BVcDBVOEtVS1luZGdYLWFwX2hWQVl4RzkwMVJRLWlkVkVEQVltY21mWUM1WXZScGlkaHNmWGphVnlyTnRHVkxqaUttU05Wb21pUTA0enN2OElRZHBrd0ZHQUE?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-15",
@@ -4223,17 +4201,17 @@
       ]
     },
     {
-      "player_id": "11056",
+      "player_id": "12495",
       "gsis_id": null,
-      "full_name": "Jared Wayne",
+      "full_name": "Ollie Gordon II",
       "team": "MIA",
-      "position": "WR",
+      "position": "RB",
       "status": "QUESTIONABLE",
       "game_status": null,
       "practice_status": null,
-      "injury": "Quadriceps",
+      "injury": "Ankle",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
+      "notes": "Soreness",
       "injury_start_date": null,
       "history": [
         {
@@ -4308,21 +4286,19 @@
       "position": "QB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": null,
       "injury": "Ribs",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patriots QB Tommy DeVito misses practice with injured ribs",
-        "source": "Sportsnet.ca",
+        "title": "Mike Vrabel lays out criteria for Tommy DeVito to play with rib injury | Karen Guregian",
+        "source": "MassLive",
         "published": "2026-12-16",
-        "impact": "negative",
-        "summary": "Tommy DeVito wasn't practicing (ribs). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW1ienRZUURzOFlxWXJ2T3dDbFJBNWE1b3lsQ1Q0QmxYV0VaWTY1OEs0MV9BcTRTVkdqVmZtT0VDVk5ubHpQRjJ6Z1JZcTN4dUNWOXFOenN6Rklwbm1LN21OSXR4Uzg2czMxcHdzM2VNZHhESXpRSEhlR2dDbG5lYUo1Skt5NWdqYWt0UVdVXzAyUW40aS1FUWtaX20?oc=5",
-        "practice": "DNP"
+        "impact": "slightly_negative",
+        "summary": "Tommy DeVito has an injury note (rib). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPblN3UlZpaHJWaFhIUGQ1cXYxbzB4akw0S1c1dDdNUkxRUkQ5c2U0TWY4TnNjLVlyOUIyZE8wV3ZmR2xxSTZCYUoyVElPSkxwR084ckw1dGtPUlpJOGRLLURQMTBvNFh3SFlpM29qYmJ5SmtIYWlfMUI2dHo5RnFnaEZwMFluR2NWN1REQ1JSVnRNYU5jMkRPTXJEdXJvaEt0clVmMm54RXA3a2NLVk5PVmdabmlndU5qb19LSGh0aWY0d05FV1c0cjRkTFM?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
@@ -4334,8 +4310,6 @@
         {
           "date": "2026-12-16",
           "day": "Wed",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4380,12 +4354,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Darnell Mooney Headed for tests on knee",
+        "title": "Darnell Mooney Suffers knee injury in loss",
         "source": "Fantasy Footballers Podcast",
         "published": "2026-12-14",
         "impact": "slightly_negative",
         "summary": "Darnell Mooney has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2xlZUNaUzZkVmc4c1M0VmNDTDZyQXYzaEhISVBQNS1QVmNHaE85N1J4Q0c3VUh3WVNvQnZrR2dXc3FkRjF3bUoyNGQ3OFY4M2h2UExLQjBBN3kzLUF5aUVhMXhray03Q1RTeWxHX3EwUWd5b3h6VjZST1R6UWNPSWFxM19jU2pGQVR6MFlYZlhfcGxH?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUY2ZFZ2QjMzMVhrYXlxMFhLVlM5M3BJSC1KVFplSTVBU2VsYldzVUhlLUFuQ0dCcVo2ZHhhSDJ5TGN2cFhJVFluSGVUWmpTc3RSZVJJalRtOTgxQ09zVGxBTXJscVFQRmp3NkhJRmVSamo5ME5BUDNZRTJqOUhBdTgtWFlzOEpZNWRWX0pIMjE0d3RaZDlmOQ?oc=5"
       },
       "history": [
         {
@@ -4655,7 +4629,7 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": "LP",
       "injury": "Achilles",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
@@ -4677,7 +4651,7 @@
         {
           "date": "2026-12-16",
           "day": "Wed",
-          "practice_status": "DNP",
+          "practice_status": "LP",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4695,14 +4669,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Bucky Irving Wears Walking Boot in New IG Photo amid Injury Rumors, NFL Retirement Speculation",
-        "source": "Bleacher Report",
-        "published": "2026-12-16",
-        "impact": "slightly_negative",
-        "summary": "Bucky Irving has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3dMRFdCR2s5VG5YcFluY29WYmd6Qk5TTkRRVy15cUptQ1NZVXU2bUZ5YUVQd1FyWlY2dGFHWjdsSGEzcGpzWjBuOElPMjRnc3hTVXUwMzZRRW0xWjFZQk9nN0twZHJoeUFEaDZmTnZoVVJQRjd1UldnMEpYdlJsTXFyZ2daTXJ5V1RsQmtmLU41LWpleWpLRHNIZ01wVzFHcUdJV2VuVndpZWFzYVYwSnB3YkZHc1dqWFVCM19kdHNhQkU2VHVkRHpLT0g0NFg4?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-16",
