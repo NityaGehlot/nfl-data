@@ -864,7 +864,7 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "11068": [
@@ -1160,7 +1160,7 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "12775": [
@@ -1509,8 +1509,6 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -1526,6 +1524,20 @@
       "date": "2026-12-15",
       "day": "Tue",
       "status": "OUT"
+    }
+  ],
+  "12765": [
+    {
+      "date": "2026-12-15",
+      "day": "Tue",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "13150": [
+    {
+      "date": "2026-12-15",
+      "day": "Tue",
+      "status": "QUESTIONABLE"
     }
   ]
 }

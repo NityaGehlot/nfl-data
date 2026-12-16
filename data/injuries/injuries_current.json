@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:45:40Z",
+  "generated_at": "2026-12-16T00:53:49Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -458,6 +458,35 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "IR"
+        }
+      ]
+    },
+    {
+      "player_id": "6451",
+      "gsis_id": "00-0035039",
+      "full_name": "Stephen Carlson",
+      "team": "CHI",
+      "position": "TE",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee - ACL",
+      "status_note": null,
+      "notes": "Surgery",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Bears place Devin Bush, Stephen Carlson on injured reserve",
+        "source": "NBC Sports",
+        "published": "2026-12-15",
+        "impact": "negative",
+        "summary": "Stephen Carlson is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemd0VU1mVUZpQ2JzWldvVDRhVFRjT2pQOWhpRFNFZHNtdEVfeXBkY2VCYzFVSGh6SVhyVnNhaWUzT0Ntbndqcy1ZX3AxSl91enRZeDhnSlI2dG9zbW9pWE5DTVdmVjNRUTRNZ3Y1N2QtMHBiT0otajlMWFQ5Y1cxOXVaQk1Gcm9OUlhob2hQZE8yd2hHZW95RUtBZmxqSHlEbFZWS0htU3BEN2M2TEp0YWtfMUo0MUtuY0xn?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-15",
@@ -1424,6 +1453,35 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "IR"
+        }
+      ]
+    },
+    {
+      "player_id": "12700",
+      "gsis_id": null,
+      "full_name": "Gavin Bartholomew",
+      "team": "MIN",
+      "position": "TE",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee - MCL",
+      "status_note": null,
+      "notes": "Sprain",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Vikings place Andrew Van Ginkel, Gavin Bartholomew on IR",
+        "source": "NBC Sports",
+        "published": "2026-12-15",
+        "impact": "negative",
+        "summary": "Gavin Bartholomew is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1Z4VGV0V0MydVFlT2xRSHZVUnJBV3IzbDQwb3NvODQ3RnBIcnAzYTRwR0FJRFY1Vlo5MFVxSlFZQ0xvcGQzYlVXdktTNDdEcHNRUEFNeDNfdjk4aHNTNnpKUTNid2NRdlQwUXFudHpINWh5dU1vT2FOVi1TblV0TTlSNHFGVDhmX0c4Wmk1VFQ3cU9TOTktZ0RBUTNXczRoQlhNbkxxaUsyaFQwdHVVbTk3Q3k5alE3?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-15",
@@ -2588,35 +2646,6 @@
       ]
     },
     {
-      "player_id": "6451",
-      "gsis_id": "00-0035039",
-      "full_name": "Stephen Carlson",
-      "team": "CHI",
-      "position": "TE",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Bears Reportedly Lose Third Tight End As Stephen Carlson Suffers Torn ACL In 29-23 Win Over Dolphins",
-        "source": "NDTV Sports",
-        "published": "2026-12-15",
-        "impact": "negative",
-        "summary": "Serious injury news for Stephen Carlson (acl). Expect him to miss significant time.",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHdPZk9RSmk2V3YwOG9Na1BLcGpaaWVxS3dNcTNDQ2FhYTB3eHZ2SlptRU1XQzBfSWxLNkVEQlNqRUxlVDduZklTcVFOR29Za3N2bzFlZldFOU5EVV92NmFBS1FCdjVuSWtQbGEySEhDVVBQUTM4VG5KOHl0Uk80WHBPUnZZc2k1S0pGREpCZDRkWWVuelRJX1ZSYmczbWNGWnRPX0VjNXE1U204WXlLdEFDcmJtYkU0bE5pY21DN1Y3NnJSdlZmZHpqOVJtd2dfTjRLRjdmcw?oc=5"
-      },
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "11068",
       "gsis_id": null,
       "full_name": "Mitch Tinsley",
@@ -2651,12 +2680,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Denzel Boston Injury Update: Will He Play in Week 15? Fantasy Football Start/Sit Advice",
+        "title": "Browns' Denzel Boston Joins Quinshon Judkins in Concussion Protocol",
         "source": "Yahoo Sports",
-        "published": "2026-12-14",
+        "published": "2026-12-15",
         "impact": "slightly_negative",
-        "summary": "Denzel Boston has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYm92WGtNcmtYLTVrbkVTekNmMzl2TnBDSXRKcU5RZDRfVzYzM2prajJFRjh6UW84Um5vQkVPbV9mZXVsVldwYmpMMjgyZDFyVW5yNVRJTzZxZ1RqX3NXcjhyZXZoOFctNUs3QUhuUEpUX085OGtteEpINE9ZQUxlOEVmUTZxNEpkVm5HZVNB?oc=5"
+        "summary": "Denzel Boston has an injury note (concussion). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaG9sWjJpMGpKeE40bldLSVRmNDNVMWdnY19tQ1VxN3VhcmpDS0c1LUp1UkdoTG1PQWN3bEdUUUViU3VMZnh0SlZteU9FZElLb2dUQnRJb3J1aUtfdnN5cDhTeUpqdm9RaGxrSTh1VUNFWUZvZFZ5S0ZUMXVIN1ZfTjlaYW5NSVBZMlExQVlBQjlTdw?oc=5"
       },
       "history": [
         {
@@ -2869,12 +2898,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "DeAndre Carter questionable for Week 14",
-        "source": "Yahoo Sports",
-        "published": "2026-12-12",
-        "impact": "slightly_negative",
-        "summary": "DeAndre Carter has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeWtsRHU2QmNRQ1EtWjQtMEZKVkVQZEU3YkpLVm1jaWZvSkstaC1nLUR1a2pyRnA2aDBZdGJ4RFhqN1dVa3hxTTVUOUJMUW9EYUlkNjczODNlek1oWXZiVlJia0MwdUZXdlMtNGNCLS0tM2Vta0xtZzdQcENCeTNjSkV4M19hN0RIMEZhQVhib3p1dw?oc=5"
+        "title": "Lions' DeAndre Carter: Inactive with abdominal injury",
+        "source": "CBS Sports",
+        "published": "2026-12-13",
+        "impact": "negative",
+        "summary": "DeAndre Carter is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2hHQXlnZ05UeUNaZE1OVVkzMkxFOExaOFk0QmV1b3BvVDlCOE93aU5icWJiWUVZeTF4b0d2OF9WREp1bHljVk0zbHNONjFhWjJqYzh4c0VDemZzZGc2ZEtyRGRTVlU2cEpFMFRPblBpb0wwR2xZNE1zUmRINzI3NTktWWZVdlBwRUg0VlQ3Skt2bC1qdGFKWjdyblBFUURoSlE?oc=5"
       },
       "history": [
         {
@@ -2898,12 +2927,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jahmyr Gibbs Injury News Doesn't Change Lions vs. Vikings Odds for Sunday Night Football in Week 15",
-        "source": "Sports Illustrated",
+        "title": "Detroit Lions hopeful Jahmyr Gibbs will play vs. Vikings",
+        "source": "Yahoo Sports",
         "published": "2026-12-15",
-        "impact": "slightly_negative",
-        "summary": "Jahmyr Gibbs has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnpTaV93T3ZEaTdpc0pkandRUFJXaUp6WF9zbHNZUTlQdW5KeHB3Mkc2MXdQU25iRzN1NUZNOEV6RlJhZ21YTlFPRHpvRFdMWnJzNnBhOWhkRlNJcjI5WDBQbXRNa0FtR01TRnNSbk96UlVIME1HTmt2RE1reDltMEZwUkk1OFlSYUZjUjNIdkg4Q05uZFlpRTJ1TU9sWXpkVzg1NG43M0w1ZnlVSDlKVEt1cEJmZVRMbFR4VVk3SHlaOGtKQmhLc0dB?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Jahmyr Gibbs. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaEg5bXVTUFk2T3JqZEhNTFlGWUN1NlVXYmEwb3dCVkpMME8yVWdNaUtDQ1dNMF9mUFVyVjRoOGlnRGJNM1lXNXdjbnQ5RVRqZGREbXpmeUxMNWpJNTVnLXZwTHE1d21USUh4UFEzQ1JwMUxNbG8yMkxsUGVTME11QnVBd3N1QUZEaGNfY3ZLTU4?oc=5"
       },
       "history": [
         {
@@ -3558,35 +3587,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
-      "player_id": "12700",
-      "gsis_id": null,
-      "full_name": "Gavin Bartholomew",
-      "team": "MIN",
-      "position": "TE",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Vikings TE Gavin Bartholomew has an MCL injury",
-        "source": "NBC Sports",
-        "published": "2026-12-12",
-        "impact": "slightly_negative",
-        "summary": "Gavin Bartholomew has an injury note (mcl). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFJpMEx0aEhzckppV2VleVQ1RzVfV2xYblBfQ3o1VHk1QkNyR1RvZFNJYTdmWDV5eC1kUmE1UVF0MlY3ZEJBeG5RYkhhTXRONVE3TUFHdGFTbGZFVk5hbWdrNEZCMWIwamFhS2RZV2pVcllNbzhDSTByTGtoZnlKeU5lcnNOVWthSkhjNy12ZlhnWlVrOVFwWFplbDNvVTc1RF9CMVZKd0t5THVL?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-15",
@@ -4305,6 +4305,27 @@
       ]
     },
     {
+      "player_id": "12765",
+      "gsis_id": null,
+      "full_name": "Keleki Latu",
+      "team": "BUF",
+      "position": "TE",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Thumb",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "6786",
       "gsis_id": null,
       "full_name": "CeeDee Lamb",
@@ -4439,12 +4460,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patrick Mahomes reveals latest on his injury scare after appearing to tweak his hamstring in loss to the Bengals",
-        "source": "Daily Mail",
+        "title": "Mahomes (hamstring) expects to play vs. Patriots",
+        "source": "NBC Sports",
         "published": "2026-12-15",
         "impact": "slightly_negative",
         "summary": "Patrick Mahomes has an injury note (hamstring). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmJ2VDk0YnY3SVdZcTdTS0djOE5RZlpnWnlmRWI3NlVfb3lQdFdKMHdKRWFHLWdLbHdSbXAtSGJOTXVsdW9JQmVIVkVuTHFSTEtKUGpZTG13NVZXMTNHN0xkTjUxYzlnX3dkYXN1OVRNX1hsTzJwVFZ4M1BKekV0eml4ZlVxeTRoYTZ3Y0Q4QUVUMWFqM2xjeG0xUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNW10dFVlMmFLcThXS2dwZkpEUmNmOXJQVEJPSWVtNlNhMUVXdWVSSkFHRTFoazBxNWVZQjZRS1NBb29FNmNwQnJWNDNRdGNEdWlMQzQ2TkdRZVNMM3RFdzZta2xoNHpMOVN0REJBVkJOVFhuZ3MzTWtkRi1DOUNDSFRzei10czBzcHBEVXlTRGVmNFVfWWUzZnpMbWRmckxmY3B4bnlsRlJWQlBoMEw1Qw?oc=5"
       },
       "history": [
         {
@@ -4580,12 +4601,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "No practice for DeVito (ribs) Tuesday",
-        "source": "NBC Sports",
+        "title": "Patriots QB Tommy DeVito punts practice due to rib injury",
+        "source": "Bellingham Herald",
         "published": "2026-12-15",
         "impact": "slightly_negative",
-        "summary": "Tommy DeVito has an injury note (ribs). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXc4akpxX0c1YWx3N0J4QS1NanZiU1Y1Z0dKR0hsRzB6R2d0V2ltSTlVNF9KOHhIZ2FvLU03NzdCUWwzNTBpOGVicDF3VVljaTQ5YzlPRjVCNkVPdWhLNDFGMjV5U0VYWWE4SWFxS2o4dVA0bGZlQnc5bkF0NkdNOFEtUTd1dFZlUHpkVWdPMXJQRkdYR2dwXzY3ODBmZXdoempJ?oc=5"
+        "summary": "Tommy DeVito has an injury note (rib). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PenJoZVI0U3h4TTJnQzQ1ZUpyajhGQ0pxUHZERFl6Wm9oR0dzRlJzNHd4UkZmNW8xSDJBaXlGUWhvUGlRWndISzk4X0tuYURTdk9MTURjVFlxV3NxYW5USDBRaGNSV0l0d1ZPSm1yRUpkSW8?oc=5"
       },
       "history": [
         {
@@ -4616,6 +4637,27 @@
         "summary": "Darnell Mooney has an injury note (knee). Monitor practice reports before kickoff.",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2xlZUNaUzZkVmc4c1M0VmNDTDZyQXYzaEhISVBQNS1QVmNHaE85N1J4Q0c3VUh3WVNvQnZrR2dXc3FkRjF3bUoyNGQ3OFY4M2h2UExLQjBBN3kzLUF5aUVhMXhray03Q1RTeWxHX3EwUWd5b3h6VjZST1R6UWNPSWFxM19jU2pGQVR6MFlYZlhfcGxH?oc=5"
       },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "13150",
+      "gsis_id": null,
+      "full_name": "Darius Cooper",
+      "team": "PHI",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
       "history": [
         {
           "date": "2026-12-15",
@@ -4667,12 +4709,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Deebo Samuel Sr. Limited on Monday practice estimate",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Deebo Samuel (shoulder) limited on Tuesday",
+        "source": "NBC Sports",
         "published": "2026-12-15",
         "impact": "slightly_negative",
-        "summary": "Deebo Samuel Sr. has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFNRMlJiZE9fTUR0ZXAyU3N2MlZtRTl5RTZITC1wblRoeWtzV25sQ3hGTFhYSFFRRWZUcXBrTDhDNWpTZkFEdnh2cGM2VEFQcXMyYlh6Rkg3NVJFM0xpaVBBZExrMjFEb01KZXJVZTNPS2szc3l5SVR1ejNrMEFGUldVbFdEZHBFcm1YT2pkRUZJWjE1YjhDZ01ybVAtZURR?oc=5",
+        "summary": "Deebo Samuel Sr. has an injury note (shoulder). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXB2Si1IWTJJLW01NXJNRUFBRXdsRmRvSkRsV2RTRngxRzJoRHFCaDNJR0ZuNkswYTNCdGFJSGl4QklFNWIwZDA4clVZRUJ4dGNIVHdsUlUzNFJSYlA0V2k0YXZlQkE3bFVZekt3eENlQi1oUkwtUnRwZG45QWJpdUFOMFVMNTBHcENEZzdsa19pZlRwVTUzcTlYN1NMLTFUVE9LMkNPSnE1dw?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -4727,27 +4769,15 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": null,
       "injury": "Achilles",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Mike Evans (Achilles) listed as DNP on Monday",
-        "source": "NBC Sports",
-        "published": "2026-12-15",
-        "impact": "slightly_negative",
-        "summary": "Mike Evans wasn't practicing (achilles). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUhySWxhQ2hORkVobXpTRnRDTk1uUFFrVzk1em9GRWtKVmQwUlIxYjlobWphZDhKOTNfSk9NUnRSRVpPZ04ya2c4UkxUMFkxVGZJNmtWb25aSmdkQWRyWFdGUnF2b2tlLUNPQ29ubmxqYVZJUUFaNFFWZnBMeVNRVXRuSnRHY3dXN0R4Z3BEUEFnR1IzUjVlaklxcExjT2pRdzI0U2M3U2tjOENVWEE?oc=5",
-        "practice": "DNP"
-      },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
           "day": "Tue",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
