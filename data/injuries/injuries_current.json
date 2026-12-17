@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:45:43Z",
+  "generated_at": "2026-12-17T18:45:16Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -3539,6 +3539,37 @@
       ]
     },
     {
+      "player_id": "12765",
+      "gsis_id": null,
+      "full_name": "Keleki Latu",
+      "team": "BUF",
+      "position": "TE",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Thumb",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "12517",
       "gsis_id": null,
       "full_name": "Colston Loveland",
@@ -4160,60 +4191,25 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Foot",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Zay Flowers sees limited work at practice",
+        "title": "Ravens’ Zay Flowers injury update clouds status for Steelers game",
         "source": "Yahoo Sports",
         "published": "2026-12-17",
         "impact": "slightly_negative",
         "summary": "Zay Flowers has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2k0dnRYN0tRTWF4dE9xQVBjT2VYYldiZ0pubF9QV1ZmMm1mbnpOVXRMX0IwZTVFS3FDWjR2TTF2UG1xbVN4M3J5ejFNOFNQYWZQb2VuS2FuSGdZeUZIZ1EwSDVVUWdweTMzV2g2OEc0RjRMcUNjWmk4QTc0YldVeVpMYml1QlU1cWtSbmo2NA?oc=5",
-        "practice": "LP"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRUQ5SjJldXAwdGwwaTFYQXdJUjJCb3hENVVrTFZRV2ZuYjlra05Ld1hYZmVFVnlITE42UEVXSkZNMzNLYVk5MU16Y19KOUNvb3BnT1BBSDhhd185SkplNEk3eU80QUZWeUZSTXM1OWRlN3J4QVlZb3NLVFdJeW5SNk1nQ2lYSjBiT2tpUWRB?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-16",
           "day": "Wed",
           "practice_status": "LP",
           "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "12765",
-      "gsis_id": null,
-      "full_name": "Keleki Latu",
-      "team": "BUF",
-      "position": "TE",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Thumb",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
           "status": "QUESTIONABLE"
         },
         {
@@ -4504,12 +4500,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
-        "source": "ESPN",
-        "published": "2026-12-13",
-        "impact": "negative",
-        "summary": "Jahmyr Gibbs is dealing with an injury (ankle) that could keep him out. Check his status before lineups lock.",
-        "link": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say"
+        "title": "Jahmyr Gibbs Trending Toward Returning in Week 15 - NFL News | Fantasy Football",
+        "source": "RotoBaller",
+        "published": "2026-12-17",
+        "impact": "positive",
+        "summary": "Positive health update for Jahmyr Gibbs. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcy05SW9FQWpGRDlNSmJQSXdGTWRGaVlHb3c3SExXMkZIcjNVYmhtbUlLM2o3TlRhbjE4dHBjZWttUGNqNkFMaV9DNXoxRGctc0JRblZDNmRMbHZTS2VRQWdoSXkxaWNnVEc3NHhpZE1MMjllZkltWFNhdmp0MXhnOGl2SDJVdjZJbGc2X3lYeDVPOWVVdXZONU9lUmUyYVByaWJRQWF4M3BwYVZCR0Jv?oc=5"
       },
       "history": [
         {
@@ -4568,6 +4564,27 @@
           "day": "Thu",
           "practice_status": "DNP",
           "practice_source": "news",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "8167",
+      "gsis_id": null,
+      "full_name": "Christian Watson",
+      "team": "GB",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Undisclosed",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4694,12 +4711,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tank Dell Listed as limited",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Tank Dell (shoulder) limited on Wednesday",
+        "source": "NBC Sports",
         "published": "2026-12-17",
         "impact": "slightly_negative",
-        "summary": "Tank Dell has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU15WGk0RFY0c3RLN0ZkaVBDYnh4b0JRV0RnVHFwV0kxNUpLTGdZbXlsNDhrMU81RDdZUGhVM3VEeTNhTW92N2J2YVBuTE1OUGpJczhjaVhYWUVrTTVxbGM4WGVUd3FSclBLTG1ZZWdqSVhfNFNsazRXVHozbG10ell1TGtvMUxDWVlB?oc=5",
+        "summary": "Tank Dell has an injury note (shoulder). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVhSM3pKWU4xRGdEQjNXOGJSVVRGN3JONTk1VTlJNVkzdk9VamZiTC1zb00yMHU1czRiUHNDRWxKbTN1NG9ES1ZDSUhMdzZMR2RvWXdEZEZzREtvWHpwTHlvdVVOTThGaUY3Q3Mwajd0VzUtTXRaLV83UDRDbmNXQ0xoN09CUUZVOWVtVkNZbm4xSWw3clhBVGN5VmVCSFVUajQ0VHVVQzk?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -4728,11 +4745,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Hip",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Xavier Hutchinson Logs limited practice Wednesday",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-17",
+        "impact": "slightly_negative",
+        "summary": "Xavier Hutchinson has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGh1eTBHMldsOTNIbnRBLVQzaVB1cnd3eWpqZy1HS1RGa2NzUjhVWUhGNlliZlM1UVV3UHdKNGpuekdlY2dlSVhrSEp0VWF4bjc5UXJfeGJSQUI4NFBSRHJNaEo4QU5GSFRDd0tVZjNWQTdjUVdQaHpVWFRuOFk3N2JKUWJnTmpFeVhMN1FnVncya2FMUG02MkpkMjNUR2ZOa1E?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-16",
@@ -4744,6 +4771,8 @@
         {
           "date": "2026-12-17",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4761,14 +4790,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Ashton Dulin Hurts toe Sunday",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-14",
-        "impact": "slightly_negative",
-        "summary": "Ashton Dulin has an injury note (toe). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkt0TTNxZnNBRFk1Vk83aXM2NV9BT1paek1YOV9HeUQwM2RyYlBQSWdfdUtYdG5yeVJheUwxdXJXcDY3OXp1djZYOVN4RnBQVmxaQmtKemkySW4yUUk3bXNUMk9YYXhHcElZVkU2SzkybUV2U0xySGg1S1VpZVR1R183bkxBTEk?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-15",
@@ -5476,12 +5497,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patriots practice update: Tommy DeVito returns on Wednesday",
-        "source": "Yahoo Sports",
-        "published": "2026-12-16",
-        "impact": "positive",
-        "summary": "Positive health update for Tommy DeVito. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVk2VXUtd2RWWmZudWtXNTltX3JwSzdvVndGSDNDWmVSeENPUHY1eUYxUlRrZmlrdUMwdTVNUnktOF9LUXlzMTZQRU91QXh4cUVXYm55d1BtYzMyQmhpTTlic3BSbWMwQkJ4djY0LXZyWEFUWXg2Uk5ONEFWbV9ITThZdE1YZUpkeFlUQXRCT3B5QzR3d3c?oc=5"
+        "title": "Patriots mailbag: Tommy DeVito’s injury, Christian Barmore’s release and the KC outlook",
+        "source": "MassLive.com",
+        "published": "2026-12-17",
+        "impact": "slightly_negative",
+        "summary": "Tommy DeVito has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://www.masslive.com/patriots/2026/12/patriots-mailbag-tommy-devitos-injury-christian-barmores-release-and-the-kc-outlook.html"
       },
       "history": [
         {
@@ -5762,12 +5783,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Steelers' Chris Boswell dealing with surprise injury ahead of Week 15 vs. Ravens",
-        "source": "Yahoo Sports",
+        "title": "Steelers’ Chris Boswell injury update could be pivotal for Week 15 vs. Ravens",
+        "source": "ClutchPoints",
         "published": "2026-12-17",
         "impact": "slightly_negative",
         "summary": "Chris Boswell has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/steelers-chris-boswell-dealing-surprise-130127737.html"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2haaVNSWDBZMmg5SXVOWEZyc2VEcWtMa3BWNkxFcFIxem5NR1lRVXFqN1hWV0NONTcwcTFIRlFxbWxrZTMyMUVzUnRwVmFXYW5MMkhlZHoxNXB4djFQNmwtd0JoWFpxVlpFNEswaElMYmY1bTlFdUYwczBvZmpsRmh0OWRYZVZxc3NnUEdCZk9QdFBHWmU2ZUVUcDR1YWlCanotUzhnNHg?oc=5"
       },
       "history": [
         {
@@ -5797,12 +5818,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Irvin Charles Injury Update: Seahawks Special Teams Gunner Leaves in First",
-        "source": "Sports Illustrated",
+        "title": "Seahawks WR Irvin Charles ruled OUT with concussion",
+        "source": "Yahoo Sports",
         "published": "2026-12-13",
-        "impact": "slightly_negative",
-        "summary": "Irvin Charles has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2tiLTRyek5pNU9hRnVWbFVYTHhZZjZvaE5scHE1WDZlNFpGNE9wczI0RWJIaEVyQkFpQ19wQzdYci1kcEstMmtsUTI2UWx3N0xXZ2lHSEJHLXIzYnVHRklic2JLYTF4WDNFTlFjQlktZFRoYVFwX2xnSFQxY01MSFB5RGRseE93eEhLRXIzcHRablVZcTY0UEdud3o5WFRYV3NVaVJmdWd2YktMcE1R?oc=5"
+        "impact": "negative",
+        "summary": "Serious injury news for Irvin Charles (concussion). Expect him to miss significant time.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlY4Ty1GaFdaTmdzTHNBNkxzNVJhQjFGdXZlaEt0dFh4MzdyZElMcWUxT3ltMXFWSXZYVkdKU3FtdXdBbHFNcUhBaFNxdWpWWmhreU9QeWh1TEVQY05SZk54Vzg2S19tZlcxb2pNVmduaVlzdHZCdkRCVW5KcEZwb2ZRWFM4WVZ4cnFCRQ?oc=5"
       },
       "history": [
         {
@@ -5923,6 +5944,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Chris Godwin Jr. Says He Doesn't Know if Bucky Irving Will Play for Buccaneers Again",
+        "source": "Yahoo Sports",
+        "published": "2026-12-17",
+        "impact": "positive",
+        "summary": "Positive health update for Bucky Irving. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGs4b2M1c0JnRkNJR0ZTYjNwR0F2Q2UycHhub2xYa3NGWmhCeHljV3UwdWxLOUNyMk1RVl9SX1IwbE4za2R1akFSRmU3b2V5eUJOMk9INkpvdlBCNmpzQVF2UjVldjd3OWtYOEs4eUZhTklkVXVIZVM1Y3I0RG1MdE9TMDM5cFE?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-16",
@@ -6069,19 +6098,21 @@
       "position": "RB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Illness",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Rachaad White No practice Wednesday",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Rachaad White (illness) DNP on Wednesday",
+        "source": "NBC Sports",
         "published": "2026-12-16",
-        "impact": "neutral",
-        "summary": "General news mentioning Rachaad White.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWdtNE4zX1R2OFJpVWRrOXZveDhBLVVlSXVtcGYtcFVXdl9YX3hNZndmVDNjSXhhRHJsdEktb1JyWUtjcEtzTnJtamt2M0RRcFVmMU5xYjdIbmpyV0RjR2EzQXR5R0dZWmFLd2VsWmw3RG83UXNNZlFPNnZDMnk0N19JVVRrcnVmclpBa3JWVQ?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Rachaad White wasn't practicing (illness). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelUtandpR1p5amc5UEpJUTM4a3pNZEhhWG5INnVxelBJM3NweWtaOFkwdmdkMG9XNHRtaWtpZXZpLW5iYkg2RDJzRTJHelBlbk9ocnJWN01nbUN1T3M2emptVjNYWmk3X05TTmtOSGctWFJ0a1RIc2gzQlg4RWNqRmw0cTV2WTk4SmExNjRFOXU0MExUVGlmd0xQMldNd21DMjNKOTNLcw?oc=5",
+        "practice": "DNP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-16",
@@ -6091,6 +6122,8 @@
         {
           "date": "2026-12-17",
           "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6233,13 +6266,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Chris Godwin Jr. Full practice Wednesday",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-16",
+        "title": "Chris Godwin Jr. Says He Doesn't Know if Bucky Irving Will Play for Buccaneers Again",
+        "source": "Yahoo Sports",
+        "published": "2026-12-17",
         "impact": "positive",
         "summary": "Positive health update for Chris Godwin Jr.. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDVQWGhrS3Q5ZWg5TDhQTldWTmY4UVpzeFQwTG1kR2tIc1ItVXVQNk5jMTVOUDR2dncyczc5LWdnN29RZlplSDJSLUlYYWVoYmxxY2tLbDMwczFOWGdHLWJOVG9TT0tiODZwYWl6LXQ0aHFRZzRXeU1xTW01U3ZfNURPQTFZc2NlVDBja1JBRHQ?oc=5",
-        "practice": "FP"
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGs4b2M1c0JnRkNJR0ZTYjNwR0F2Q2UycHhub2xYa3NGWmhCeHljV3UwdWxLOUNyMk1RVl9SX1IwbE4za2R1akFSRmU3b2V5eUJOMk9INkpvdlBCNmpzQVF2UjVldjd3OWtYOEs4eUZhTklkVXVIZVM1Y3I0RG1MdE9TMDM5cFE?oc=5"
       },
       "history": [
         {
