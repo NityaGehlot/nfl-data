@@ -188,7 +188,7 @@
     "search_rank": 9999999,
     "years_exp": 12,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Shoulder"
   },
   {
@@ -456,12 +456,12 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "JAX",
-    "depth_chart_order": 6,
+    "depth_chart_order": 1,
     "search_rank": 68,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Shoulder - AC Joint"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "6923",
@@ -600,7 +600,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CHI",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 528,
     "years_exp": 6,
     "status": "Active",
@@ -696,7 +696,7 @@
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "DB",
     "team": "TB",
-    "depth_chart_order": 99,
+    "depth_chart_order": 3,
     "search_rank": 687,
     "years_exp": 1,
     "status": "Active",
@@ -808,7 +808,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "TB",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 32,
     "years_exp": 2,
     "status": "Active",
@@ -952,12 +952,12 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "SF",
-    "depth_chart_order": 9,
+    "depth_chart_order": 7,
     "search_rank": 694,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "5965",
@@ -1224,7 +1224,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "HOU",
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "search_rank": 164,
     "years_exp": 3,
     "status": "Active",
@@ -1384,7 +1384,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "LAC",
-    "depth_chart_order": 6,
+    "depth_chart_order": 3,
     "search_rank": 698,
     "years_exp": 3,
     "status": "Active",
@@ -1464,7 +1464,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "BAL",
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "search_rank": 412,
     "years_exp": 0,
     "status": "Active",
@@ -1720,7 +1720,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BAL",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 650,
     "years_exp": 2,
     "status": "Active",
@@ -1880,7 +1880,7 @@
     "position_listed_on_nflreadr": "CB",
     "position_for_FFHelper": "CB",
     "team": "LAR",
-    "depth_chart_order": 99,
+    "depth_chart_order": 3,
     "search_rank": 9999999,
     "years_exp": 4,
     "status": "Active",
@@ -2892,8 +2892,8 @@
     "search_rank": 426,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Hand"
   },
   {
     "player_id": "8609",
@@ -4012,8 +4012,8 @@
     "search_rank": 554,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Hamstring"
   },
   {
     "player_id": "2948",
@@ -4316,8 +4316,8 @@
     "search_rank": 501,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Foot"
   },
   {
     "player_id": "4569",
@@ -4455,7 +4455,7 @@
     "position_listed_on_sleeper": "RB",
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
-    "team": null,
+    "team": "PIT",
     "depth_chart_order": 99,
     "search_rank": 631,
     "years_exp": 4,
@@ -4856,7 +4856,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "JAX",
-    "depth_chart_order": 2,
+    "depth_chart_order": 5,
     "search_rank": 599,
     "years_exp": 11,
     "status": "Active",
@@ -5548,8 +5548,8 @@
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "7120",
@@ -5576,7 +5576,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "WAS",
-    "depth_chart_order": 8,
+    "depth_chart_order": 3,
     "search_rank": 156,
     "years_exp": 0,
     "status": "Active",
@@ -5916,8 +5916,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Illness"
   },
   {
     "player_id": "5513",
@@ -7749,9 +7749,9 @@
     "last_name": "Brown",
     "full_name": "Tanner Brown",
     "position_listed_on_sleeper": "K",
-    "position_listed_on_nflreadr": "PK",
+    "position_listed_on_nflreadr": "K",
     "position_for_FFHelper": "K",
-    "team": "NO",
+    "team": null,
     "depth_chart_order": 99,
     "search_rank": 532,
     "years_exp": 3,
@@ -7992,7 +7992,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "WAS",
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "search_rank": 534,
     "years_exp": 0,
     "status": "Active",
@@ -8056,7 +8056,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NE",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 572,
     "years_exp": 1,
     "status": "Active",
@@ -8300,8 +8300,8 @@
     "search_rank": 9999999,
     "years_exp": 8,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Back"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "8886",
@@ -8332,8 +8332,8 @@
     "search_rank": 125,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Illness"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "6496",
@@ -8812,8 +8812,8 @@
     "search_rank": 699,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Groin"
   },
   {
     "player_id": "11918",
@@ -9340,8 +9340,8 @@
     "search_rank": 9999999,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "2684",
@@ -9484,8 +9484,8 @@
     "search_rank": 999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Finger"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "12532",
@@ -10236,8 +10236,8 @@
     "search_rank": 9999999,
     "years_exp": 8,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "2957",
@@ -10264,7 +10264,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "JAX",
-    "depth_chart_order": 8,
+    "depth_chart_order": 5,
     "search_rank": 688,
     "years_exp": 0,
     "status": "Active",
@@ -10760,7 +10760,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "BAL",
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "search_rank": 672,
     "years_exp": 0,
     "status": "Active",
@@ -11112,7 +11112,7 @@
     "position_listed_on_nflreadr": "PK",
     "position_for_FFHelper": "K",
     "team": "KC",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 155,
     "years_exp": 9,
     "status": "Active",
@@ -11480,7 +11480,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "PIT",
-    "depth_chart_order": 3,
+    "depth_chart_order": 5,
     "search_rank": 665,
     "years_exp": 3,
     "status": "Active",
@@ -11624,7 +11624,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "DEN",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 42,
     "years_exp": 5,
     "status": "Active",
@@ -12892,8 +12892,8 @@
     "search_rank": 587,
     "years_exp": 12,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "1718",
@@ -14616,7 +14616,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BAL",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 201,
     "years_exp": 0,
     "status": "Active",
@@ -14696,7 +14696,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CHI",
-    "depth_chart_order": 4,
+    "depth_chart_order": 1,
     "search_rank": 46,
     "years_exp": 6,
     "status": "Active",
@@ -15112,7 +15112,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "NYG",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 660,
     "years_exp": 7,
     "status": "Active",
@@ -16460,8 +16460,8 @@
     "search_rank": 640,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "12965",
@@ -19368,7 +19368,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "TB",
-    "depth_chart_order": 6,
+    "depth_chart_order": 3,
     "search_rank": 88,
     "years_exp": 9,
     "status": "Active",
@@ -20024,7 +20024,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "ARI",
-    "depth_chart_order": 1,
+    "depth_chart_order": 3,
     "search_rank": 427,
     "years_exp": 5,
     "status": "Active",
@@ -20744,7 +20744,7 @@
     "position_listed_on_nflreadr": "QB",
     "position_for_FFHelper": "QB",
     "team": "WAS",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 637,
     "years_exp": 0,
     "status": "Active",
@@ -21096,7 +21096,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "IND",
-    "depth_chart_order": 7,
+    "depth_chart_order": 3,
     "search_rank": 681,
     "years_exp": 3,
     "status": "Active",
@@ -21400,12 +21400,12 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "DET",
-    "depth_chart_order": 4,
+    "depth_chart_order": 2,
     "search_rank": 151,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "2713",
@@ -21592,7 +21592,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "DAL",
-    "depth_chart_order": 4,
+    "depth_chart_order": 1,
     "search_rank": 97,
     "years_exp": 4,
     "status": "Active",
@@ -22776,7 +22776,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "PHI",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 646,
     "years_exp": 13,
     "status": "Active",
@@ -23212,8 +23212,8 @@
     "search_rank": 39,
     "years_exp": 9,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Hamstring"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "ARI",
@@ -23896,7 +23896,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "PHI",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 668,
     "years_exp": 4,
     "status": "Active",
@@ -24152,7 +24152,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "WAS",
-    "depth_chart_order": 5,
+    "depth_chart_order": 7,
     "search_rank": 616,
     "years_exp": 5,
     "status": "Active",
@@ -25404,7 +25404,7 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Hamstring"
   },
   {
@@ -26408,7 +26408,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "IND",
-    "depth_chart_order": 3,
+    "depth_chart_order": 5,
     "search_rank": 388,
     "years_exp": 9,
     "status": "Active",
@@ -26456,7 +26456,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "DET",
-    "depth_chart_order": 2,
+    "depth_chart_order": 4,
     "search_rank": 644,
     "years_exp": 3,
     "status": "Active",
@@ -26908,8 +26908,8 @@
     "search_rank": 484,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "7539",
@@ -27884,8 +27884,8 @@
     "search_rank": 9999999,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Hand"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "13632",
@@ -28088,7 +28088,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "PHI",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 140,
     "years_exp": 0,
     "status": "Active",
@@ -28604,8 +28604,8 @@
     "search_rank": 130,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Shoulder"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "8820",
@@ -29816,7 +29816,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "CIN",
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "search_rank": 622,
     "years_exp": 0,
     "status": "Active",
@@ -30488,7 +30488,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "TB",
-    "depth_chart_order": 3,
+    "depth_chart_order": 1,
     "search_rank": 155,
     "years_exp": 3,
     "status": "Active",
@@ -31064,11 +31064,11 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LAC",
-    "depth_chart_order": 7,
+    "depth_chart_order": 3,
     "search_rank": 179,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Back"
   },
   {
@@ -31304,7 +31304,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "JAX",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 77,
     "years_exp": 7,
     "status": "Active",
@@ -31784,7 +31784,7 @@
     "position_listed_on_nflreadr": "FB",
     "position_for_FFHelper": "FB",
     "team": "MIA",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 611,
     "years_exp": 0,
     "status": "Active",
@@ -34552,7 +34552,7 @@
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "RB",
     "team": "LAC",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 570,
     "years_exp": 0,
     "status": "Active",
@@ -34716,7 +34716,7 @@
     "search_rank": 9999999,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "injury_body_part": "Ankle"
   },
   {
@@ -34940,8 +34940,8 @@
     "search_rank": 199,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Quadriceps"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "6263",
@@ -35032,7 +35032,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NO",
-    "depth_chart_order": 7,
+    "depth_chart_order": 8,
     "search_rank": 490,
     "years_exp": 2,
     "status": "Active",
@@ -35752,7 +35752,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "CAR",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 597,
     "years_exp": 5,
     "status": "Active",
@@ -35912,7 +35912,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "NYG",
-    "depth_chart_order": 4,
+    "depth_chart_order": 2,
     "search_rank": 144,
     "years_exp": 2,
     "status": "Active",
@@ -36748,8 +36748,8 @@
     "search_rank": 665,
     "years_exp": 10,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Toe"
   },
   {
     "player_id": "8020",
@@ -37720,7 +37720,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "GB",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 173,
     "years_exp": 1,
     "status": "Active",
@@ -39052,8 +39052,8 @@
     "search_rank": 60,
     "years_exp": 12,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Achilles"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "6682",
@@ -41064,7 +41064,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "PIT",
-    "depth_chart_order": 6,
+    "depth_chart_order": 4,
     "search_rank": 488,
     "years_exp": 0,
     "status": "Active",
@@ -41308,8 +41308,8 @@
     "search_rank": 678,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder"
   },
   {
     "player_id": "13119",
@@ -41512,12 +41512,12 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "IND",
-    "depth_chart_order": 4,
+    "depth_chart_order": 2,
     "search_rank": 375,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Hamstring"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "11391",
@@ -42092,8 +42092,8 @@
     "search_rank": 550,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Concussion"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "13258",
@@ -42408,7 +42408,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NYJ",
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "search_rank": 573,
     "years_exp": 9,
     "status": "Active",
@@ -43016,7 +43016,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "ARI",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 686,
     "years_exp": 3,
     "status": "Active",
@@ -44172,8 +44172,8 @@
     "search_rank": 287,
     "years_exp": 11,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Abdomen"
   },
   {
     "player_id": "11409",
@@ -45160,11 +45160,11 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "BUF",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 627,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Thumb"
   },
   {
@@ -45240,7 +45240,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "CLE",
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "search_rank": 242,
     "years_exp": 2,
     "status": "Active",
@@ -45292,8 +45292,8 @@
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Illness"
   },
   {
     "player_id": "2673",
@@ -45496,7 +45496,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "TEN",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 180,
     "years_exp": 8,
     "status": "Active",
@@ -45516,8 +45516,8 @@
     "search_rank": 9999999,
     "years_exp": 5,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Quadriceps"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "4102",
@@ -46188,8 +46188,8 @@
     "search_rank": 432,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "13707",
@@ -48440,7 +48440,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "DAL",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 577,
     "years_exp": 4,
     "status": "Active",
@@ -49148,8 +49148,8 @@
     "search_rank": 63,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Ankle"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "1254",
@@ -50668,8 +50668,8 @@
     "search_rank": 9999999,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "7210",
@@ -51976,7 +51976,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "ARI",
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "search_rank": 615,
     "years_exp": 0,
     "status": "Active",
@@ -52136,7 +52136,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "NYG",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 625,
     "years_exp": 11,
     "status": "Active",
@@ -52712,7 +52712,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "TB",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 655,
     "years_exp": 1,
     "status": "Active",
@@ -54151,7 +54151,7 @@
     "position_listed_on_sleeper": "DL",
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "DL",
-    "team": null,
+    "team": "TB",
     "depth_chart_order": 99,
     "search_rank": 9999999,
     "years_exp": 0,
@@ -54360,7 +54360,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "DAL",
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "search_rank": 673,
     "years_exp": 3,
     "status": "Active",
@@ -54648,7 +54648,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "CAR",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 567,
     "years_exp": 1,
     "status": "Active",
@@ -54792,7 +54792,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "JAX",
-    "depth_chart_order": 5,
+    "depth_chart_order": 3,
     "search_rank": 125,
     "years_exp": 3,
     "status": "Active",
@@ -55015,7 +55015,7 @@
     "position_listed_on_sleeper": "LB",
     "position_listed_on_nflreadr": "LB",
     "position_for_FFHelper": "LB",
-    "team": "TEN",
+    "team": null,
     "depth_chart_order": 99,
     "search_rank": 9999999,
     "years_exp": 2,
@@ -55224,11 +55224,11 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "PHI",
-    "depth_chart_order": 5,
+    "depth_chart_order": 1,
     "search_rank": 94,
     "years_exp": 8,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Shoulder"
   },
   {
@@ -56812,8 +56812,8 @@
     "search_rank": 999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Calf"
   },
   {
     "player_id": "3279",
@@ -57112,7 +57112,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "MIA",
-    "depth_chart_order": 6,
+    "depth_chart_order": 1,
     "search_rank": 385,
     "years_exp": 1,
     "status": "Active",
@@ -57132,8 +57132,8 @@
     "search_rank": 271,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Neck"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "8292",
@@ -58440,7 +58440,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "DAL",
-    "depth_chart_order": 7,
+    "depth_chart_order": 4,
     "search_rank": 445,
     "years_exp": 4,
     "status": "Active",
@@ -58504,7 +58504,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "NYG",
-    "depth_chart_order": 4,
+    "depth_chart_order": 2,
     "search_rank": 110,
     "years_exp": 2,
     "status": "Active",
@@ -58620,8 +58620,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Achilles"
   },
   {
     "player_id": "5222",
@@ -63532,8 +63532,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "13546",
@@ -64328,7 +64328,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "NYG",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 645,
     "years_exp": 1,
     "status": "Active",
@@ -64620,8 +64620,8 @@
     "search_rank": 15,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ribs"
   },
   {
     "player_id": "11624",
@@ -64680,7 +64680,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "TB",
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "search_rank": 652,
     "years_exp": 2,
     "status": "Active",
@@ -65100,8 +65100,8 @@
     "search_rank": 9999999,
     "years_exp": 5,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Toe"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "11892",
@@ -66456,7 +66456,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "DET",
-    "depth_chart_order": 3,
+    "depth_chart_order": 1,
     "search_rank": 1,
     "years_exp": 3,
     "status": "Active",
@@ -68696,7 +68696,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "CAR",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 678,
     "years_exp": 5,
     "status": "Active",
@@ -69384,7 +69384,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NO",
-    "depth_chart_order": 6,
+    "depth_chart_order": 4,
     "search_rank": 667,
     "years_exp": 3,
     "status": "Active",
@@ -70016,6 +70016,22 @@
     "injury_body_part": null
   },
   {
+    "player_id": "12115",
+    "first_name": "Dell",
+    "last_name": "Pettus",
+    "full_name": "Dell Pettus",
+    "position_listed_on_sleeper": "DB",
+    "position_listed_on_nflreadr": "S",
+    "position_for_FFHelper": "S",
+    "team": "BUF",
+    "depth_chart_order": 99,
+    "search_rank": 9999999,
+    "years_exp": 2,
+    "status": "Active",
+    "injury_status": null,
+    "injury_body_part": null
+  },
+  {
     "player_id": "12394",
     "first_name": "Cam",
     "last_name": "Allen",
@@ -70092,8 +70108,8 @@
     "search_rank": 9999999,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "5576",
@@ -70184,7 +70200,7 @@
     "position_listed_on_nflreadr": "FB",
     "position_for_FFHelper": "FB",
     "team": "NYG",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 676,
     "years_exp": 9,
     "status": "Active",
@@ -70236,8 +70252,8 @@
     "search_rank": 9999999,
     "years_exp": 8,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Back"
   },
   {
     "player_id": "8061",
@@ -70856,7 +70872,7 @@
     "position_listed_on_nflreadr": "PK",
     "position_for_FFHelper": "K",
     "team": "KC",
-    "depth_chart_order": 99,
+    "depth_chart_order": 1,
     "search_rank": 660,
     "years_exp": 14,
     "status": "Active",
@@ -71052,8 +71068,8 @@
     "search_rank": 644,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "7899",
@@ -71212,8 +71228,8 @@
     "search_rank": 625,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "5117",
@@ -71416,7 +71432,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "JAX",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 656,
     "years_exp": 0,
     "status": "Active",
@@ -73756,8 +73772,8 @@
     "search_rank": 185,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Hamstring"
   },
   {
     "player_id": "11873",
@@ -73864,7 +73880,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LV",
-    "depth_chart_order": 7,
+    "depth_chart_order": 4,
     "search_rank": 677,
     "years_exp": 1,
     "status": "Active",
@@ -74104,7 +74120,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NO",
-    "depth_chart_order": 10,
+    "depth_chart_order": 5,
     "search_rank": 486,
     "years_exp": 0,
     "status": "Active",
@@ -74296,7 +74312,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "DAL",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 634,
     "years_exp": 2,
     "status": "Active",
@@ -74376,7 +74392,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CLE",
-    "depth_chart_order": 5,
+    "depth_chart_order": 1,
     "search_rank": 45,
     "years_exp": 1,
     "status": "Active",
@@ -75224,7 +75240,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "MIA",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 157,
     "years_exp": 0,
     "status": "Active",
@@ -75420,8 +75436,8 @@
     "search_rank": 681,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Illness"
   },
   {
     "player_id": "11385",
@@ -76972,7 +76988,7 @@
     "search_rank": 9999999,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Quadriceps"
   },
   {
@@ -77644,8 +77660,8 @@
     "search_rank": 678,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Chest"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "5585",
@@ -77672,7 +77688,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "GB",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 687,
     "years_exp": 3,
     "status": "Active",
@@ -78968,7 +78984,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "GB",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 98,
     "years_exp": 2,
     "status": "Active",
@@ -79228,8 +79244,8 @@
     "search_rank": 456,
     "years_exp": 9,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Hip"
   },
   {
     "player_id": "13052",
@@ -79976,7 +79992,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "DAL",
-    "depth_chart_order": 4,
+    "depth_chart_order": 6,
     "search_rank": 608,
     "years_exp": 0,
     "status": "Active",
@@ -80536,7 +80552,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "DEN",
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "search_rank": 172,
     "years_exp": 1,
     "status": "Active",
@@ -80940,8 +80956,8 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Illness"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "7622",
@@ -81900,7 +81916,7 @@
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Knee"
   },
   {
@@ -83184,22 +83200,6 @@
     "injury_body_part": null
   },
   {
-    "player_id": "12131",
-    "first_name": "Bryan",
-    "last_name": "Hudson",
-    "full_name": "Bryan Hudson",
-    "position_listed_on_sleeper": "OL",
-    "position_listed_on_nflreadr": null,
-    "position_for_FFHelper": "OL",
-    "team": "NYG",
-    "depth_chart_order": 99,
-    "search_rank": 9999999,
-    "years_exp": 2,
-    "status": "Active",
-    "injury_status": "Doubtful",
-    "injury_body_part": "Ankle"
-  },
-  {
     "player_id": "4307",
     "first_name": "Alek",
     "last_name": "Torgersen",
@@ -84072,7 +84072,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CHI",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 61,
     "years_exp": 1,
     "status": "Active",
@@ -84456,7 +84456,7 @@
     "position_listed_on_nflreadr": "FB",
     "position_for_FFHelper": "FB",
     "team": "LAC",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
@@ -84904,7 +84904,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NO",
-    "depth_chart_order": 8,
+    "depth_chart_order": 9,
     "search_rank": 452,
     "years_exp": 0,
     "status": "Active",
@@ -85272,7 +85272,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BAL",
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "search_rank": 648,
     "years_exp": 1,
     "status": "Active",
@@ -85512,7 +85512,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "JAX",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 75,
     "years_exp": 2,
     "status": "Active",
@@ -86520,11 +86520,11 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "PHI",
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "search_rank": 658,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Knee"
   },
   {
@@ -86936,7 +86936,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CLE",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 129,
     "years_exp": 1,
     "status": "Active",
@@ -88124,8 +88124,8 @@
     "search_rank": 9999999,
     "years_exp": 12,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "8731",
@@ -88216,7 +88216,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "ARI",
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "search_rank": 699,
     "years_exp": 0,
     "status": "Active",
@@ -88488,7 +88488,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BAL",
-    "depth_chart_order": 8,
+    "depth_chart_order": 2,
     "search_rank": 203,
     "years_exp": 5,
     "status": "Active",
@@ -88936,7 +88936,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "DEN",
-    "depth_chart_order": 6,
+    "depth_chart_order": 4,
     "search_rank": 629,
     "years_exp": 0,
     "status": "Active",
@@ -89960,7 +89960,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CLE",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 690,
     "years_exp": 1,
     "status": "Active",
@@ -91528,7 +91528,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "PHI",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 147,
     "years_exp": 3,
     "status": "Active",
@@ -91692,8 +91692,8 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Concussion"
   },
   {
     "player_id": "13227",
@@ -92732,8 +92732,8 @@
     "search_rank": 58,
     "years_exp": 5,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "11043",
@@ -92808,7 +92808,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "NE",
-    "depth_chart_order": 7,
+    "depth_chart_order": 4,
     "search_rank": 195,
     "years_exp": 1,
     "status": "Active",
@@ -93420,8 +93420,8 @@
     "search_rank": 13,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Toe"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "PHI",
@@ -93832,7 +93832,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LV",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 673,
     "years_exp": 4,
     "status": "Active",
@@ -93916,8 +93916,8 @@
     "search_rank": 458,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Shoulder"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "1857",
@@ -94856,7 +94856,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "DET",
-    "depth_chart_order": 1,
+    "depth_chart_order": 3,
     "search_rank": 527,
     "years_exp": 2,
     "status": "Active",
@@ -96072,7 +96072,7 @@
     "position_listed_on_nflreadr": "QB",
     "position_for_FFHelper": "QB",
     "team": "JAX",
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "search_rank": 532,
     "years_exp": 1,
     "status": "Active",
@@ -96488,7 +96488,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "TEN",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 633,
     "years_exp": 1,
     "status": "Active",
@@ -96600,7 +96600,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "CIN",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 644,
     "years_exp": 0,
     "status": "Active",
@@ -97996,8 +97996,8 @@
     "search_rank": 9999999,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "13157",
@@ -98229,9 +98229,9 @@
     "last_name": "Jones",
     "full_name": "Jaylon Jones",
     "position_listed_on_sleeper": "DB",
-    "position_listed_on_nflreadr": "DB",
-    "position_for_FFHelper": "DB",
-    "team": null,
+    "position_listed_on_nflreadr": "CB",
+    "position_for_FFHelper": "CB",
+    "team": "TEN",
     "depth_chart_order": 99,
     "search_rank": 9999999,
     "years_exp": 3,
@@ -98440,7 +98440,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "CAR",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 576,
     "years_exp": 2,
     "status": "Active",
@@ -99180,8 +99180,8 @@
     "search_rank": 235,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "7834",
@@ -99880,7 +99880,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "CLE",
-    "depth_chart_order": 7,
+    "depth_chart_order": 5,
     "search_rank": 683,
     "years_exp": 1,
     "status": "Active",
@@ -100248,7 +100248,7 @@
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "RB",
     "team": "PIT",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 643,
     "years_exp": 0,
     "status": "Active",
@@ -100332,7 +100332,7 @@
     "search_rank": 544,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Hamstring"
   },
   {
@@ -100460,8 +100460,8 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Concussion"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "5732",
@@ -100556,8 +100556,8 @@
     "search_rank": 162,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Hip"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "4767",
@@ -100604,7 +100604,7 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Questionable",
     "injury_body_part": "Knee"
   },
   {
@@ -101592,7 +101592,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "IND",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 503,
     "years_exp": 1,
     "status": "Active",
@@ -103388,8 +103388,8 @@
     "search_rank": 177,
     "years_exp": 6,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Undisclosed"
   },
   {
     "player_id": "11551",
@@ -104940,8 +104940,8 @@
     "search_rank": 9999999,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "11404",
@@ -105112,7 +105112,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "WAS",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 634,
     "years_exp": 6,
     "status": "Active",
@@ -105192,7 +105192,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BAL",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 147,
     "years_exp": 0,
     "status": "Active",
@@ -105308,8 +105308,8 @@
     "search_rank": 125,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Illness"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "5239",
@@ -105356,8 +105356,8 @@
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "4624",
@@ -105500,8 +105500,8 @@
     "search_rank": 9999999,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "11943",
@@ -107144,7 +107144,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "ARI",
-    "depth_chart_order": 5,
+    "depth_chart_order": 2,
     "search_rank": 669,
     "years_exp": 4,
     "status": "Active",
@@ -107276,8 +107276,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Out",
+    "injury_body_part": "Coach's Decision"
   },
   {
     "player_id": "4853",
@@ -108168,7 +108168,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "IND",
-    "depth_chart_order": 99,
+    "depth_chart_order": 4,
     "search_rank": 632,
     "years_exp": 6,
     "status": "Active",
@@ -108440,7 +108440,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "BUF",
-    "depth_chart_order": 9,
+    "depth_chart_order": 6,
     "search_rank": 392,
     "years_exp": 0,
     "status": "Active",
@@ -111048,7 +111048,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "CHI",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 681,
     "years_exp": 3,
     "status": "Active",
@@ -111884,8 +111884,8 @@
     "search_rank": 9999999,
     "years_exp": 5,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Neck"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "11061",
@@ -112460,8 +112460,8 @@
     "search_rank": 119,
     "years_exp": 9,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Illness"
   },
   {
     "player_id": "5701",
@@ -112908,8 +112908,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Shoulder"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "5401",
@@ -113352,7 +113352,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "HOU",
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "search_rank": 498,
     "years_exp": 3,
     "status": "Active",
@@ -113365,9 +113365,9 @@
     "last_name": "Brownlee Jr.",
     "full_name": "Jarvis Brownlee Jr.",
     "position_listed_on_sleeper": "DB",
-    "position_listed_on_nflreadr": "DB",
-    "position_for_FFHelper": "DB",
-    "team": null,
+    "position_listed_on_nflreadr": "CB",
+    "position_for_FFHelper": "CB",
+    "team": "NYG",
     "depth_chart_order": 99,
     "search_rank": 999,
     "years_exp": 2,
@@ -113804,8 +113804,8 @@
     "search_rank": 9999999,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle"
   },
   {
     "player_id": "957",
@@ -113944,7 +113944,7 @@
     "position_listed_on_nflreadr": "LB",
     "position_for_FFHelper": "LB",
     "team": "PIT",
-    "depth_chart_order": 99,
+    "depth_chart_order": 3,
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
@@ -114524,8 +114524,8 @@
     "search_rank": 9999999,
     "years_exp": 9,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Chest"
   },
   {
     "player_id": "3292",
@@ -114696,7 +114696,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "DAL",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 669,
     "years_exp": 3,
     "status": "Active",
@@ -116492,8 +116492,8 @@
     "search_rank": 9999999,
     "years_exp": 5,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "5978",
@@ -116732,8 +116732,8 @@
     "search_rank": 434,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Neck"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "7481",
@@ -116856,7 +116856,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "MIN",
-    "depth_chart_order": 9,
+    "depth_chart_order": 5,
     "search_rank": 655,
     "years_exp": 1,
     "status": "Active",
@@ -118488,7 +118488,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LAR",
-    "depth_chart_order": 10,
+    "depth_chart_order": 5,
     "search_rank": 419,
     "years_exp": 1,
     "status": "Active",
@@ -118536,7 +118536,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LV",
-    "depth_chart_order": 8,
+    "depth_chart_order": 6,
     "search_rank": 502,
     "years_exp": 0,
     "status": "Active",
@@ -118876,8 +118876,8 @@
     "search_rank": 9999999,
     "years_exp": 8,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Thumb"
   },
   {
     "player_id": "14085",
@@ -118952,11 +118952,11 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "CAR",
-    "depth_chart_order": 5,
+    "depth_chart_order": 1,
     "search_rank": 355,
     "years_exp": 11,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Doubtful",
     "injury_body_part": "Knee"
   },
   {
@@ -119416,7 +119416,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "LAC",
-    "depth_chart_order": 3,
+    "depth_chart_order": 5,
     "search_rank": 649,
     "years_exp": 1,
     "status": "Active",
@@ -119547,6 +119547,22 @@
     "depth_chart_order": 99,
     "search_rank": 663,
     "years_exp": 1,
+    "status": "Active",
+    "injury_status": null,
+    "injury_body_part": null
+  },
+  {
+    "player_id": "4971",
+    "first_name": "Derwin",
+    "last_name": "James Jr.",
+    "full_name": "Derwin James Jr.",
+    "position_listed_on_sleeper": "DB",
+    "position_listed_on_nflreadr": "S",
+    "position_for_FFHelper": "S",
+    "team": "LAC",
+    "depth_chart_order": 1,
+    "search_rank": 164,
+    "years_exp": 8,
     "status": "Active",
     "injury_status": null,
     "injury_body_part": null
@@ -120072,7 +120088,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "MIN",
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "search_rank": 496,
     "years_exp": 2,
     "status": "Active",
@@ -120188,8 +120204,8 @@
     "search_rank": 277,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "2937",
@@ -120860,8 +120876,8 @@
     "search_rank": 9999999,
     "years_exp": 4,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Hand"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "3780",
@@ -121532,8 +121548,8 @@
     "search_rank": 101,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "7226",
@@ -121624,7 +121640,7 @@
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "TE",
     "team": "CHI",
-    "depth_chart_order": 5,
+    "depth_chart_order": 2,
     "search_rank": 549,
     "years_exp": 2,
     "status": "Active",
@@ -121928,7 +121944,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "PHI",
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "search_rank": 550,
     "years_exp": 9,
     "status": "Active",
@@ -122424,7 +122440,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "PIT",
-    "depth_chart_order": 11,
+    "depth_chart_order": 6,
     "search_rank": 636,
     "years_exp": 0,
     "status": "Active",
@@ -123960,7 +123976,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "MIA",
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "search_rank": 174,
     "years_exp": 2,
     "status": "Active",
@@ -124120,7 +124136,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "GB",
-    "depth_chart_order": 7,
+    "depth_chart_order": 3,
     "search_rank": 596,
     "years_exp": 0,
     "status": "Active",
@@ -124136,7 +124152,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "BUF",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 614,
     "years_exp": 1,
     "status": "Active",
@@ -125608,7 +125624,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "CLE",
-    "depth_chart_order": 9,
+    "depth_chart_order": 7,
     "search_rank": 633,
     "years_exp": 0,
     "status": "Active",
@@ -125704,7 +125720,7 @@
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "TE",
     "team": "BAL",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 504,
     "years_exp": 0,
     "status": "Active",
@@ -126280,7 +126296,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "ATL",
-    "depth_chart_order": 8,
+    "depth_chart_order": 6,
     "search_rank": 503,
     "years_exp": 1,
     "status": "Active",
@@ -127048,7 +127064,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "TB",
-    "depth_chart_order": 3,
+    "depth_chart_order": 5,
     "search_rank": 674,
     "years_exp": 1,
     "status": "Active",
@@ -128295,7 +128311,7 @@
     "position_listed_on_sleeper": "DL",
     "position_listed_on_nflreadr": null,
     "position_for_FFHelper": "DL",
-    "team": null,
+    "team": "DEN",
     "depth_chart_order": 99,
     "search_rank": 9999999,
     "years_exp": 2,
@@ -128876,8 +128892,8 @@
     "search_rank": 9999999,
     "years_exp": 2,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Knee"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "5597",
@@ -129096,7 +129112,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "IND",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 670,
     "years_exp": 0,
     "status": "Active",
@@ -129608,12 +129624,12 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "IND",
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "search_rank": 697,
     "years_exp": 7,
     "status": "Active",
-    "injury_status": "Questionable",
-    "injury_body_part": "Toe"
+    "injury_status": null,
+    "injury_body_part": null
   },
   {
     "player_id": "13005",
@@ -129640,7 +129656,7 @@
     "position_listed_on_nflreadr": "RB",
     "position_for_FFHelper": "RB",
     "team": "JAX",
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "search_rank": 68,
     "years_exp": 6,
     "status": "Active",
@@ -130488,7 +130504,7 @@
     "position_listed_on_nflreadr": "TE",
     "position_for_FFHelper": "TE",
     "team": "MIN",
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "search_rank": 485,
     "years_exp": 2,
     "status": "Active",
@@ -130764,7 +130780,7 @@
     "search_rank": 9999999,
     "years_exp": 1,
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "injury_body_part": "Foot"
   },
   {
@@ -131628,8 +131644,8 @@
     "search_rank": 9999999,
     "years_exp": 3,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Foot"
   },
   {
     "player_id": "13030",
@@ -131800,7 +131816,7 @@
     "position_listed_on_nflreadr": "WR",
     "position_for_FFHelper": "WR",
     "team": "PHI",
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "search_rank": 91,
     "years_exp": 0,
     "status": "Active",
@@ -131980,8 +131996,8 @@
     "search_rank": 9999999,
     "years_exp": 0,
     "status": "Active",
-    "injury_status": null,
-    "injury_body_part": null
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee"
   },
   {
     "player_id": "625",
