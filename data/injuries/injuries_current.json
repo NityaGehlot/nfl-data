@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:45:50Z",
+  "generated_at": "2026-12-19T18:46:03Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -1891,6 +1891,47 @@
       ]
     },
     {
+      "player_id": "10220",
+      "gsis_id": null,
+      "full_name": "Will Mallory",
+      "team": "IND",
+      "position": "TE",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Hamstring",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
       "player_id": "11273",
       "gsis_id": null,
       "full_name": "Ben VanSumeren",
@@ -2722,47 +2763,6 @@
       "injury": "Knee - ACL",
       "status_note": null,
       "notes": "Surgery",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
-      "player_id": "8161",
-      "gsis_id": null,
-      "full_name": "Malik Willis",
-      "team": "MIA",
-      "position": "QB",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Groin",
-      "status_note": null,
-      "notes": null,
       "injury_start_date": null,
       "history": [
         {
@@ -5099,47 +5099,6 @@
       ]
     },
     {
-      "player_id": "10220",
-      "gsis_id": null,
-      "full_name": "Will Mallory",
-      "team": "IND",
-      "position": "TE",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Hamstring",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "7523",
       "gsis_id": null,
       "full_name": "Trevor Lawrence",
@@ -5654,6 +5613,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Giants rule out Darnell Mooney (knee) vs. Browns",
+        "source": "NBC Sports",
+        "published": "2026-12-18",
+        "impact": "slightly_negative",
+        "summary": "Darnell Mooney has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWxnQ0ZienVtTXk5d1Vvb202NkhHeklCcFZrTTh1TjVyM01vcVNQN3hiQTRBRnJiUUhwOG5yVTMyTGdkSGtaM3BSbVJYUzJub0VUYk1TUWtHZ3lVaVMwSFZJOXlMS29UNlU0UUVFS0FWM2UyMW1kSmZ4d0hnU3ZFWXFyel84T1JudWN2MGVJd1V1MEVwNjVYUmNXVVdTbFJRb2Q1Uk5JMkpBYzNGeF9LZg?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-15",
@@ -5995,12 +5962,12 @@
       "notes": "Tendinitis",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Rap: Evans (Achilles) ‘intent on playing’ in Wk 16",
-        "source": "NBC Sports",
+        "title": "49ers get good news after Mike Evans exits TNF vs. Chargers with injury",
+        "source": "USA Today",
         "published": "2026-12-19",
         "impact": "slightly_negative",
-        "summary": "Mike Evans has an injury note (achilles). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWklEdmpIVkpfM3oyVnNTRkZaT2lVWWJOUkE1RmcteDBTUm1BVzMwVHV5M0ZUZE9PbkJBam5uM0xQRHpGdTJOTFJBMG1ZMUU0MjNtbjlkeXZIeVFLLTZXOE1oLTd4R3VEYjF1blgwWE15Qm9hVnZZQVlRdjJhZ0VMdy1DZVdxaUQwVGRmRUNyVFh0bEhqcTJ6SDItRzhOanhNSy1qN040ZnBVMnRsazUybQ?oc=5"
+        "summary": "Mike Evans has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0JPcDJKaGcxc0VmTDBHMVQ5SDUxdG9kYnNWN0NEX212d21qdWJKNUlHU0VfMjViRXI3YlRYYWUwUXRRa2szd205aEFlTVkxdDVUWFRZY2M4RWFNNlc0SWtxREh3RmNlcnduNkl4bl9ING0yNERTN3o3U3ZUQlA5ZkYyLUE1OGtTcTE4YnY1ZHVMYTZWZUhvVXpOTHBPQktlY0VZNVBhZHoyeC1uYzNLRm9GbGpZU2pZZjg5Wm93RW1VTXZObmo0ZUtR?oc=5"
       },
       "history": [
         {
@@ -6353,12 +6320,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jake Ferguson (knee/ankle) questionable vs. Rams",
-        "source": "NBC Sports",
+        "title": "Cowboys TE Jake Ferguson Suffered Torn PCL, Sprained MCL In Week 9 - NFL Rumors",
+        "source": "ProFootballRumors.com",
         "published": "2026-12-19",
-        "impact": "slightly_negative",
-        "summary": "Jake Ferguson has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlNmdmx2a2RDVjFXUHE2czJKMW5VOGNVbmRZelppRjJrdVN3c0xqLWtmOGRIWHNtR1hodnZQYWNRbzZ0LWtFeVlEZGV2YWRWbnF5WXRPd0pkOUtrWjRQZG15S2ZIVzFKdjBhdVFoYUhlVGtsSlBiUW92UzVlMjVYcTA1SUVUejlKalRlZDYtbEFneTZjekVmTHI4UDRxT1ZtT0ZDRXNnMHdlczB4VXlxYg?oc=5"
+        "impact": "negative",
+        "summary": "Serious injury news for Jake Ferguson. Expect him to miss significant time.",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUw2SUtkWmJEYlFRb3RDSE1fSzV4VlNTd3ZUU01VM21VbmpIUVZtXzJ0N05mMFNKWF9CalNsVEk2RHpXQnd3QlNzMWpPUnNDSFVCcnlQV21Sdzh5X19JeXNwaDNWQVhyT2hQQzAyRVN4NjJMN2hSYUZhS2IzVVRnTDhIc1JMUXhvSVdpT3dqVUFRMkY5QXp6SllGVG90OWdpSEszcDN1VW9hQ1E?oc=5"
       },
       "history": [
         {
@@ -6628,12 +6595,12 @@
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Ollie Gordon II Questionable for Dolphins - NFL News | Fantasy Football",
-        "source": "RotoBaller",
+        "title": "Dolphins Get Important Malik Willis, Ollie Gordon Injury News Before Week 15",
+        "source": "Heavy.com",
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "Ollie Gordon II has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.rotoballer.com/player-news/malik-willis-ollie-gordon-ii-questionable-for-dolphins/2025295"
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBOaW51ZnYtUnJsQ0YzamVSMEFJVVhLZlhoNDVyVl9hSWpWbHlZWk5CbmVDeV9xcUU5ME53cElQQnVjbkFWT3F5MWhjeXNQTHB6SFhoU2EwLVJxYV9CclVoYTJCR3JLTjBmNVhPcjlrank1NGlrUzRPNjVsZ0FBN0dsY19yd2toRWxGQXBHWDJfSlhO?oc=5"
       },
       "history": [
         {
@@ -6996,12 +6963,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Seahawks Week 15 injury report vs. Eagles: What fantasy football managers need to know about Zach Charbonnet's knee issue",
-        "source": "ClutchPoints",
+        "title": "Beat expects Charbonnet (knee) to play in Week 15",
+        "source": "NBC Sports",
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "Zach Charbonnet has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://clutchpoints.com/fantasy-sports/seahawks-week-15-injury-report-vs-eagles-what-fantasy-football-managers-need-to-know-about-zach-charbonnets-knee-issue"
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXFMNURxZzkxRGVpck9nTzdlTkFKMDRPVGRORjRBUDh1RGUwcHdhcDRURm1TOU5nbnV5MGJJX1ZNZ085VnVpY21kVGRLTFc0SkdsWUt1LUpDNUVPSnIySzRyRi1nV3lNMTh1a1lyYnlvcjBodHA2QWpWVU9JM1BOYTBsT1ljTk9LU0swc1lfMjRpMEplRVlEeXZXekYtSUF1Tlp5Rk1FVmcxUTRlMXpFVzJtUQ?oc=5"
       },
       "history": [
         {
@@ -7134,12 +7101,12 @@
       "notes": "Surgery",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Antonio Williams (knee) questionable for Week 15",
+        "title": "ESPN: Antonio Williams (knee) expected to play",
         "source": "NBC Sports",
         "published": "2026-12-19",
-        "impact": "slightly_negative",
-        "summary": "Antonio Williams has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2l1ejJMbG1TMU1sUTk5ejJiMzhGUEpPbGhHcVhFdTNGTXNyUXk5YmFtdWwzMkNTR3dVQWhXbjd3RlF6alhrVVFhR045TGVyQjdncjJrcmFuLU1fV1dMak51VVljMEc0SE9lakpBMlJuUzlwakh0cXN3blNUZzFRaFp6anAwRE9XVVRVSkZ5YkgzU3RiclZPTzRfck5xYVNleWFaZ3ZCbjFqSUF0c2dwVFRR?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Antonio Williams (knee). He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREw1UmpLc0hDNDR4eVpQMU9aOHBzNklpTWQ2THBQRHB6dnZpUDhOZXhqMkhtTEdBNHlWc1lid2JoMWVJVHpwSzdFbkRqeDFucVQyUDZra0JCLTUtNldYZVhSdGRtcmx2bklnOVBIcGhPNUEwT2pJMHBYUGZFZVdRMFQzcjhVOGpCVkVrSXVTMFJoS3RSb2NpT2dUMWtzSTJYeE1pOUwyUXNud0Jla2c?oc=5"
       },
       "history": [
         {
@@ -7182,6 +7149,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Bills Set to Make Final Injury Decision on DJ Moore Before Bears Game",
+        "source": "Heavy.com",
+        "published": "2026-12-19",
+        "impact": "slightly_negative",
+        "summary": "DJ Moore has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXF6aTFTRi1MRUV3QUVySlNsZElCb1FBQnFlQkNTMFR6MzlvTFdrbGhGdzNGUmFrQzBwcWlRa2xQODhvNkNNM1B2MzIyaU5jUVMxUm5ycVI2UUxoWVVwZ2lJYk83VWhoWkl4OGhHR01tR3dUOXNub1NrUHlLTXFucFFGQXVsYnc?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-18",
@@ -7312,12 +7287,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patrick Mahomes not concerned by injury and believes Kansas City Chiefs have shown they cannot be stopped when at their best",
-        "source": "Sky Sports",
+        "title": "Patrick Mahomes Injury Update, Latest on Chiefs QB's Hamstring, Status vs. Patriots in NFL Week 15",
+        "source": "Bleacher Report",
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "Patrick Mahomes has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.skysports.com/nfl/news/13625217/patrick-mahomes-not-concerned-by-injury-and-believes-kansas-city-chiefs-have-shown-they-cannot-be-stopped-when-at-their-best"
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcW5KMmVtMkxpalcwUmJpaThXQnVVdmlzV0g5clVGM0JQY2czbks2MkdaRVo5eUVRNm5xTmw0WTNpV0syZkZYRzV1WVBnSzBZMndNS1pwelRBclBuLVUwZ1BLR1hNSjBtM0JkRFdFYmN3NjlRdTVSSEdMMWFNc0VIaXE2SjdJN0MwRnRhRWdDemhtQ09IWFlXRE1EQU9feW5sTWRLd0JDQTBkN3BCQUttNjIxMkZQLU41SUFka3lHazZHNTdPN3owVzJ5R2c2QQ?oc=5"
       },
       "history": [
         {
@@ -7482,15 +7457,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Alvin Kamara Sits out practice due to illness",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-17",
-        "impact": "slightly_negative",
-        "summary": "Alvin Kamara wasn't practicing (illness). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://www.thefantasyfootballers.com/news/653789/alvin-kamara-sits-out-practice-due-to-illness/",
-        "practice": "DNP"
-      },
       "history": [
         {
           "date": "2026-12-17",
