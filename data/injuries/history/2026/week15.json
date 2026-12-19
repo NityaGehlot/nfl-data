@@ -3129,6 +3129,7 @@
       "date": "2026-12-19",
       "day": "Sat",
       "practice_status": "DNP",
+      "game_status": "DOUBTFUL",
       "status": "DOUBTFUL"
     }
   ],
@@ -3458,6 +3459,7 @@
       "date": "2026-12-19",
       "day": "Sat",
       "practice_status": "LP",
+      "game_status": "QUESTIONABLE",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4580,7 +4582,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "DNP",
+      "practice_status": "FP",
       "status": ""
     }
   ],
@@ -5416,6 +5418,7 @@
       "date": "2026-12-19",
       "day": "Sat",
       "practice_status": "LP",
+      "game_status": "QUESTIONABLE",
       "status": "QUESTIONABLE"
     }
   ],
@@ -5504,7 +5507,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "DNP",
+      "practice_status": "LP",
       "status": ""
     }
   ],
@@ -5724,6 +5727,7 @@
       "date": "2026-12-19",
       "day": "Sat",
       "practice_status": "LP",
+      "game_status": "QUESTIONABLE",
       "status": "QUESTIONABLE"
     }
   ],
@@ -5780,7 +5784,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "DNP",
+      "practice_status": "FP",
       "status": ""
     }
   ],
@@ -5852,7 +5856,8 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "LP",
+      "practice_status": "DNP",
+      "game_status": "QUESTIONABLE",
       "status": "QUESTIONABLE"
     }
   ],
@@ -6013,6 +6018,14 @@
       "date": "2026-12-19",
       "day": "Sat",
       "status": "QUESTIONABLE"
+    }
+  ],
+  "3271": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "practice_status": "DNP",
+      "status": ""
     }
   ]
 }
