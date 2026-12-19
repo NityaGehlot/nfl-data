@@ -563,7 +563,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "IR"
+      "status": "QUESTIONABLE"
     }
   ],
   "8107": [
@@ -3460,7 +3460,7 @@
       "day": "Sat",
       "practice_status": "LP",
       "game_status": "QUESTIONABLE",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "9221": [
@@ -4473,6 +4473,11 @@
       "date": "2026-12-16",
       "day": "Wed",
       "status": "OUT"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "OUT"
     }
   ],
   "2197": [
@@ -4661,7 +4666,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "13418": [
@@ -4700,7 +4705,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "6786": [
@@ -4973,8 +4978,6 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "LP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -5898,8 +5901,6 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "practice_status": "LP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -6026,6 +6027,13 @@
       "day": "Sat",
       "practice_status": "DNP",
       "status": ""
+    }
+  ],
+  "13335": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "OUT"
     }
   ]
 }

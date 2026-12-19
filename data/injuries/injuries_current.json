@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:46:03Z",
+  "generated_at": "2026-12-19T21:45:56Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -292,47 +292,6 @@
       ]
     },
     {
-      "player_id": "8154",
-      "gsis_id": null,
-      "full_name": "Brian Robinson Jr.",
-      "team": "ATL",
-      "position": "RB",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Hamstring",
-      "status_note": null,
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
       "player_id": "11559",
       "gsis_id": null,
       "full_name": "Michael Penix Jr.",
@@ -406,6 +365,55 @@
           "date": "2026-12-18",
           "day": "Fri",
           "status": "IR"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
+      "player_id": "11629",
+      "gsis_id": null,
+      "full_name": "Devontez Walker",
+      "team": "BAL",
+      "position": "WR",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Devontez Walker Dealing with knee injury",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-16",
+        "impact": "slightly_negative",
+        "summary": "Devontez Walker has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnNacTZ1bFp5bDNNeUhXbEdXYnpKb3Q4NDRvWXBqcV9PUFhULW9nRG9Idkx1S0RpSmJaTzMyWlo2dmVTazJrN25MaXE3bXhOM0tvdWQ0SjNOWS1qTW44Z0V5d21UTWdzTm9FNG9nSkhERng0ZmZnSHpQQkZJN3VPNllwWGFnd2Q1MU5tNzNsa0FjMnBJRHc?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "status": "OUT"
         },
         {
           "date": "2026-12-19",
@@ -549,47 +557,6 @@
       "injury": "Toe",
       "status_note": null,
       "notes": "Sprain",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
-      "player_id": "12711",
-      "gsis_id": null,
-      "full_name": "Tyler Loop",
-      "team": "BAL",
-      "position": "K",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Groin",
-      "status_note": null,
-      "notes": null,
       "injury_start_date": null,
       "history": [
         {
@@ -793,47 +760,6 @@
       "game_status": null,
       "practice_status": null,
       "injury": "Knee",
-      "status_note": null,
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
-      "player_id": "13712",
-      "gsis_id": null,
-      "full_name": "Hayden Large",
-      "team": "CHI",
-      "position": "TE",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Undisclosed",
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
@@ -4269,6 +4195,47 @@
       ]
     },
     {
+      "player_id": "7587",
+      "gsis_id": null,
+      "full_name": "Dyami Brown",
+      "team": "WAS",
+      "position": "WR",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": null,
+      "notes": "Sprain",
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
       "player_id": "12641",
       "gsis_id": null,
       "full_name": "Jaylin Lane",
@@ -4679,55 +4646,6 @@
       ]
     },
     {
-      "player_id": "11629",
-      "gsis_id": null,
-      "full_name": "Devontez Walker",
-      "team": "BAL",
-      "position": "WR",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Devontez Walker Dealing with knee injury",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-16",
-        "impact": "slightly_negative",
-        "summary": "Devontez Walker has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnNacTZ1bFp5bDNNeUhXbEdXYnpKb3Q4NDRvWXBqcV9PUFhULW9nRG9Idkx1S0RpSmJaTzMyWlo2dmVTazJrN25MaXE3bXhOM0tvdWQ0SjNOWS1qTW44Z0V5d21UTWdzTm9FNG9nSkhERng0ZmZnSHpQQkZJN3VPNllwWGFnd2Q1MU5tNzNsa0FjMnBJRHc?oc=5"
-      },
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "12765",
       "gsis_id": null,
       "full_name": "Keleki Latu",
@@ -4889,6 +4807,60 @@
       ]
     },
     {
+      "player_id": "2750",
+      "gsis_id": "00-0031763",
+      "full_name": "DeAndre Carter",
+      "team": "DET",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": "QUESTIONABLE",
+      "practice_status": "LP",
+      "injury": "Abdomen",
+      "status_note": "From this week's official injury report.",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Lions news: Detroit will be without DeAndre Carter vs. Vikings due to injury",
+        "source": "ClutchPoints",
+        "published": "2026-12-19",
+        "impact": "slightly_negative",
+        "summary": "DeAndre Carter has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUU4LUl5MFFEU1ZsT2kyaUFsNnBmZnRuRHJ5eDdNaEZfT3Z2TXlsM1dZMjlfWUZDU3JpMnFZN1gtVU9fSDBxdDFpbVo2bWdDVHF3WGo4Y0NUSHRQLTdfNUE3NUlfb29vejhScHBka1RKc2sxMkxWR0syZUpQS0ltQ0JENXZrbWZHWU9HMHpSZ1Z2a3FUaDlWWGQzZ0pFNFBUUWJDYVo5Z0hEbzl1OVUybjZsLWk0SW1R?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "practice_status": "LP",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "practice_status": "LP",
+          "game_status": "QUESTIONABLE",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "8205",
       "gsis_id": null,
       "full_name": "Isiah Pacheco",
@@ -4943,12 +4915,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Sione Vaki Won't play this week",
-        "source": "Fantasy Footballers Podcast",
-        "published": "2026-12-18",
-        "impact": "negative",
-        "summary": "Sione Vaki is dealing with an injury that could keep him out. Check his status before lineups lock.",
-        "link": "https://www.thefantasyfootballers.com/news/653890/sione-vaki-wont-play-this-week/"
+        "title": "Lions rule out Sione Vaki (concussion) for Week 15",
+        "source": "NBC Sports",
+        "published": "2026-12-19",
+        "impact": "slightly_negative",
+        "summary": "Sione Vaki has an injury note (concussion). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkMyUWxZZnE2Rkhad3JJR3V4WDNzS3Y0Ml9XTGpzX3dmQ3lJU3RjSDM2UTl4bE9DUUhzbEU4RW1qalhvMkVadm5BNUJvVG5tQXNwV0gzQnpvZXNOVEdzYkpxcWx4RGJ5cnFLTWtlbGtaaHc0enhMNVVlV19JTEtQZVBGdERrOEZILWZRSzVMdnp6NkZPaVJhc0pwVUFzMTU3eE9wYUVfMnhxWnFMVVNkSTlNMkQ?oc=5"
       },
       "history": [
         {
@@ -5693,6 +5665,27 @@
       ]
     },
     {
+      "player_id": "13335",
+      "gsis_id": null,
+      "full_name": "Cole Payton",
+      "team": "PHI",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "5022",
       "gsis_id": "00-0034351",
       "full_name": "Dallas Goedert",
@@ -5816,6 +5809,37 @@
         {
           "date": "2026-12-18",
           "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "4464",
+      "gsis_id": "00-0033319",
+      "full_name": "Nick Mullens",
+      "team": "SEA",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
           "status": "OUT"
         },
         {
@@ -5962,12 +5986,12 @@
       "notes": "Tendinitis",
       "injury_start_date": null,
       "latest_news": {
-        "title": "49ers get good news after Mike Evans exits TNF vs. Chargers with injury",
-        "source": "USA Today",
+        "title": "Rapoport: 49ers WR Mike Evans sounds ‘intent on playing’ through Achilles injuries",
+        "source": "49ers Webzone",
         "published": "2026-12-19",
         "impact": "slightly_negative",
-        "summary": "Mike Evans has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0JPcDJKaGcxc0VmTDBHMVQ5SDUxdG9kYnNWN0NEX212d21qdWJKNUlHU0VfMjViRXI3YlRYYWUwUXRRa2szd205aEFlTVkxdDVUWFRZY2M4RWFNNlc0SWtxREh3RmNlcnduNkl4bl9ING0yNERTN3o3U3ZUQlA5ZkYyLUE1OGtTcTE4YnY1ZHVMYTZWZUhvVXpOTHBPQktlY0VZNVBhZHoyeC1uYzNLRm9GbGpZU2pZZjg5Wm93RW1VTXZObmo0ZUtR?oc=5"
+        "summary": "Mike Evans has an injury note (achilles). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckU2b1ZFN2FwdFhCaWxOY1A1MTR5ZWJlUHZHbG5jVkFiOXJ0YVJRRkRINlNkZGcwV3NRNmxVSV8yVmFlMmR1V01zVExxS2d5c0ZjRl9YWGJxYko5VjZzcnN6eW5DZ3RMa1VkOHJDLVhwcDlwTjFjWVJ2bFVWcGl0emVoRjFOcGYySC1haDUxNXNZdw?oc=5"
       },
       "history": [
         {
@@ -6043,47 +6067,6 @@
       ]
     },
     {
-      "player_id": "7587",
-      "gsis_id": null,
-      "full_name": "Dyami Brown",
-      "team": "WAS",
-      "position": "WR",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "2505",
       "gsis_id": "00-0031610",
       "full_name": "Darren Waller",
@@ -6097,12 +6080,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Panthers news: Darren Waller gets doubtful injury status update",
-        "source": "ClutchPoints",
+        "title": "Darren Waller (knee) doubtful vs. Bengals",
+        "source": "NBC Sports",
         "published": "2026-12-19",
-        "impact": "negative",
-        "summary": "Darren Waller is dealing with an injury that could keep him out. Check his status before lineups lock.",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3FGZndwb1pRTnZWSzFUbVlqNW1WVkt2Q0ZkbDF1LV9mNVVSOW96QjNEOE4yWVBqVE9HU2h1WGgwOW9WaUFEYlQ1ZXhvZVRkNDdCX0YyZXFSTE9GbmR5c1FOeEtscEJSTDctTHpRNTlscDlpR3FTUmxmSHJYZXNTcEhKZHo5ei12aVFlc3o1OHBfY0xETlZNMHBKZjNmNG5pM0VOekUzcnlxMUpHV1E?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Darren Waller has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUV0R0w5SmRYSURJNGFPeEZsZk8yR2Q0MlhPVVhoZTFYTF9kVVd0dDdjVlN6VG9Fb3BCSW1SYlM1REF1dTluNWZOa0dpc2UxRFhnYUxXQmRDN2tKUmh6NmtCZFNEQ29JTnc4WUhBWkZnSkRoVE5HUE5sRmFYQmtHZmxHRzE1NU43aUhKR3RkVXE0SzBnWGNPdDhSa09VWEJzN2dZVkFNaw?oc=5"
       },
       "history": [
         {
@@ -6212,6 +6195,47 @@
       ]
     },
     {
+      "player_id": "13712",
+      "gsis_id": null,
+      "full_name": "Hayden Large",
+      "team": "CHI",
+      "position": "TE",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Abdomen",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "status": "IR"
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "4147",
       "gsis_id": "00-0033526",
       "full_name": "Samaje Perine",
@@ -6268,14 +6292,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Denzel Boston questionable, Quinshon Judkins out for Browns",
-        "source": "NBC Sports",
-        "published": "2026-12-18",
-        "impact": "slightly_negative",
-        "summary": "Denzel Boston has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzB5emRtcHlXWHVabEQya1hEemVPWU9SOHJfUXBwZEU2cjR3QVdsMHBRWk10VnA1VHNlQlNTZDI2NldFVG5HMXM2blFZT1FJbVBPVnBXaVJZVjU3TlE2cmZCSWtZeDAzVVpKOGhqQTJnQlp3T2ZKNGdCZko5cXVDTHczVnVteXRQd1V4ZmhISTV3TlZnTDQxQnBjUjNGNnRSNlh4dE45UWk3Tk1vS2tOQU16dnpjb2dyWkp5VQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-15",
@@ -6407,61 +6423,6 @@
       ]
     },
     {
-      "player_id": "2750",
-      "gsis_id": "00-0031763",
-      "full_name": "DeAndre Carter",
-      "team": "DET",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": "QUESTIONABLE",
-      "practice_status": "LP",
-      "injury": "Abdomen",
-      "status_note": "From this week's official injury report.",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "DeAndre Carter (abdomen) limited participant Thursday",
-        "source": "FantasyPros",
-        "published": "2026-12-17",
-        "impact": "slightly_negative",
-        "summary": "DeAndre Carter has an injury note (abdomen). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0c5Yk5EWVN6cGNabm9wVGFmeXhZSDA2QnRMS00zeEpCV2hucXkxR3I5WHI1eUFtOTBDd21PME9rTjBXUHpWT1prNUhQMGJ2SHJWckJWdFlhN0RzRDVKQ0dZa2tkaExlMjVscUlOQWpfUlZkQjR3VjladzM0bnFJVnF5eFMwa0VEVzVoM1EwTFpBQjNyY0JxWTIwSFdXbnRl0gGmAUFVX3lxTE5CUUlEUEhqNmNvN2hGaHJXbmFPam14NUFEQlFQaVVXNEJxY1cyLVh5eHY5VGtLY1h6Qm1Zb3pQcHkwbUZmYVlmbVE3NHVZQ01sNW9tdFZDWmNXb0FrZHJUQnZ3QmU1VG51c0YwV1ZNZGpSUVpNTFJCaUtHZ0g3Y01RQjY2ZHNiTFJfYlQ1V3JWTTAzSERFU0hPeXg4bVl4aEZieFpyQnc?oc=5",
-        "practice": "LP"
-      },
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "practice_status": "LP",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "practice_status": "LP",
-          "game_status": "QUESTIONABLE",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
       "player_id": "8168",
       "gsis_id": null,
       "full_name": "Skyy Moore",
@@ -6490,32 +6451,6 @@
           "day": "Thu",
           "status": "QUESTIONABLE"
         },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "13419",
-      "gsis_id": null,
-      "full_name": "Jaydn Ott",
-      "team": "KC",
-      "position": "RB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Illness",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
         {
           "date": "2026-12-18",
           "day": "Fri",
@@ -6600,7 +6535,7 @@
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "Ollie Gordon II has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBOaW51ZnYtUnJsQ0YzamVSMEFJVVhLZlhoNDVyVl9hSWpWbHlZWk5CbmVDeV9xcUU5ME53cElQQnVjbkFWT3F5MWhjeXNQTHB6SFhoU2EwLVJxYV9CclVoYTJCR3JLTjBmNVhPcjlrank1NGlrUzRPNjVsZ0FBN0dsY19yd2toRWxGQXBHWDJfSlhO?oc=5"
+        "link": "https://heavy.com/sports/nfl/miami-dolphins/malik-willis-ollie-gordon-injury-news-week-15/"
       },
       "history": [
         {
@@ -6646,12 +6581,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Vikings Tag T.J. Hockenson Questionable Before Lions",
-        "source": "Dallas Hoops Journal",
+        "title": "TJ Hockenson Fantasy Football Injury Update: Will TE Play This Week Against Lions?",
+        "source": "Complex",
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "T.J. Hockenson has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdG8tZ2VabXRIaDdOUHc2NVI0bGNUUnBvQmM5bjNTNEdNLTNGU3VCT0FGUGtZa2UxRFZEWVZUQXVKUjVnLWZIRUxTVndPdXhKSDNsT1VkcEYxWTVMOWtubmpaZDlIMGdqYnZmMndnaU1qeFkyWTZQRjNPbkZSbzMwUHphci1MUDEydFp2RUZzRDVROTBLUHVITHpmdWZpMi1NaHA2NDNXUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1cwdGd0MzdEaXo4cVFta3NWVXJPb1NJMlVyeS1FUFpvMDNIN2RaaVctczdncS1TVVNMUjR4eUVYTzA5MUVkVGZvMVdoNmoxVExLZUNQRERrTEdQRmNvQU84T2NFellTUGk0ZU9ySkd3TXNLZDB1RUZwRG5zUV9iYUxSbG5aSW9tTE14OUNR?oc=5"
       },
       "history": [
         {
@@ -6688,21 +6623,19 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Ankle",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "DeMario Douglas (ankle/hip) limited again on Fri.",
-        "source": "NBC Sports",
+        "title": "DeMario Douglas Questionable to play Kansas City",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-19",
         "impact": "slightly_negative",
-        "summary": "DeMario Douglas has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQW1XOTFYeHZucmdCd3lHLTdhZXhubEJhNGZRVUk3b0M4QjdfMlZZMm4tbmV6c25SNjF4SjNTVEw4UmdZSjN0QnlHN0lzYUExRFFZbUVSbXZodGNwME1OcDc3b19sbGVPajc5VXQ2V2dJMXEtdUFwRk4xVGIwVVBhM3U3NHR5ZTl4U2Nmb1RWWHlBaDFvdkYzamxmcUFaWWFTWFViZ1VBMVFpZGdQdGF4ZDdR?oc=5",
-        "practice": "LP"
+        "summary": "DeMario Douglas has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjZKc0RIRG43MmJ2dTEwd1ZVVDl0dk1ZNlJGT1ItZ3FobDA1cUxKRkJoN3Z4QnRza2RJMkdxQk1fdFVIVU5UcDM1TDNXZVdZVHk1Y1VGZk16V3dpQUpUR29GXzhpbC1PRW9aNmdmRTJkcTFDU2hQRVBPWjBNMjAwWFR2d3JDcmVsM1dMa2paLTBoVGdKNDcwRU01MDR5b1J4?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-17",
@@ -6721,84 +6654,6 @@
         {
           "date": "2026-12-19",
           "day": "Sat",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "7204",
-      "gsis_id": null,
-      "full_name": "Reggie Gilliam",
-      "team": "NE",
-      "position": "RB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "7611",
-      "gsis_id": null,
-      "full_name": "Rhamondre Stevenson",
-      "team": "NE",
-      "position": "RB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": "LP",
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Rhamondre Stevenson, TreVeyon Henderson limited",
-        "source": "NBC Sports",
-        "published": "2026-12-19",
-        "impact": "slightly_negative",
-        "summary": "Rhamondre Stevenson has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/rhamondre-stevenson-treveyon-henderson-limited",
-        "practice": "LP"
-      },
-      "practice_source": "news",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "practice_status": "LP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6811,21 +6666,19 @@
       "position": "QB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Ribs",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tommy DeVito Limited at practice again",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+        "source": "ESPN",
         "published": "2026-12-19",
         "impact": "slightly_negative",
-        "summary": "Tommy DeVito has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.thefantasyfootballers.com/news/653907/tommy-devito-limited-at-practice-again/",
-        "practice": "LP"
+        "summary": "Tommy DeVito has an injury note (ribs). Monitor practice reports before kickoff.",
+        "link": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-15",
@@ -6849,49 +6702,6 @@
           "day": "Fri",
           "practice_status": "LP",
           "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "11506",
-      "gsis_id": null,
-      "full_name": "Jalen Cropper",
-      "team": "NO",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Concussion",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-15",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
           "status": "QUESTIONABLE"
         },
         {
@@ -6945,45 +6755,6 @@
           "day": "Sat",
           "practice_status": "LP",
           "game_status": "QUESTIONABLE",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "9753",
-      "gsis_id": null,
-      "full_name": "Zach Charbonnet",
-      "team": "SEA",
-      "position": "RB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Beat expects Charbonnet (knee) to play in Week 15",
-        "source": "NBC Sports",
-        "published": "2026-12-19",
-        "impact": "slightly_negative",
-        "summary": "Zach Charbonnet has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXFMNURxZzkxRGVpck9nTzdlTkFKMDRPVGRORjRBUDh1RGUwcHdhcDRURm1TOU5nbnV5MGJJX1ZNZ085VnVpY21kVGRLTFc0SkdsWUt1LUpDNUVPSnIySzRyRi1nV3lNMTh1a1lyYnlvcjBodHA2QWpWVU9JM1BOYTBsT1ljTk9LU0swc1lfMjRpMEplRVlEeXZXekYtSUF1Tlp5Rk1FVmcxUTRlMXpFVzJtUQ?oc=5"
-      },
-      "history": [
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
           "status": "QUESTIONABLE"
         }
       ]
@@ -7101,12 +6872,12 @@
       "notes": "Surgery",
       "injury_start_date": null,
       "latest_news": {
-        "title": "ESPN: Antonio Williams (knee) expected to play",
-        "source": "NBC Sports",
+        "title": "Denzel Boston, Antonio Williams & more WR injury updates for Week 15",
+        "source": "Yahoo Sports",
         "published": "2026-12-19",
-        "impact": "positive",
-        "summary": "Positive health update for Antonio Williams (knee). He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREw1UmpLc0hDNDR4eVpQMU9aOHBzNklpTWQ2THBQRHB6dnZpUDhOZXhqMkhtTEdBNHlWc1lid2JoMWVJVHpwSzdFbkRqeDFucVQyUDZra0JCLTUtNldYZVhSdGRtcmx2bklnOVBIcGhPNUEwT2pJMHBYUGZFZVdRMFQzcjhVOGpCVkVrSXVTMFJoS3RSb2NpT2dUMWtzSTJYeE1pOUwyUXNud0Jla2c?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Antonio Williams has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTBLZUVaS0dhdVNmZFlldVNQbzlEdTV3d1Nna0xNWV9kX1UtU1BBamJybVBNRjJqNXZkaFg4TTBwZmlLWk9SNGR1b3FZcWRGNVgxYVlhLXVtRDJheURwODZWT2l3Mm1jZmxrN3hPeFV0SmZXbmtidFZ1bzFiSTc1NC1PdnNpdHpILVpBOS02eFhzSjdvUVpN?oc=5"
       },
       "history": [
         {
@@ -7186,12 +6957,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Josh Jacobs off the injury report for Week 15",
-        "source": "Yahoo Sports",
+        "title": "Packers Get Josh Jacobs Illness Update Before Dolphins Game",
+        "source": "Heavy.com",
         "published": "2026-12-18",
-        "impact": "positive",
-        "summary": "Positive health update for Josh Jacobs. He is trending toward playing.",
-        "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-off-injury-report-232811397.html"
+        "impact": "slightly_negative",
+        "summary": "Josh Jacobs has an injury note (illness). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYm1MX1czbnlJLWRjOVRrel9nNFhfNno2NVJGbEtMZDJXaEQyV053aWtXcURDTUhSS3R6MjRoOVZoYlJnNjVkd0lzNVFGMi0zUFJJOE9md3VUbnBVbkE1dFg1RURCMTVPS0dOVUJjODdYUk1YY1ktVjRpQkJkcWdWZF9zOVRTRWY2MGs2MndXR3ZudF82?oc=5"
       },
       "history": [
         {
@@ -7287,12 +7058,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patrick Mahomes Injury Update, Latest on Chiefs QB's Hamstring, Status vs. Patriots in NFL Week 15",
-        "source": "Bleacher Report",
+        "title": "Chiefs’ Andy Reid shares important Patrick Mahomes injury update ahead of Patriots game",
+        "source": "Yahoo Sports",
         "published": "2026-12-19",
         "impact": "slightly_negative",
         "summary": "Patrick Mahomes has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcW5KMmVtMkxpalcwUmJpaThXQnVVdmlzV0g5clVGM0JQY2czbks2MkdaRVo5eUVRNm5xTmw0WTNpV0syZkZYRzV1WVBnSzBZMndNS1pwelRBclBuLVUwZ1BLR1hNSjBtM0JkRFdFYmN3NjlRdTVSSEdMMWFNc0VIaXE2SjdJN0MwRnRhRWdDemhtQ09IWFlXRE1EQU9feW5sTWRLd0JDQTBkN3BCQUttNjIxMkZQLU41SUFka3lHazZHNTdPN3owVzJ5R2c2QQ?oc=5"
+        "link": "https://sports.yahoo.com/nfl/articles/chiefs-andy-reid-shares-important-202647046.html"
       },
       "history": [
         {
@@ -7457,6 +7228,15 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Alvin Kamara Sits out practice due to illness",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-17",
+        "impact": "slightly_negative",
+        "summary": "Alvin Kamara wasn't practicing (illness). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://www.thefantasyfootballers.com/news/653789/alvin-kamara-sits-out-practice-due-to-illness/",
+        "practice": "DNP"
+      },
       "history": [
         {
           "date": "2026-12-17",
