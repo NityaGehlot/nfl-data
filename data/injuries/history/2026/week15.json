@@ -401,7 +401,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "IR"
+      "status": "QUESTIONABLE"
     }
   ],
   "7670": [
@@ -1778,7 +1778,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "IR"
+      "status": "QUESTIONABLE"
     }
   ],
   "13429": [
@@ -3100,6 +3100,11 @@
       "date": "2026-12-16",
       "day": "Wed",
       "status": "OUT"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "OUT"
     }
   ],
   "2505": [
@@ -3154,6 +3159,11 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
       "status": "OUT"
     }
   ],
@@ -5335,7 +5345,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "12506": [
@@ -5956,7 +5966,7 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "6803": [
@@ -6034,6 +6044,34 @@
       "date": "2026-12-19",
       "day": "Sat",
       "status": "OUT"
+    }
+  ],
+  "6918": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "OUT"
+    }
+  ],
+  "4866": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "OUT"
+    }
+  ],
+  "7525": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "11557": [
+    {
+      "date": "2026-12-19",
+      "day": "Sat",
+      "status": "QUESTIONABLE"
     }
   ]
 }
