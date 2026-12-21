@@ -4711,6 +4711,11 @@
       "date": "2026-12-16",
       "day": "Wed",
       "status": "OUT"
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Sun",
+      "status": "OUT"
     }
   ],
   "12700": [
@@ -4754,6 +4759,11 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Sun",
       "status": "OUT"
     }
   ],
@@ -6515,7 +6525,7 @@
       "date": "2026-12-20",
       "day": "Sun",
       "practice_status": "LP",
-      "status": ""
+      "status": "QUESTIONABLE"
     }
   ],
   "9502": [
@@ -7321,6 +7331,20 @@
       "date": "2026-12-20",
       "day": "Sun",
       "status": "QUESTIONABLE"
+    }
+  ],
+  "11648": [
+    {
+      "date": "2026-12-20",
+      "day": "Sun",
+      "status": "OUT"
+    }
+  ],
+  "11911": [
+    {
+      "date": "2026-12-20",
+      "day": "Sun",
+      "status": "OUT"
     }
   ]
 }

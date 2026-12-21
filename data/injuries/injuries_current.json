@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:44:53Z",
+  "generated_at": "2026-12-21T01:01:01Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -5296,6 +5296,27 @@
       ]
     },
     {
+      "player_id": "11648",
+      "gsis_id": null,
+      "full_name": "Kedon Slovis",
+      "team": "ARI",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Abdomen",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "8227",
       "gsis_id": null,
       "full_name": "Teagan Quitoriano",
@@ -5554,14 +5575,6 @@
       "status_note": "From this week's official injury report.",
       "notes": "Soreness",
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Darren Waller (knee) inactive for Week 15",
-        "source": "NBC Sports",
-        "published": "2026-12-20",
-        "impact": "slightly_negative",
-        "summary": "Darren Waller has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVNWSXNmcU90TEN6d2ViRlFTdkoxUXlPOXhfSmRwYkdWUG54eFJSazIwdU1uNDNWLUVJblpnRmxMTW82RDV1ekxlcEczUlBPc2tDWkdBOW0zZXlXWTlpWUFpUTM3bVBqUTFXX3dJZGVRelUweHRWY19NUUFLWllJVEZyQndkc3VicEc1aEcxSThTcklId043U3N1eDRQdXFKUjY1akxlelE?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-15",
@@ -6535,12 +6548,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Is Trevor Lawrence Playing Today? (Injury Update, Betting Impact for Jaguars vs. Texans in NFL Week 15)",
-        "source": "Sports Illustrated",
+        "title": "Why isn't Trevor Lawrence playing today? Injury update, return timeline for Jaguars QB",
+        "source": "Yahoo Sports",
         "published": "2026-12-20",
         "impact": "slightly_negative",
         "summary": "Trevor Lawrence has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.si.com/betting/trevor-lawrence-playing-today-injury-update-betting-impact-for-jaguars-vs-texans-in-nfl-week-15-2026"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1dROTlvX2lfUGIyeUVvaHI4UDU5QWFpZTZfcmtXR0t6NzJ3Y20xSXlmU3BMbm0wd0Q5dUpnQzJDQVg0MThpUHYxYURtOFJTRDg1WjM0RzBwZ3I1OG4wTmFMWkdHUDdwclphVFpuRUdTVVQ4N3U3NlpDVWhUN3E2SnV3NTdMdjRSemY1dXN3?oc=5"
       },
       "history": [
         {
@@ -7012,6 +7025,97 @@
           "date": "2026-12-19",
           "day": "Sat",
           "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "3161",
+      "gsis_id": "00-0032950",
+      "full_name": "Carson Wentz",
+      "team": "MIN",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Back",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Spasms",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Vikings news: Carson Wentz ruled out for Lions clash with back spasms",
+        "source": "ClutchPoints",
+        "published": "2026-12-20",
+        "impact": "negative",
+        "summary": "Carson Wentz is dealing with an injury (back spasms) that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1hBaGY1MC00VkhZYllKTG9nXzdlWlcyc2JvM0xmU053clRsTUxVZkVQbHpfRE5yRGlNRV9kRGFBSlhzSWhNMGZ0Y3FVUGNYbVdUb1Q3cWxUaERMVGFjM3FrVEN2R2lOUHh5cVpBRG1HYl9LWk5GQmxoeGlSTEtTUzR2SW0yWi1lcUtsdHNmbXg0b1JZRWpIS3c5Sk4tMGN3UFNqRFd5TkhEdw?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "11911",
+      "gsis_id": null,
+      "full_name": "Jeshaun Jones",
+      "team": "MIN",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "12775",
+      "gsis_id": null,
+      "full_name": "Max Brosmer",
+      "team": "MIN",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "status": "OUT"
         },
         {
           "date": "2026-12-20",
@@ -7735,6 +7839,14 @@
       "status_note": "From this week's official injury report.",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Steelers kicker Chris Boswell ruled out vs. Ravens",
+        "source": "DK Pittsburgh Sports",
+        "published": "2026-12-20",
+        "impact": "negative",
+        "summary": "Chris Boswell is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUgzOEZka3AxSkNnUGZGdVVHQzhSczkzSUxJNTVlLXFLVkRXLV9Jd09HNy04VXE5aFB2M3FmZE4wb0ZZdnF0RkdkdzVxMmF6Mi1ubG9JQ3NYMTZzenBFSnBsZi05eUY5WUo3NnJKd05NbnhJaWp0OTYtUVVnWkN0RGhkWFJYUzJxdW9WZzc2UE5TSVVTUXVma1lKQzg4RVFLNVN4Vy00aVpIWEREUUhxOWoyWDhRUUxjMm53?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-16",
@@ -8277,11 +8389,11 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Titans star rookie WR Carnell Tate leaves game with ankle injury",
+        "title": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
         "source": "ESPN",
         "published": "2026-12-20",
-        "impact": "negative",
-        "summary": "Carnell Tate is dealing with an injury (ankle) that could keep him out. Check his status before lineups lock.",
+        "impact": "slightly_negative",
+        "summary": "Carnell Tate has an injury note (ankle). Monitor practice reports before kickoff.",
         "link": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury"
       },
       "history": [
@@ -8368,12 +8480,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Live on FOX: Sonny Styles returns Bijan Robinson's fumble 57 yards for a TD",
-        "source": "ESPN",
+        "title": "Notable injuries, news from Sunday's Week 15 games: Falcons RB Bijan Robinson exits with knee injury vs. Commanders",
+        "source": "NFL.com",
         "published": "2026-12-20",
-        "impact": "positive",
-        "summary": "Positive health update for Bijan Robinson. He is trending toward playing.",
-        "link": "https://www.espn.com/video/clip/_/id/50839765/sonny-styles-returns-bijan-robinson-fumble-57-yards-td"
+        "impact": "slightly_negative",
+        "summary": "Bijan Robinson has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PRHpqZnBEX2k1dVgxZ2NsV1drOGRNRksyQ0ozb2d3VDNvbzZPZkdOMGVLZ2EydGhmRnNlYTJFRVpYRjAwZnFIVlN1VnZwdFB1bjNZaFltN3lONzRmMmo5SFU4YnRBd0VBUnFFRFY5UFVuUHBLaHRZOEhRZnU?oc=5"
       },
       "history": [
         {
@@ -8396,14 +8508,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Ravens' Josh Cuevas Exits Steelers Matchup With Injury",
-        "source": "Yahoo Sports",
-        "published": "2026-12-20",
-        "impact": "slightly_negative",
-        "summary": "Josh Cuevas has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/ravens-josh-cuevas-exits-steelers-183038943.html"
-      },
       "history": [
         {
           "date": "2026-12-20",
@@ -8448,11 +8552,11 @@
       "injury_start_date": null,
       "latest_news": {
         "title": "Bengals RB Chase Brown hurt; Greg Olsen questions not pulling starters",
-        "source": "Cincinnati Enquirer",
+        "source": "USA Today",
         "published": "2026-12-20",
         "impact": "slightly_negative",
         "summary": "Chase Brown has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/12/20/chase-brown-injured-bengals-panthers-nfl-week-15/91033030007/"
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFdEVy1TT0ZsMGQyQXotY042aVRPOXJtZl90aElGQUVHR3dIZnQzQzlpd1ZnY1RCT1J1dW82UUdKcW1UaXNlY1pkVDVHOFFkUTJwdnpPZ0JlQ1FCTldjZlN4dFdjQ0tIZ1VGX05DUlJlUjl3dUJ0NE8wR01SSGhJUGlEclVtdVVmV3hFa1Q0S3BoTk91Njd4Wnpfc0pHTHVtR0JrWnhxd0l2YjBQQnV6OGtlelZHdTk3SE9GZW82TQ?oc=5"
       },
       "history": [
         {
@@ -8515,6 +8619,53 @@
       ]
     },
     {
+      "player_id": "5850",
+      "gsis_id": "00-0035700",
+      "full_name": "Josh Jacobs",
+      "team": "GB",
+      "position": "RB",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": "LP",
+      "injury": "Illness",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "day": "Wed",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-17",
+          "day": "Thu",
+          "practice_status": "LP",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Fri",
+          "practice_status": "DNP",
+          "status": ""
+        },
+        {
+          "date": "2026-12-19",
+          "day": "Sat",
+          "practice_status": "LP",
+          "status": ""
+        },
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "practice_status": "LP",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
       "player_id": "12518",
       "gsis_id": null,
       "full_name": "Tyler Warren",
@@ -8528,12 +8679,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Should You Start Tyler Warren Against the Titans With Two Colts Tight Ends Ruled Out?",
-        "source": "Athlon Sports",
-        "published": "2026-12-19",
-        "impact": "negative",
-        "summary": "Tyler Warren is dealing with an injury that could keep him out. Check his status before lineups lock.",
-        "link": "https://athlonsports.com/nfl/tyler-warren-start-sit-titans-week-15-fantasy"
+        "title": "Tyler Warren Back in game after concussion check",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-20",
+        "impact": "slightly_negative",
+        "summary": "Tyler Warren has an injury note (concussion). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdE9LQjlpRmdmQzRfS3FCZVk3aUQxMGJUS29mVWdKeDJ4RVF1QTg0blQtQkVtclVyRGNOZlJRS0Q0ZmFrTE9wSUxDRUlBZU1Xeml0SkpCSVZuSFUtTXMteVh1MENTZzR3SWtoR2thc2t4ZG9MLUZRRl9ickNWWUxOUDdjN1EyX1FOUExmbXlYdjJGbl9NbUZBTXpJNGxzcXRD?oc=5"
       },
       "history": [
         {
@@ -8599,12 +8750,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Miami Dolphins RB Jaylen Wright suffers shoulder injury vs. Packers",
+        "title": "Jaylen Wright injured versus Packers",
         "source": "Yahoo Sports",
         "published": "2026-12-20",
         "impact": "slightly_negative",
-        "summary": "Jaylen Wright has an injury note (shoulder). Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/miami-dolphins-rb-jaylen-wright-192008195.html"
+        "summary": "Jaylen Wright has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUktxdk9iNDlId1NQTUNyenI4ak5rUS1XMV9oNXJ0anFFU3BqczU1TkhzWkxvUWhCamhJUXh3TTBKSEVBajI5WU5UWXJNTUhscFRMSXpqLUJjUE5BeGFaNzl2WV9IY0MweVY4YlVka1JETV9LMUVLTGxQRm5vUHhLOXJ3akFMb1RzSjlfVVcydVRHLTA?oc=5"
       },
       "history": [
         {
@@ -8623,7 +8774,7 @@
       "status": "QUESTIONABLE",
       "game_status": "QUESTIONABLE",
       "practice_status": "LP",
-      "injury": "Illness",
+      "injury": "Chest",
       "status_note": "From this week's official injury report.",
       "notes": null,
       "injury_start_date": null,
@@ -9015,12 +9166,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Commanders RB Jacory Croskey-Merritt being evaluated for concussion",
-        "source": "Yahoo Sports",
+        "title": "Commanders' Jacory Croskey-Merritt: Cleared to return Sunday",
+        "source": "CBS Sports",
         "published": "2026-12-20",
-        "impact": "slightly_negative",
-        "summary": "Jacory Croskey-Merritt has an injury note (concussion). Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/commanders-rb-jacory-croskey-merritt-200229351.html"
+        "impact": "positive",
+        "summary": "Positive health update for Jacory Croskey-Merritt. He is trending toward playing.",
+        "link": "https://www.cbssports.com/fantasy/football/news/commanders-jacory-croskey-merritt-cleared-to-return-sunday/"
       },
       "history": [
         {
@@ -9077,61 +9228,6 @@
           "date": "2026-12-18",
           "day": "Fri",
           "practice_status": "LP",
-          "status": ""
-        },
-        {
-          "date": "2026-12-19",
-          "day": "Sat",
-          "practice_status": "LP",
-          "status": ""
-        },
-        {
-          "date": "2026-12-20",
-          "day": "Sun",
-          "practice_status": "LP",
-          "status": ""
-        }
-      ]
-    },
-    {
-      "player_id": "5850",
-      "gsis_id": "00-0035700",
-      "full_name": "Josh Jacobs",
-      "team": "GB",
-      "position": "RB",
-      "status": "",
-      "game_status": null,
-      "practice_status": "LP",
-      "injury": "Finger",
-      "status_note": null,
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Final Injury Report for Dolphins-Packers: Will Josh Jacobs, Malik Willis Play?",
-        "source": "Yahoo Sports",
-        "published": "2026-12-20",
-        "impact": "slightly_negative",
-        "summary": "Josh Jacobs has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/final-injury-report-dolphins-packers-150000803.html"
-      },
-      "history": [
-        {
-          "date": "2026-12-16",
-          "day": "Wed",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-17",
-          "day": "Thu",
-          "practice_status": "LP",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-18",
-          "day": "Fri",
-          "practice_status": "DNP",
           "status": ""
         },
         {
@@ -9339,12 +9435,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Will Matthew Stafford play vs Cowboys today? Injury update for Rams QB",
-        "source": "Cowboys Wire",
-        "published": "2026-12-20",
+        "title": "Matthew Stafford's Elbow and Aaron Donald's 1.5 Sacks: 6 Things Cowboys Should Know About Rams",
+        "source": "Athlon Sports",
+        "published": "2026-12-19",
         "impact": "slightly_negative",
-        "summary": "Matthew Stafford has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/20/matthew-stafford-cowboys-injury-update-rams-qb/93318530007/"
+        "summary": "Matthew Stafford has an injury note (elbow). Monitor practice reports before kickoff.",
+        "link": "https://athlonsports.com/nfl/cowboys-rams-things-to-know-stafford-elbow-donald"
       },
       "history": [
         {
@@ -9567,6 +9663,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Titans’ Cam Ward won’t love Tony Pollard injury update before Colts game",
+        "source": "Yahoo Sports",
+        "published": "2026-12-17",
+        "impact": "slightly_negative",
+        "summary": "Tony Pollard has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://sports.yahoo.com/nfl/articles/titans-cam-ward-won-t-143810828.html"
+      },
       "history": [
         {
           "date": "2026-12-16",
