@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:45:43Z",
+  "generated_at": "2026-12-21T21:46:35Z",
   "season": 2026,
   "week": 15,
   "season_type": "regular",
@@ -8921,6 +8921,40 @@
       ]
     },
     {
+      "player_id": "4972",
+      "gsis_id": "00-0034771",
+      "full_name": "Mason Rudolph",
+      "team": "PIT",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Hamstring",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Strain",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Steelers' Mason Rudolph could miss Panthers game after hurting hamstring against Ravens",
+        "source": "Yardbarker",
+        "published": "2026-12-21",
+        "impact": "slightly_negative",
+        "summary": "Mason Rudolph has an injury note (hamstring). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ3otcklHeUxpekZ5OWc5cFdVeWZ4QVN5b1ZBaV92RXFNZ1NiUkNXTTdGLXVVOEsxZ0VINHY1aFZVWkRiN3JfSGZIZ3dwSHZwanE4c3VYWnZVb3Z5cFlZVGtfc3ZReHdfdS1OdDhiLVRMMTdhZzlzV24xVGdRdUhVbWtFSDZ0dVNlbkNWcFlXTk1jOTgxaDV6ZGtIbGhES3dPSWMxTWRvaExPZWpNUHRqYlVueTZHa2hnQVptTHUtbnllVEF0RENTTC1hNV9zLTRnVS1zQWJnM0syUWo3?oc=5"
+      },
+      "history": [
+        {
+          "date": "2026-12-20",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-21",
+          "day": "Mon",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "13047",
       "gsis_id": null,
       "full_name": "Jacardia Wright",
@@ -9465,6 +9499,27 @@
       ]
     },
     {
+      "player_id": "13968",
+      "gsis_id": null,
+      "full_name": "Drew Stevens",
+      "team": "WAS",
+      "position": "K",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Hamstring",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Strain",
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-21",
+          "day": "Mon",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "13418",
       "gsis_id": null,
       "full_name": "Robert Henry Jr.",
@@ -9497,6 +9552,27 @@
           "date": "2026-12-21",
           "day": "Mon",
           "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "8135",
+      "gsis_id": null,
+      "full_name": "Treylon Burks",
+      "team": "WAS",
+      "position": "WR",
+      "status": "DOUBTFUL",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Undisclosed",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-21",
+          "day": "Mon",
+          "status": "DOUBTFUL"
         }
       ]
     },
@@ -10102,40 +10178,6 @@
           "day": "Sat",
           "status": "QUESTIONABLE"
         },
-        {
-          "date": "2026-12-20",
-          "day": "Sun",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-21",
-          "day": "Mon",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "4972",
-      "gsis_id": "00-0034771",
-      "full_name": "Mason Rudolph",
-      "team": "PIT",
-      "position": "QB",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Hamstring",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Steelers' Mason Rudolph could miss Panthers game after hurting hamstring against Ravens",
-        "source": "Yardbarker",
-        "published": "2026-12-21",
-        "impact": "slightly_negative",
-        "summary": "Mason Rudolph has an injury note (hamstring). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ3otcklHeUxpekZ5OWc5cFdVeWZ4QVN5b1ZBaV92RXFNZ1NiUkNXTTdGLXVVOEsxZ0VINHY1aFZVWkRiN3JfSGZIZ3dwSHZwanE4c3VYWnZVb3Z5cFlZVGtfc3ZReHdfdS1OdDhiLVRMMTdhZzlzV24xVGdRdUhVbWtFSDZ0dVNlbkNWcFlXTk1jOTgxaDV6ZGtIbGhES3dPSWMxTWRvaExPZWpNUHRqYlVueTZHa2hnQVptTHUtbnllVEF0RENTTC1hNV9zLTRnVS1zQWJnM0syUWo3?oc=5"
-      },
-      "history": [
         {
           "date": "2026-12-20",
           "day": "Sun",
