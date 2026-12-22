@@ -5110,6 +5110,11 @@
       "date": "2026-12-16",
       "day": "Wed",
       "status": "OUT"
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "status": "OUT"
     }
   ],
   "4227": [
@@ -5121,6 +5126,11 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
       "status": "OUT"
     }
   ],
@@ -8558,7 +8568,7 @@
     {
       "date": "2026-12-21",
       "day": "Mon",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "8135": [
@@ -8566,6 +8576,13 @@
       "date": "2026-12-21",
       "day": "Mon",
       "status": "DOUBTFUL"
+    }
+  ],
+  "13349": [
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "status": "QUESTIONABLE"
     }
   ]
 }
