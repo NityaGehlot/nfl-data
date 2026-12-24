@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:46:24Z",
+  "generated_at": "2026-12-24T12:45:47Z",
   "season": 2026,
   "week": 16,
   "season_type": "regular",
@@ -4449,12 +4449,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
-        "source": "CBS Sports",
-        "published": "2026-12-23",
+        "title": "Bijan Robinson (knee) not spotted at practice",
+        "source": "NBC Sports",
+        "published": "2026-12-24",
         "impact": "slightly_negative",
-        "summary": "Bijan Robinson wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT29RWkxWZk5wYWdiMjhlSFUwMHlZa1BCNFJvMWYxVWNsbEpSV3VYZVBETXlvY2dZQ2ptTy1aRjhuVnV0YjNTR3FiU05URExyc3pnS2lzRXppaW9vc0FHRm1wZDZrLWxzNEV2VF9KaU1QRnhWM3N1XzhmYVY0VjgwSWYxcTkzQkl5UTZLaExIRVhoRkdY?oc=5",
+        "summary": "Bijan Robinson wasn't practicing (knee). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWxnZUxtSDAtOXdDelBuZmNkVWVQeFVNdHJnaWpSb25PRk1DdEdGM1dvOGZCY3BiOTlGSFUwZmlxTFJOYWFwQS1SNXoyaFBubmxtSVU1bm5lR1FzVi1UZTVRaXBKaWhhc1lTbExXSTVyNkp5aTE3d2dSSHlPWHhMTzI5dzJLbjJ3cmFaS25kLUlWZWV1dlR6LVNVM2h3dlZ5SjhFdVg1X3FvQmdwSWc?oc=5",
         "practice": "DNP"
       },
       "practice_source": "news",
@@ -4804,19 +4804,21 @@
       "position": "QB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Undisclosed",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Joe Burrow Shuts Down Bengals HC Zac Taylor Injury Claims as QB Visibly Frustrated With Reporters",
-        "source": "Yahoo Sports",
-        "published": "2026-12-23",
+        "title": "Joe Burrow Limited for Second Straight Day on Wednesday - NFL News | Fantasy Football",
+        "source": "RotoBaller",
+        "published": "2026-12-24",
         "impact": "slightly_negative",
         "summary": "Joe Burrow has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmFLQjdvdDlyRmRNVFpVazJOdGxzVkV2dUdxQ1lBQWpUMzlMbEhJYTRxQ0pYVVZyd0xyQmhoRllFVkF1Y3hGUVlnYVp4MkkyTnk3cUpVVE4teFN6cVBidG9HQ1FNNWl6S3ZYWXZQcE5TaDRTTVptS1Jmdnp5NW44RUoxSEpnVHFpWVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVBhMjhZMnV1MDEwcHVBbEpTeXRRaDRJa1RDcTZsbl9xWUVSZzNqT3I4STRzSnk0UERpSXREa3Y3d3I1NTk5Q1J0NGc0Y1JoN1FOWHVzaUVqNVRiUUpqWHZBSHJhVnY5RldIbEloalFxaU8wV1BuVS1NNS1mUkhvd0NQdmRFWUw0aGhvaVMwREhrMmZHdmdmYzlfNGxSOEpkVmZCZ1h4SWJ2cHRCOVZLQUZkWC1ZTUlGbUpjLWhUQjQxRmM?oc=5",
+        "practice": "LP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-22",
@@ -4835,6 +4837,8 @@
         {
           "date": "2026-12-24",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4891,21 +4895,11 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Knee",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "KC Concepcion Jr. (knee) limited in practice Wednesday",
-        "source": "FantasyPros",
-        "published": "2026-12-23",
-        "impact": "slightly_negative",
-        "summary": "KC Concepcion Jr. has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1d4ek11SjRRM0hoSm1UT0EwbDY0YjBiaFlqYVdqVnhnVVhkd19VSnVOZU1tWG11eGFQM21YNzJPdGJkNFRXVmNCS1poMVg1RGJVTnBGTHZSazM1Q2llaV91SHpUb3BhV1pQMU9XRGNHcjRJQzRMVUFFZXdQOE55VTFhME1LNktPNUVpOHRuWTVNdnlES3J0N2F0N1PSAaIBQVVfeXFMUEhkMVdVWWJzeUJKd1pLYTJXNUtlS05JQWFnZVVDY19EQlN1dFFZS3FkbmxlOTJKLVpMR1NVRUU5a294UlFhd0prVzVkRWNnekh3SVVfWTFuUjR3Z0hFV19sXzBoU01CVnFvMGRmUUVWVE9zcE1JNjZZZktsZ0I3SGtqVDFacko3Tk9XcENjQUdsakVvOWFIeU40V2dXaVUzX3NB?oc=5",
-        "practice": "LP"
-      },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-23",
@@ -4917,8 +4911,6 @@
         {
           "date": "2026-12-24",
           "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5040,14 +5032,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Lions WR Amon-Ra St. Brown says it’s too early to know if he will play Monday",
-        "source": "NBC Sports",
-        "published": "2026-12-24",
-        "impact": "positive",
-        "summary": "Positive health update for Amon-Ra St. Brown. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekxMMzhmTTZ0NXVhTl9jdlE1TDF6VVp5bDRSMXpWb256a3pqeVAzVUZfZC12cE55dGo2UTU3XzdPXzhCMHJlVV8tc1oxQlF4cTEzTm1xajlWcnVzZXN4SUFodksyLUFlaXo4Y0FqZ0kzR0pjQzJGOUNLdGRMQW05ZEIzRUQyT0dLNzNCX2ozN09vdWJvb0ZzNWY1bm5iQ0VzSU9rWkVJZXg4bXE5TC03MllnR2k2bENZN3hsMFdYUGFjT3AyLWFBdXlqaGhTbzZOMU5J?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-22",
@@ -5616,12 +5600,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Michael Mayer (knee) DNP Wednesday",
-        "source": "NBC Sports",
+        "title": "Michael Mayer Not Spotted at Wednesday's Practice - NFL News | Fantasy Football",
+        "source": "RotoBaller",
         "published": "2026-12-24",
         "impact": "slightly_negative",
-        "summary": "Michael Mayer wasn't practicing (knee). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWk5xUzRuWEJsSXRuY1ZONnd2S05NMG5PZmdIOGZGNzI3d0dMTEp6RW9hQW5PbG5WRGpxZ25DME9Wd01SbkVlYWNrRHdMNVAwT3piekpGY3N3c1BaOU1QeE9ObmFWdTVsQl9zT3lMRUppNWRod01GWXhmMHZ5UmMwWHBDTzlaVjFRWkQ4ODBVR01OUG1VYXozdTZqMExDZm8?oc=5",
+        "summary": "Michael Mayer wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmFXNE5SYmpPX3BlbmMxUGl3VWRTYVlOOEJWZmtrNmVMbklwYTVjbkFRVWhHUWNvRFhpUU1KRGJpcFM5QmdLN1o1d0c4eTBVSk5OangwNnlJWnp4ZEdmQm5VbUpWSHJmbHhIajVIZWFXRkFOQnJscWdyeVNVbENsWnNxQWVFZVF2Sk91bENjNWVMTzZ3ZWtzamxHejNkOUFT?oc=5",
         "practice": "DNP"
       },
       "practice_source": "news",
@@ -6455,14 +6439,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Patrick Mahomes' injury has pushed the Chiefs' season to the brink",
-        "source": "Yahoo Sports",
-        "published": "2026-12-23",
-        "impact": "slightly_negative",
-        "summary": "Patrick Mahomes has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHJaUFkwbnQyd2VNRWVTSHJfZmlFZkN2TW5UZ1BpbUlER2pTTHBwbDd5bHdhY0ZrdE9rcUF3YlhobHJ3Y2NKVVFaLXJUNnNXcmxScDR5T2NlY3lieHNpV1VmLWtmaFhLX01CdXpkRkVuZU1NNlBSNGsydzJkaTliWThVckR1RUVYcFk5MFJwTG1EWjQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-24",
@@ -6487,7 +6463,7 @@
       "injury_start_date": null,
       "latest_news": {
         "title": "Matthew Stafford logs full practice on Wednesday",
-        "source": "Yahoo Sports",
+        "source": "Yahoo",
         "published": "2026-12-24",
         "impact": "positive",
         "summary": "Positive health update for Matthew Stafford. He is trending toward playing.",
@@ -6550,6 +6526,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Carson Wentz ruled out for Vikings-Lions clash with back spasms",
+        "source": "ClutchPoints",
+        "published": "2026-12-21",
+        "impact": "negative",
+        "summary": "Carson Wentz is dealing with an injury (back spasms) that could keep him out. Check his status before lineups lock.",
+        "link": "https://clutchpoints.com/nfl/minnesota-vikings/vikings-news-carson-wentz-ruled-out-lions-clash-back-spasms"
+      },
       "history": [
         {
           "date": "2026-12-22",
