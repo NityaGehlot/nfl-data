@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:45:26Z",
+  "generated_at": "2026-12-24T18:45:40Z",
   "season": 2026,
   "week": 16,
   "season_type": "regular",
@@ -3714,6 +3714,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Ravens’ Rashod Bateman sidelined by NFL after domestic violence indictment",
+        "source": "The Baltimore Banner",
+        "published": "2026-12-22",
+        "impact": "slightly_negative",
+        "summary": "Rashod Bateman has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVExFdUhNc3ByeXBSbElQb3BXM3JJbUhiU0JOdHk1anNmYTVKMUIwM2VLQkVMbTkxNjJJTlktTTNrNDIxLWkxSm1tVTBvcE5ZU2lUdlM3aVRJRHpZanh0X0d2SWliU3VFTVJWUmNTX1Ryc3N4cWJyc2RMTEdfbUdJN2tzVDRuQ0FadHhWZ2hUelNPZ2pidkZNbzZuOWd6cl9pQmlaQ3hTMUhtLXZaWWROa2xCMVd5VkJCWVdmejJBVlIxamw1UUthWA?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-22",
@@ -4216,12 +4224,12 @@
       "notes": "Strain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Mike McCarthy makes QB move after Mason Rudolph injury update",
-        "source": "Lyndy's Sports Annuals",
+        "title": "Donald Trump curse claims another victim as Mason Rudolph suffers likely season-ending injury",
+        "source": "Yahoo Sports",
         "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Mason Rudolph has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTR0SWJkenBSTnJsNDk2SGh3VFlZN2psMW1pbmRFWTFPNkExSktiRzlMQkFRWTA1T0lNUmNuYXlUeTBxX2h0S2dJN1hIYzliSWM3N2NiOUlNbENQa2tCckw4M3pqRng5Qlk1Y3lfN0J3LTFUaWwtNzRnVE43aklmWmpWdk50TnVBcUVXZVpyRld6OWg0d1lvOVhnWnhRODV1LVRTMnFNLUhBaDJZN0Jv?oc=5"
+        "impact": "negative",
+        "summary": "Serious injury news for Mason Rudolph. Expect him to miss significant time.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHVyOFB2UThLSlJuZERjYVdnaU1RMG9Qa0dCbHFsNTRRS3kzUUFrc2FFRUQwRXpXNTQtRGU0OEZLa0hCRHp4ODRjcEJoM1ZVYWN1cjk4cEwxVWtXVVBuODViTjV3blFWZTMyTWhEaWZLRmZTLXV0eU9LTzZKS196TE93SXFwUkdGU1hmYlBkMA?oc=5"
       },
       "history": [
         {
@@ -4270,6 +4278,84 @@
           "date": "2026-12-24",
           "day": "Thu",
           "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "8135",
+      "gsis_id": null,
+      "full_name": "Treylon Burks",
+      "team": "WAS",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": "DNP",
+      "injury": "Quadriceps",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Treylon Burks (quad) sits out again on Wednesday",
+        "source": "NBC Sports",
+        "published": "2026-12-23",
+        "impact": "slightly_negative",
+        "summary": "Treylon Burks wasn't practicing (quad). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3pvS0Ffd3JHaXA2VnhzS3JmNldZcHU3YXNYbElxclMyaFhXM1NoaWZtSm9fOHZFaThNZFhNQ1hQaHVVV0ZsVE50QVpLMmxGNmJZMDdaTWF0cTFFRTdTTDZzTktmVlM3Y0Y5WmRQUml1XzVTbDVtOS0xTFZFUk1Idmt3eDBLempBWm41WWdlMlJHR0Fucm1kc181LUdyYjlLekhqbDhITXg0bElfLVJuYWhB?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "6798",
+      "gsis_id": null,
+      "full_name": "Jalen Reagor",
+      "team": "MIA",
+      "position": "WR",
+      "status": "DOUBTFUL",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Groin",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "DOUBTFUL"
         }
       ]
     },
@@ -4332,53 +4418,6 @@
           "date": "2026-12-22",
           "day": "Tue",
           "status": "OUT"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "DOUBTFUL"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "DOUBTFUL"
-        }
-      ]
-    },
-    {
-      "player_id": "8135",
-      "gsis_id": null,
-      "full_name": "Treylon Burks",
-      "team": "WAS",
-      "position": "WR",
-      "status": "DOUBTFUL",
-      "game_status": null,
-      "practice_status": "DNP",
-      "injury": "Undisclosed",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Treylon Burks (quad) sits out again on Wednesday",
-        "source": "NBC Sports",
-        "published": "2026-12-23",
-        "impact": "slightly_negative",
-        "summary": "Treylon Burks wasn't practicing (quad). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3pvS0Ffd3JHaXA2VnhzS3JmNldZcHU3YXNYbElxclMyaFhXM1NoaWZtSm9fOHZFaThNZFhNQ1hQaHVVV0ZsVE50QVpLMmxGNmJZMDdaTWF0cTFFRTdTTDZzTktmVlM3Y0Y5WmRQUml1XzVTbDVtOS0xTFZFUk1Idmt3eDBLempBWm41WWdlMlJHR0Fucm1kc181LUdyYjlLekhqbDhITXg0bElfLVJuYWhB?oc=5",
-        "practice": "DNP"
-      },
-      "practice_source": "news",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "DOUBTFUL"
         },
         {
           "date": "2026-12-23",
@@ -4540,49 +4579,6 @@
       ]
     },
     {
-      "player_id": "6271",
-      "gsis_id": "00-0035208",
-      "full_name": "Olamide Zaccheaus",
-      "team": "ATL",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": "DNP",
-      "injury": "Illness",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Olamide Zaccheaus (illness) DNP on Wednesday",
-        "source": "NBC Sports",
-        "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Olamide Zaccheaus wasn't practicing (illness). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVNNYkdOdkFnZmlybXRLRUhVaTVfU0RXeTJhdU9fSjc2M21TVHhnTkxGT1J6akY3czJLWEZWSU1YV1U0WFRIWjhka2RiTGJwUHFLRTYteFVPTWViRldLVHJXVmxwU0VwUlBxYmREcV9SOTI0TnRWR1JKaHd3Ml9ONm9nQXRsa2ZzaTAyYzE5MnBQb1hMcDlua01LbVcxZmdpTjB5dzNkM3RVeE9U?oc=5",
-        "practice": "DNP"
-      },
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "practice_status": "DNP",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
       "player_id": "13273",
       "gsis_id": null,
       "full_name": "Josh Cuevas",
@@ -4712,12 +4708,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Chase Brown remains limited Wednesday",
-        "source": "Yahoo Sports",
+        "title": "Chase Brown (ankle) listed limited Tuesday",
+        "source": "NBC Sports",
         "published": "2026-12-24",
         "impact": "slightly_negative",
-        "summary": "Chase Brown has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazRwRGJFT0t6OTNIb0lXWnNkLTR3Qm9WUGtZbDZqOG9BT2k1WjRpbUVUNzc1Rkl1dE9sX3FMVU5zNzQzS29WcnFYMkRMLUtXcXZkdHJ1dDVlS2d0TjVSTlg0WWtVRG1QRFVlN0t2RzJsYVp6QXZGdjBmLUNDbUR0ak5NSmxKN18yRTltN093aGFlWW40?oc=5",
+        "summary": "Chase Brown has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUY0c1FBTUFqeldYTU1kdnJkSmZkcG1NeXBDR0VtU0JWcEllOGRGNGVqYVJSS1NiWmNxVi11aVBqQ3cybUo5RDFxVlZqRWdMX29aQmE1Q0IwaW1NYnp1TTFWSHF2aDQ0YlZUS2g5LUxqVFZlYkVjX3ZLb1oyb1JISE44YUN4Qm83Nl9oaDdMLUQ5RHY0VWZINFZIV2kyZnJqU2U0Rnh0VTR1UQ?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -4863,11 +4859,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Knee",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "KC Concepcion Jr. (knee) limited in practice Wednesday",
+        "source": "FantasyPros",
+        "published": "2026-12-23",
+        "impact": "slightly_negative",
+        "summary": "KC Concepcion Jr. has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1d4ek11SjRRM0hoSm1UT0EwbDY0YjBiaFlqYVdqVnhnVVhkd19VSnVOZU1tWG11eGFQM21YNzJPdGJkNFRXVmNCS1poMVg1RGJVTnBGTHZSazM1Q2llaV91SHpUb3BhV1pQMU9XRGNHcjRJQzRMVUFFZXdQOE55VTFhME1LNktPNUVpOHRuWTVNdnlES3J0N2F0N1PSAaIBQVVfeXFMUEhkMVdVWWJzeUJKd1pLYTJXNUtlS05JQWFnZVVDY19EQlN1dFFZS3FkbmxlOTJKLVpMR1NVRUU5a294UlFhd0prVzVkRWNnekh3SVVfWTFuUjR3Z0hFV19sXzBoU01CVnFvMGRmUUVWVE9zcE1JNjZZZktsZ0I3SGtqVDFacko3Tk9XcENjQUdsakVvOWFIeU40V2dXaVUzX3NB?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-23",
@@ -4879,6 +4885,8 @@
         {
           "date": "2026-12-24",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5001,12 +5009,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Amon-Ra St. Brown injured rib came from 'unlucky' impact with Vikings safety's knee",
-        "source": "Yahoo Sports",
+        "title": "Lions WR Amon-Ra St. Brown says it’s too early to know if he will play Monday",
+        "source": "NBC Sports",
         "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Amon-Ra St. Brown has an injury note (rib). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkowMnBZVzkzZ3JLZ3NQR3BEc1FMZ3FRd0ZWenRTc0V6NXA2TnVCSEZLejQ3VHJ4ei1pRjZyVTVZSEItVzdWQ1hKQzB4YU54ck9pdDAyZ2NxdmRIeGdnTU5VRFBGUTNpMHhoN0xEZHVKcHJKdFAzbHBEMzRyRGx5OTdOMA?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Amon-Ra St. Brown. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekxMMzhmTTZ0NXVhTl9jdlE1TDF6VVp5bDRSMXpWb256a3pqeVAzVUZfZC12cE55dGo2UTU3XzdPXzhCMHJlVV8tc1oxQlF4cTEzTm1xajlWcnVzZXN4SUFodksyLUFlaXo4Y0FqZ0kzR0pjQzJGOUNLdGRMQW05ZEIzRUQyT0dLNzNCX2ozN09vdWJvb0ZzNWY1bm5iQ0VzSU9rWkVJZXg4bXE5TC03MllnR2k2bENZN3hsMFdYUGFjT3AyLWFBdXlqaGhTbzZOMU5J?oc=5"
       },
       "history": [
         {
@@ -5265,19 +5273,21 @@
       "position": "RB",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Neck",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Chris Rodriguez Jr. Still managing neck issue",
-        "source": "Fantasy Footballers Podcast",
+        "title": "Chris Rodriguez Jr. (neck) limited in practice Wednesday",
+        "source": "FantasyPros",
         "published": "2026-12-23",
         "impact": "slightly_negative",
         "summary": "Chris Rodriguez Jr. has an injury note (neck). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObC1DcW1Od1FPT2w1bmZuTjVXMW9qSXZVaThLNHhwYl9oemFhZWt2Z1d0d0cyd3I4cE5BLW9yb0d0XzVWUV8tOWxrX2NuY2Qzd3JOODZZbmt1a18wQm1LYU8xWjNUOXptN1VBLWJhd1RUSUJ1OEM1THBLZnJ2OExxdExFYTdFUzhaUEdqdldYTWI0Y1IxNUdicmZoTQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHBIYzBRQ01LdHpQWkJYc0JUUms1QXA2ZGk1QXhnSTM0aThPZXFuZWFYNFFfVUlxU0Z6UjF3aVNPcUdXZFVUODJUY295SzhiQ3E0WHhfaDlqLVgxdVZSbEx4dzNicnp4S1oxYjdORXJ5QjNDXzB6dElQNFZ2Y0Jvc1llTWdZYTk0NzUwRlVhamJOV09DMWtnaVlKNWozVlHSAaQBQVVfeXFMT1BnMFlwR0Frb2dPaWlMNk9Fc29nalV1SnpROTlLa0hUR2J1YzJmUXBlVjJIWURYY2dSX2V1ck5wLWp5SGFFMlZUZ1V4UFBYOExSNjUxb0pYYXE5SHhqcDF1UjRXdUtZTGNlVnU1ZDhNY3ZsT0dISEMwdmIweE9aRjZtTlNmaDNxNUtlRjNoTWY4T0UwMTJKNVZQeVVWM0F5TXlFMmU?oc=5",
+        "practice": "LP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-23",
@@ -5287,6 +5297,8 @@
         {
           "date": "2026-12-24",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5591,37 +5603,6 @@
       ]
     },
     {
-      "player_id": "6798",
-      "gsis_id": null,
-      "full_name": "Jalen Reagor",
-      "team": "MIA",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Groin",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
       "player_id": "11643",
       "gsis_id": null,
       "full_name": "Jaylen Wright",
@@ -5635,12 +5616,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jaylen Wright (shoulder) limited on Wednesday",
+        "title": "Jaylen Wright (shoulder) to be limited Thursday",
         "source": "NBC Sports",
-        "published": "2026-12-23",
+        "published": "2026-12-24",
         "impact": "slightly_negative",
         "summary": "Jaylen Wright has an injury note (shoulder). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3dyUUJyUm56cHBGN0pjSl9RNnJDMWJYVWc2TWpjMmZCRUtOQkFwdDl1WjBDaklXREtJdVBjd3hqZ1B2NzFicmdZb0NBZm5UNDRnYmpEckVzZzdiaE5JcGNyYTBmdnR1R3E5M0tFZlktT040bGg0MzMyUHhMaEhCSm9xVl8xMEZIOGxzSkhlSXlrUWJubW5mc2FqcGZ4eC1LWUdBa3VIYnF4RHNDSEE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1JET1JXbWE0WWk3UmZER1NfNmpGUTc0U3FJWW84a0NPN0d1YW02WVlNbVlRNllQeTlmb0ZzLXJLSXBvR0dfdzc3WTlwQjlNckVtY2hLamM5VnZ0QWhsbW14VVNZSFA2VmdOZTUtSHh1cHM0OWV0V0pnY1A3SkUzaGxHVlB3aUZXRGRfaHJZNU9WMi0xLVlLNldFdlRDTjFfWHRQNnB5QngtZm5FQlVFTw?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -5680,12 +5661,12 @@
       "notes": "Soreness",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Ollie Gordon II Will be Limited on Wednesday - NFL News | Fantasy Football",
-        "source": "RotoBaller",
-        "published": "2026-12-23",
+        "title": "Ollie Gordon II Set for another limited practice",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-24",
         "impact": "slightly_negative",
         "summary": "Ollie Gordon II has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbk9vWjdmdHIzZU1sZHQ1blBIUVpzTjFUZldxeC02YjJlU0ZFUDZPaXVNbkJmWTVkMU5YLW02UnRuNU9WQTdSaGQtYW5zdno5bkVRWHA5LU5WWEpSdHRWQ28tMEVqamw3Q2Q1YlNJZHA4S0VXazdUNnNHcjJNS0lXV2ZSS0lSTmd3Z2loMWlsUzlxQlBtbjdUa1A0a0I2ZUJXWEJUdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFFhVjVQWm5IQmFGdFlHWHZDakRNcm1xY1BSTzBNUGxTV2FqRUhsUnBMRmFNM2NMbUxqMFZFRjZEb1N0RTQyOEMzcWtKVFI3MUl3WEhjamdJY2E1MkI1R3Y3VzFwdW52TVAxZDdrM3dIX2phbGtoMnVVcUFxRnVaSUNwMy1xZW90X1JLX0k5N1V2U05uZjV5TlNsZzBLUU5i?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -5848,14 +5829,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
-        "source": "ESPN",
-        "published": "2026-12-20",
-        "impact": "slightly_negative",
-        "summary": "Tommy DeVito has an injury note (ribs). Monitor practice reports before kickoff.",
-        "link": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
-      },
       "history": [
         {
           "date": "2026-12-23",
@@ -5948,11 +5921,21 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Elbow",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Jets' Jeremy Ruckert: Slated to be limited again Thursday",
+        "source": "CBS Sports",
+        "published": "2026-12-24",
+        "impact": "slightly_negative",
+        "summary": "Jeremy Ruckert has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjhHY2dzWllueGFBQ3ctelVab1Y3aGZJOGFDa2xRQmE1RWxwYnJjcUJhdHlaanFWalZ0V0lnNzRCd20teC1uM2psVmVnUDA4S2c5T2w5YUxVRVNmTVJKUXFTUk5fSGpFbW5fbFNtRzZNcmRGMUhxdE1tTHFUcmppQm5Qak52OTBOc2lWREtieVdhNVRmekprM05ZZkI2VFJIVmRUdllKVQ?oc=5",
+        "practice": "LP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-23",
@@ -5962,6 +5945,8 @@
         {
           "date": "2026-12-24",
           "day": "Thu",
+          "practice_status": "LP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6217,14 +6202,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Sprain",
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
-        "source": "ESPN",
-        "published": "2026-12-21",
-        "impact": "slightly_negative",
-        "summary": "Carnell Tate has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain"
-      },
       "history": [
         {
           "date": "2026-12-22",
@@ -6395,6 +6372,49 @@
       ]
     },
     {
+      "player_id": "6271",
+      "gsis_id": "00-0035208",
+      "full_name": "Olamide Zaccheaus",
+      "team": "ATL",
+      "position": "WR",
+      "status": "",
+      "game_status": null,
+      "practice_status": "DNP",
+      "injury": "Illness",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Olamide Zaccheaus (illness) DNP on Wednesday",
+        "source": "NBC Sports",
+        "published": "2026-12-24",
+        "impact": "slightly_negative",
+        "summary": "Olamide Zaccheaus wasn't practicing (illness). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVNNYkdOdkFnZmlybXRLRUhVaTVfU0RXeTJhdU9fSjc2M21TVHhnTkxGT1J6akY3czJLWEZWSU1YV1U0WFRIWjhka2RiTGJwUHFLRTYteFVPTWViRldLVHJXVmxwU0VwUlBxYmREcV9SOTI0TnRWR1JKaHd3Ml9ONm9nQXRsa2ZzaTAyYzE5MnBQb1hMcDlua01LbVcxZmdpTjB5dzNkM3RVeE9U?oc=5",
+        "practice": "DNP"
+      },
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "practice_status": "DNP",
+          "status": ""
+        }
+      ]
+    },
+    {
       "player_id": "4046",
       "gsis_id": "00-0033873",
       "full_name": "Patrick Mahomes",
@@ -6429,15 +6449,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Matthew Stafford logs full practice on Wednesday",
-        "source": "Yahoo",
-        "published": "2026-12-24",
-        "impact": "positive",
-        "summary": "Positive health update for Matthew Stafford. He is trending toward playing.",
-        "link": "https://uk.sports.yahoo.com/news/matthew-stafford-logs-full-practice-022309747.html",
-        "practice": "FP"
-      },
       "history": [
         {
           "date": "2026-12-23",
@@ -6494,6 +6505,14 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Carson Wentz ruled out for Vikings-Lions clash with back spasms",
+        "source": "ClutchPoints",
+        "published": "2026-12-21",
+        "impact": "negative",
+        "summary": "Carson Wentz is dealing with an injury (back spasms) that could keep him out. Check his status before lineups lock.",
+        "link": "https://clutchpoints.com/nfl/minnesota-vikings/vikings-news-carson-wentz-ruled-out-lions-clash-back-spasms"
+      },
       "history": [
         {
           "date": "2026-12-22",
@@ -6528,13 +6547,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
-        "source": "NBC Sports",
-        "published": "2026-12-23",
-        "impact": "positive",
-        "summary": "Positive health update for T.J. Hockenson. He is trending toward playing.",
-        "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
-        "practice": "FP"
+        "title": "TJ Hockenson Injury Update",
+        "source": "Yahoo Sports",
+        "published": "2026-12-24",
+        "impact": "slightly_negative",
+        "summary": "T.J. Hockenson has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN05pN2tSUTV3ZFVJbVZleE1PRUFobkdxM2FTRkpOM1FHbkZqaHZLTE1nNUJyREZxSXR2VGdFeVNDMG5qOUZveHhyWTJONkpxWjU2b1Y1blRTRGE3XzFIUHY5d3N4RTdGTkUtZ3JPMlhZMHVmNU81MEdTYXR3VGRPdi1n?oc=5"
       },
       "history": [
         {
