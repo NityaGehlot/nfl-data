@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:48:38Z",
+  "generated_at": "2026-12-25T09:45:25Z",
   "season": 2026,
   "week": 16,
   "season_type": "regular",
@@ -2099,10 +2099,10 @@
       "team": "LAR",
       "position": "WR",
       "status": "IR",
-      "game_status": null,
-      "practice_status": "LP",
+      "game_status": "OUT",
+      "practice_status": "DNP",
       "injury": "Hamstring",
-      "status_note": null,
+      "status_note": "From this week's official injury report.",
       "notes": "Surgery",
       "injury_start_date": null,
       "history": [
@@ -2126,7 +2126,8 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "LP",
+          "practice_status": "DNP",
+          "game_status": "OUT",
           "status": "IR"
         }
       ]
@@ -2570,10 +2571,10 @@
       "team": "MIN",
       "position": "TE",
       "status": "IR",
-      "game_status": null,
+      "game_status": "OUT",
       "practice_status": "LP",
       "injury": "Biceps",
-      "status_note": null,
+      "status_note": "From this week's official injury report.",
       "notes": "Surgery",
       "injury_start_date": null,
       "history": [
@@ -2597,6 +2598,7 @@
           "date": "2026-12-25",
           "day": "Fri",
           "practice_status": "LP",
+          "game_status": "OUT",
           "status": "IR"
         }
       ]
@@ -4277,14 +4279,6 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Ravens’ Rashod Bateman sidelined by NFL after domestic violence indictment",
-        "source": "The Baltimore Banner",
-        "published": "2026-12-22",
-        "impact": "slightly_negative",
-        "summary": "Rashod Bateman has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVExFdUhNc3ByeXBSbElQb3BXM3JJbUhiU0JOdHk1anNmYTVKMUIwM2VLQkVMbTkxNjJJTlktTTNrNDIxLWkxSm1tVTBvcE5ZU2lUdlM3aVRJRHpZanh0X0d2SWliU3VFTVJWUmNTX1Ryc3N4cWJyc2RMTEdfbUdJN2tzVDRuQ0FadHhWZ2hUelNPZ2pidkZNbzZuOWd6cl9pQmlaQ3hTMUhtLXZaWWROa2xCMVd5VkJCWVdmejJBVlIxamw1UUthWA?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-22",
@@ -4466,12 +4460,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Tank Dell inactive for Texans-Eagles TNF game after battling abdomen injury",
-        "source": "ClutchPoints",
+        "title": "Tank Dell Inactive Thursday night",
+        "source": "Fantasy Footballers Podcast",
         "published": "2026-12-25",
-        "impact": "negative",
-        "summary": "Tank Dell is dealing with an injury (abdomen) that could keep him out. Check his status before lineups lock.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHQycm5IOVZ4QWY5TkZzQlk4SzVsVmJSa0pKT3ZqQXBxd1hWeHB5ZEVqeE9wRkdrSlRHc2VJNjl5eVNHZlRDX2IyYmRUZC12X0hubkt0S0lfVWhMWDN5b1M1N3licjdablVscWo3NXMtazNmOGF3MjkzZjlYMlQ0cVFUa3V5a1ZYMHFQUlNRZGFXY0NrMXdWS3Z6c0VFcTVvSnZLTWJPbUlFRlVWTFNNWWhn?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Tank Dell has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUZoNXc2enV1UVdTSEZNQ1VpVWxDeW9taGREUXF2MTBnZnFzX0xDd3NubTNxZ3RSdE1FQU5IVzdlbEJ5VC1lcXE3dUNDbHc5OXlIWmhuQjFrZTA5YWlWbDJjZzFpcDdsN0pCRjVETDhVclg5TmJTbFBBNl84ay1CVHJZN1BrNjc0eUZGUmQ4eXFZSlk?oc=5"
       },
       "history": [
         {
@@ -5162,21 +5156,11 @@
       "position": "RB",
       "status": "DOUBTFUL",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": null,
       "injury": "Personal",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Bucky Irving Not Spotted at Thursday's Practice - NFL News | Fantasy Football",
-        "source": "RotoBaller",
-        "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Bucky Irving wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://www.rotoballer.com/player-news/bucky-irving-absent-from-buccaneers-practice-thursday/2030025",
-        "practice": "DNP"
-      },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-22",
@@ -5200,8 +5184,6 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "DOUBTFUL"
         }
       ]
@@ -5292,12 +5274,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence (concussion) and Colston Loveland (knee) are set to return; Bijan Robinson (knee) misses second straight practice",
-        "source": "Yahoo Sports",
-        "published": "2026-12-24",
+        "title": "Bijan Robinson Injured, Latest Updates on Falcons Star's Status vs. Buccaneers",
+        "source": "Bleacher Report",
+        "published": "2026-12-25",
         "impact": "slightly_negative",
-        "summary": "Bijan Robinson has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-fantasy-football-implications-as-trevor-lawrence-concussion-and-colston-loveland-knee-are-set-to-return-bijan-robinson-knee-misses-second-straight-practice-190040547.html"
+        "summary": "Bijan Robinson has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmtCckx5djVvQzZDNHRxT3VPSXNjY2k2cmVzVmpYTGxVSWpoZjR6MnN0SWRETXZmMWo4cFZCNkM4NE1FMGh2MXdUY1lfMGwzVVNSdy1FQnVmUkhjNUV0cFl0bDdnZnk2d05CR0hFUUFZNVJpeTNyMU9WOTBydFk1TXJieEx3TVRVVG9pY3JPMWNRdVptRl9NVkI1by1LNm1NSVEwNnl6bUpVN0NRR2dMazJ3cmZOR0s2?oc=5"
       },
       "history": [
         {
@@ -5806,14 +5788,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Amon-Ra St. Brown broke a rib in last week's win over the Minnesota Vikings. See link below ⬇️ 📸 Junfu Han, Detroit Free Press",
-        "source": "Facebook",
-        "published": "2026-12-25",
-        "impact": "slightly_negative",
-        "summary": "Amon-Ra St. Brown has an injury note (rib). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWTdrYXNhUjlkSzREVzExemdUdzhTSmZuU1NNUXY1Zkl3YnNsejNmUXU2b0h2a1NuNlZVRGloWDhmOTRLRG1iVkgzVHdKaTI0X002enc3LXcyeGc3NGZ3eHJfMGYxWkNZbk82dGpHNEM2UmNGT1dLVG9KbkdBQ21RanJ0RmVKMWNVdFpzZDFkdXJxcTExc2cwMTI5YXVISC1EcFQwNy1UcnFuZ1pqaks0bnVRbVpnRmtHRm55OWdyV25hMXhCMmhwZmN4VVQtWGlscGd6cUh2Q2FFNWpfT2Mw?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-22",
@@ -5901,12 +5875,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Woody Marks returns to action in Week 16",
+        "title": "Texans RB Woody Marks Exits vs. Eagles After Suffering Injury",
         "source": "Yahoo Sports",
         "published": "2026-12-25",
-        "impact": "positive",
-        "summary": "Positive health update for Woody Marks. He is trending toward playing.",
-        "link": "https://sports.yahoo.com/nfl/articles/woody-marks-returns-action-week-042602356.html"
+        "impact": "slightly_negative",
+        "summary": "Woody Marks has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://sports.yahoo.com/nfl/articles/texans-rb-woody-marks-exits-025935665.html"
       },
       "history": [
         {
@@ -6050,6 +6024,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Sprain",
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Chargers Running Back Kimani Vidal May Be Trending Toward Returning This Sunday",
+        "source": "Athlon Sports",
+        "published": "2026-12-25",
+        "impact": "positive",
+        "summary": "Positive health update for Kimani Vidal. He is trending toward playing.",
+        "link": "https://athlonsports.com/nfl/chargers-running-back-kimani-vidal-trending-returning"
+      },
       "history": [
         {
           "date": "2026-12-22",
@@ -6284,12 +6266,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Patriots RB Rhamondre Stevenson limited, TreVeyon Henderson out again at Thursday practice",
-        "source": "Boston Herald",
+        "title": "Rhamondre Stevenson (knee) limited in practice Thursday",
+        "source": "FantasyPros",
         "published": "2026-12-24",
         "impact": "slightly_negative",
-        "summary": "Rhamondre Stevenson has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaldMSjVzRVZTZWlDYmRCSE1LWndVUmROMFdNcVV1TWFtcjlPR0tPZ25uWnZHMTVnUEhIWFVZbVRyRWxGUFR0dVdNc3lSS1MxSG5jQW9yNnBuTHZ4YTd4bXVka1AxSTR3YnpaRTRXelBfdzhmTEl5d3hLemp3NzE4VUVsNVJvcFFsUGkzanctUVBOMXBnNHVxT3liYzRiMmU3MERQR2Vnb1l1SzRqaGRPVy1VRGgzNFoxTVlKVWVYNXZTb2lCd054Sl9B?oc=5",
+        "summary": "Rhamondre Stevenson has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb28ycHVTRkhUODAyZTNqekpQWXVTSWJxWVdIamViVDFLbllrcTJUQXIwcGQ5djk2M0FjOVVKd3lQRk9KeDlHNDZuX184Zm1NYlZxMVRPWWdkdnVNaG5OemhWay1vbkpGWl9WQnU4WXg4VFNQd3JLNk1qRUtERU9EUktlRTVwZy1kc0FYVU51OEJBWE5BZHdacFRpN0w3MUHSAaQBQVVfeXFMTUlZODZ1TVdBQkJ3Wi1JY2NEbG9pOVBrcW1nV2hIUF9iaXROeWtSTXVITVlrR1NsZ2xLeXdsTElRUXlDdHdFZXplaHk5VFd3NkhYeVRxSWdjZGtWZXcwLTY2djc2S0toekYzOWtPZU01d3g4UHJsWExsYW9XU0g0MFFOR2hYYXliclVwZmxLck1WR1dBamhfcThVMTNKY0xvZWlBRjA?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -6364,7 +6346,7 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "LP",
       "injury": "Knee",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
@@ -6378,6 +6360,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
+          "practice_status": "LP",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6457,19 +6440,21 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "FP",
       "injury": "Knee",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Pat Freiermuth (knee) will practice on Thursday",
-        "source": "NBC Sports",
+        "title": "Pat Freiermuth Expected Back at Practice on Thursday - NFL News | Fantasy Football",
+        "source": "RotoBaller",
         "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Pat Freiermuth has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWU9WUlRobFExd0ZCZnVjbkxhR19Fd2kzTEJZQ1hCOWJFX3BmQkNBb05GaHBQVlNJZ1VvaWJhWDV3Zks2S19BeDY1Y2hGb3NvUkhIRlpDQWNxRmtoME9sdTRtYkhuR3R1RjdReFZNU1F2TjI5QTNMcXc0QjdueHFFdTVDcVd6LTlkTm9LRUdMN2tQMDR0SzFCc0NBby1OdWxhb3R4cFROSWdBODlaaG9yVg?oc=5"
+        "impact": "positive",
+        "summary": "Positive health update for Pat Freiermuth. He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2I1cXd5ZmN1YmtiSkhTQUZMYWs0UWFzSld2SkpZLVJfQjAzZzdCdDBMdG54RlZFYkhMSHZmUGJ3UHczNk9sMDBldUxvaF9RaDVaenRYMnRzZnJ5SFJ2RHJKOE14a3JhbnpyY1FralBTdlBmQzljV1l1a19DbXMwUXZkRHdZZXV3dmV4aGRvR1QyYUthMEhLMEVFY3M?oc=5",
+        "practice": "FP"
       },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-23",
@@ -6488,6 +6473,8 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
+          "practice_status": "FP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -6631,12 +6618,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Titans' 1st injury report: Raiders may face Cam Ward without top target Carnell Tate",
-        "source": "Just Blog Baby",
-        "published": "2026-12-24",
+        "title": "Carnell Tate (ankle) misses another practice",
+        "source": "NBC Sports",
+        "published": "2026-12-25",
         "impact": "slightly_negative",
-        "summary": "Carnell Tate has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2dHcnlXeXlSRXNwaGdoVFNwWGRTbHZDNWwwR0w1WHF4UFhlaFFvSGU3Smxxd0c0Um8wSXg4S1VtLWt2YXhiTU9UbExmVGdVRTFybDRqYzIzQTFkdl9RUVRYdWtuU2R3VHVoODAtTnlNQVVrcWd0eURwVUpfTTVBeW5HSGRsek8zSVEtQ1h3TkRwcDJqWG1SMWRhaTk3Z3lMTjhxTU5nRHgyMFE?oc=5"
+        "summary": "Carnell Tate has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUhlRWZSckZSbEc0VFN2TWNUU3lyVE15ZVZVUWo0UmZyWFB6OS1nenpPRjN0alZvN1RIVDJ0YXNSc2U5UGgtNzM0OHNOYkZtVWxCb2YybFZuUEJ6MTcyS3huTFZEQTV4a19TUmJUUmRjVEpVYk5yeklqMDhfOVM1djE2Q3hCZTNDWEY1ZnJKbGwzVGVOdkJXS25SbHpheFkyM25Yc0piNFhfYk1l?oc=5"
       },
       "history": [
         {
@@ -6741,7 +6728,7 @@
       "position": "WR",
       "status": "",
       "game_status": null,
-      "practice_status": "DNP",
+      "practice_status": "FP",
       "injury": "Illness",
       "status_note": null,
       "notes": null,
@@ -6776,7 +6763,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "DNP",
+          "practice_status": "FP",
           "status": ""
         }
       ]
@@ -6789,18 +6776,18 @@
       "position": "RB",
       "status": "",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": "FP",
       "injury": "Hip",
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Samaje Perine (hip) cleared to play in Week 16",
-        "source": "NBC Sports",
+        "title": "Samaje Perine Off the Final Injury Report - NFL News | Fantasy Football",
+        "source": "RotoBaller",
         "published": "2026-12-24",
-        "impact": "positive",
-        "summary": "Positive health update for Samaje Perine (hip). He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEhiTVBOWGtEU1BjUVBEQVVGSy1Uakt2U1VXQjVFM1FGb3hEcGlnd29udXVlclUxa3lia2N6OXdmRnhSQVVQNFBETE9yVFBIOGF4ZS05MWdGTkpwR05LZWRUV055RkhGMDVOYktKa2hEekNPOVFNa0hqVW9fb091aUdfVjl5WUFYRUVtZGhLVGNqc3JCTXNPVkVWMWIyZjl4TGVfWWJxOV9CQWs4S2k4?oc=5"
+        "impact": "slightly_negative",
+        "summary": "Samaje Perine has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXVGQzExT3VSTklaandOR2NDaFMyMlE1eTUzcV9raGJrOUliQVFqTHNtTGUzbUxEcFI2WGJCMkhRbFVFeFA2d0RLaDBDR1ZGLUFPb0w1ejZmY3dJWjd5SGE3NC01eXFXUUlyYWxWMVM1T05nemRsaXgwd1FQTVZVa25fdzNnTjRwYWhOTmpZZ0wyZw?oc=5"
       },
       "history": [
         {
@@ -6825,7 +6812,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "LP",
+          "practice_status": "FP",
           "status": ""
         }
       ]
@@ -6844,12 +6831,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Josh Jacobs Off the Injury Report vs. Bears - NFL News | Fantasy Football",
-        "source": "RotoBaller",
+        "title": "Packers' Josh Jacobs: Will play Friday",
+        "source": "CBS Sports",
         "published": "2026-12-24",
         "impact": "positive",
         "summary": "Positive health update for Josh Jacobs. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWdhNHp3OWNqMkZha1dvSU9mNG9Ub1lWVkZJOGxoVllMaEJ0RHRTV25PMXhobjY0U08wZG1TUHlGeHFiZDlKOHIwMzlYRFRzSTZqbFgtQ2hCejRYLXZDQk1SemdkNWZMT08wanVTUm1kSjQ3T2JwcUtfb0ZtWFpXRnpGUXBUS0c5dUtRLWlCazBZc3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZkRUMTZHSWtmZW5xRXhTazlEME5hMS1UVnlYcXdQQ3VHdDNmZXc5V2pWNUdTR29Kd21BYVlTQU1FUE9BUlY2Y3JpdUp0MWJDZjBTY0pEOTN6RjBhQ1p6NWNQejBUNjFfODh3MTN3WFNNUDloaWlla2VIOVYydWx3OFFyUXJjQ1hXM19UQlNB?oc=5"
       },
       "history": [
         {
@@ -6923,7 +6910,7 @@
       "position": "TE",
       "status": "",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": "FP",
       "injury": "Foot",
       "status_note": null,
       "notes": null,
@@ -6952,7 +6939,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "LP",
+          "practice_status": "FP",
           "status": ""
         }
       ]
@@ -7041,7 +7028,7 @@
       "position": "RB",
       "status": "",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": "FP",
       "injury": "Knee",
       "status_note": null,
       "notes": null,
@@ -7077,7 +7064,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "LP",
+          "practice_status": "FP",
           "status": ""
         }
       ]
@@ -7135,12 +7122,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Aaron Jones, T.J. Hockenson cleared to play",
+        "title": "T.J. Hockenson (chest) will play in Week 16",
         "source": "NBC Sports",
         "published": "2026-12-25",
         "impact": "positive",
-        "summary": "Positive health update for T.J. Hockenson. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW1WMS1vcVVjeldZajZ4NHdJbktlaVUybDB1TDc5Nm10NGRWY0R5cTlhQzdVc0tubmlJNThuXzM1elFURGV3dXp3REs3Z2pQQXV2SG5vdTE0Um9FMWZkNjZsZm5VZ0FucWFKb21IYXdPbnJBb0tVY1FDZlNVQTB0cGd4UUU2LWE3OWZnaWxubHpIc2hLY1hUMm1DWlgwVDdYaFMzSnNKWHpodE0?oc=5"
+        "summary": "Positive health update for T.J. Hockenson (chest). He is trending toward playing.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZklNLTdRbzVCS1BLa0g3Tm5jbjdKX09uaW9ldEt4RU5XWVRvV19weVRCUjY2VU9CSWVtTjVpZndna05rZF9FR1pTOFpqdE9ZZ3c1Wm83ZFE3SFRnUVZMNDlHbncyRDcxUDFsR0JKZ2x0QmRsTWN0dmVueDhPNjhVOGZWOEh6c3BFRzBUc1Q2bm1fX1N5R3l0djJUZzluVGdSbHRiMkx1cWZBdw?oc=5"
       },
       "history": [
         {
@@ -7251,18 +7238,18 @@
       "position": "K",
       "status": "",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": "FP",
       "injury": "Back",
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
         "title": "Steelers Thursday Week 16 Injury Report: Chris Boswell Back at Practice, Updated Report for Panthers Game",
-        "source": "Yahoo Sports",
+        "source": "Athlon Sports",
         "published": "2026-12-25",
         "impact": "positive",
         "summary": "Positive health update for Chris Boswell. He is trending toward playing.",
-        "link": "https://sports.yahoo.com/nfl/articles/steelers-thursday-week-16-injury-004917818.html",
+        "link": "https://athlonsports.com/nfl/steelers-thursday-week-16-injury-report-chris-boswell-back-at-practice-updated-report-for-panthers-game",
         "practice": "FP"
       },
       "history": [
@@ -7287,7 +7274,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "practice_status": "LP",
+          "practice_status": "FP",
           "status": ""
         }
       ]
@@ -7349,6 +7336,28 @@
       ]
     },
     {
+      "player_id": "5967",
+      "gsis_id": "00-0035261",
+      "full_name": "Tony Pollard",
+      "team": "TEN",
+      "position": "RB",
+      "status": "",
+      "game_status": null,
+      "practice_status": "DNP",
+      "injury": "Not injury related - resting player",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "practice_status": "DNP",
+          "status": ""
+        }
+      ]
+    },
+    {
       "player_id": "2449",
       "gsis_id": "00-0031588",
       "full_name": "Stefon Diggs",
@@ -7362,12 +7371,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Antonio Williams, Stefon Diggs cleared to play",
-        "source": "NBC Sports",
-        "published": "2026-12-25",
-        "impact": "positive",
-        "summary": "Positive health update for Stefon Diggs. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXJLMnBrMDN4cEVPRVNmaGxYMUtTNHZNU0FZaVNRTUF1VTNPY1dUSHRWZDFUMTkxYktGTXFpQlk0dm91NDBFSGN3Uk4wR0J6c2FoSDd6bWh0U3JJd0doUGJweDdmYVJ2UXlVbWVzVldia1c4ZUdiTGxqa0Fqb0hOMzQ4VVZsNVhQdE9nZERYak4xSmVlM0pJZGZrZjdDOWFoWE1wcTYxa0VfSml4S1NKbw?oc=5"
+        "title": "Commanders’ Stefon Diggs injury update makes loss to Falcons sting even more",
+        "source": "Yahoo Sports",
+        "published": "2026-12-23",
+        "impact": "slightly_negative",
+        "summary": "Stefon Diggs has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjE5czFxeFM1VE5OQTNqTGFNTUpQdkFVWjFIN3RPZmZyY3pXVE1uVTZFM05OLW9pbVJxNkNRNldiRDRXZjFSYUlGZ3JlRjM4cHNaWV9RY2VXTGFOcmx1N3NUU3FmbzQ5SkZwYUpySkpqdkRVNXpEOHZTNTRBM0d4N0dxcUY3UFYxeWtIMEYxcmhEVkk?oc=5"
       },
       "history": [
         {
