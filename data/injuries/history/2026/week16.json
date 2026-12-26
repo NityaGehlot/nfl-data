@@ -774,7 +774,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "IR"
+      "status": "QUESTIONABLE"
     }
   ],
   "12735": [
@@ -3529,7 +3529,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "8110": [
@@ -3810,6 +3810,11 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-26",
+      "day": "Sat",
       "status": "OUT"
     }
   ],
@@ -4365,7 +4370,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13833": [
@@ -5031,7 +5036,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "5850": [
@@ -5230,7 +5235,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "7525": [
@@ -5496,7 +5501,7 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "4147": [
@@ -6210,7 +6215,7 @@
       "date": "2026-12-26",
       "day": "Sat",
       "practice_status": "LP",
-      "status": "QUESTIONABLE"
+      "status": ""
     }
   ],
   "12474": [

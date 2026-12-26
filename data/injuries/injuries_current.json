@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:45:28Z",
+  "generated_at": "2026-12-26T21:46:05Z",
   "season": 2026,
   "week": 16,
   "season_type": "regular",
@@ -1071,6 +1071,47 @@
       ]
     },
     {
+      "player_id": "13726",
+      "gsis_id": null,
+      "full_name": "Camden Brown",
+      "team": "DAL",
+      "position": "WR",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Collarbone",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
       "player_id": "8110",
       "gsis_id": null,
       "full_name": "Jake Ferguson",
@@ -1164,47 +1205,6 @@
       "injury": "Knee - ACL + MCL",
       "status_note": null,
       "notes": "Surgery",
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-25",
-          "day": "Fri",
-          "status": "IR"
-        },
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "status": "IR"
-        }
-      ]
-    },
-    {
-      "player_id": "8207",
-      "gsis_id": null,
-      "full_name": "Tyler Goodson",
-      "team": "DAL",
-      "position": "RB",
-      "status": "IR",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee - ACL + MCL",
-      "status_note": null,
-      "notes": "Sprain",
       "injury_start_date": null,
       "history": [
         {
@@ -3082,6 +3082,47 @@
           "date": "2026-12-25",
           "day": "Fri",
           "status": "IR"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "status": "IR"
+        }
+      ]
+    },
+    {
+      "player_id": "7204",
+      "gsis_id": null,
+      "full_name": "Reggie Gilliam",
+      "team": "NE",
+      "position": "RB",
+      "status": "IR",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Wrist",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "DOUBTFUL"
+        },
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "status": "OUT"
         },
         {
           "date": "2026-12-26",
@@ -5253,15 +5294,68 @@
       ]
     },
     {
-      "player_id": "13726",
+      "player_id": "9224",
       "gsis_id": null,
-      "full_name": "Camden Brown",
-      "team": "DAL",
+      "full_name": "Chase Brown",
+      "team": "CIN",
+      "position": "RB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Ankle",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": "Sprain",
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
+        "source": "ESPN",
+        "published": "2026-12-24",
+        "impact": "slightly_negative",
+        "summary": "Chase Brown has an injury note (ankle). Monitor practice reports before kickoff.",
+        "link": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"
+      },
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "practice_status": "LP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "13477",
+      "gsis_id": null,
+      "full_name": "Colbie Young",
+      "team": "CIN",
       "position": "WR",
       "status": "OUT",
       "game_status": null,
       "practice_status": null,
-      "injury": "Collarbone",
+      "injury": "Ribs",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
@@ -5269,7 +5363,7 @@
         {
           "date": "2026-12-22",
           "day": "Tue",
-          "status": "OUT"
+          "status": "QUESTIONABLE"
         },
         {
           "date": "2026-12-23",
@@ -5284,7 +5378,7 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "status": "OUT"
+          "status": "QUESTIONABLE"
         },
         {
           "date": "2026-12-26",
@@ -5507,6 +5601,37 @@
         {
           "date": "2026-12-25",
           "day": "Fri",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "8002",
+      "gsis_id": null,
+      "full_name": "Shane Buechele",
+      "team": "IND",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
           "status": "OUT"
         },
         {
@@ -5877,47 +6002,6 @@
       ]
     },
     {
-      "player_id": "7204",
-      "gsis_id": null,
-      "full_name": "Reggie Gilliam",
-      "team": "NE",
-      "position": "RB",
-      "status": "OUT",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Wrist",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "status": "DOUBTFUL"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "DOUBTFUL"
-        },
-        {
-          "date": "2026-12-25",
-          "day": "Fri",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "status": "OUT"
-        }
-      ]
-    },
-    {
       "player_id": "8849",
       "gsis_id": null,
       "full_name": "Tanner Conner",
@@ -6114,6 +6198,47 @@
           "date": "2026-12-25",
           "day": "Fri",
           "status": "OUT"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "7090",
+      "gsis_id": null,
+      "full_name": "Darnell Mooney",
+      "team": "NYG",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "status": "QUESTIONABLE"
         },
         {
           "date": "2026-12-26",
@@ -6883,91 +7008,38 @@
       ]
     },
     {
-      "player_id": "9224",
+      "player_id": "8207",
       "gsis_id": null,
-      "full_name": "Chase Brown",
-      "team": "CIN",
+      "full_name": "Tyler Goodson",
+      "team": "DAL",
       "position": "RB",
       "status": "QUESTIONABLE",
       "game_status": null,
       "practice_status": null,
-      "injury": "Ankle",
+      "injury": "Knee - ACL + MCL",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
-        "source": "ESPN",
-        "published": "2026-12-24",
-        "impact": "slightly_negative",
-        "summary": "Chase Brown has an injury note (ankle). Monitor practice reports before kickoff.",
-        "link": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"
-      },
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "practice_status": "LP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-25",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "13477",
-      "gsis_id": null,
-      "full_name": "Colbie Young",
-      "team": "CIN",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Ribs",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
+      "notes": "Sprain",
       "injury_start_date": null,
       "history": [
         {
           "date": "2026-12-22",
           "day": "Tue",
-          "status": "QUESTIONABLE"
+          "status": "IR"
         },
         {
           "date": "2026-12-23",
           "day": "Wed",
-          "status": "QUESTIONABLE"
+          "status": "IR"
         },
         {
           "date": "2026-12-24",
           "day": "Thu",
-          "status": "QUESTIONABLE"
+          "status": "IR"
         },
         {
           "date": "2026-12-25",
           "day": "Fri",
-          "status": "QUESTIONABLE"
+          "status": "IR"
         },
         {
           "date": "2026-12-26",
@@ -7230,80 +7302,6 @@
       "notes": null,
       "injury_start_date": null,
       "history": [
-        {
-          "date": "2026-12-23",
-          "day": "Wed",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-25",
-          "day": "Fri",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "3048",
-      "gsis_id": "00-0031484",
-      "full_name": "Chris Manhertz",
-      "team": "NYG",
-      "position": "TE",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": "LP",
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-24",
-          "day": "Thu",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-25",
-          "day": "Fri",
-          "practice_status": "LP",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "practice_status": "LP",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "7090",
-      "gsis_id": null,
-      "full_name": "Darnell Mooney",
-      "team": "NYG",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": null,
-      "injury": "Knee",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "history": [
-        {
-          "date": "2026-12-22",
-          "day": "Tue",
-          "status": "OUT"
-        },
         {
           "date": "2026-12-23",
           "day": "Wed",
@@ -7880,6 +7878,39 @@
           "date": "2026-12-26",
           "day": "Sat",
           "practice_status": "FP",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "player_id": "3048",
+      "gsis_id": "00-0031484",
+      "full_name": "Chris Manhertz",
+      "team": "NYG",
+      "position": "TE",
+      "status": "",
+      "game_status": null,
+      "practice_status": "LP",
+      "injury": "Knee",
+      "status_note": null,
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "day": "Thu",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-25",
+          "day": "Fri",
+          "practice_status": "LP",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Sat",
+          "practice_status": "LP",
           "status": ""
         }
       ]
