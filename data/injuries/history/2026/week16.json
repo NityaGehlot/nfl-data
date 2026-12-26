@@ -2748,7 +2748,7 @@
       "date": "2026-12-25",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "DOUBTFUL"
     }
   ],
   "13415": [
@@ -2902,7 +2902,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "8110": [
@@ -3261,7 +3261,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13011": [
@@ -3273,6 +3273,11 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri",
       "status": "OUT"
     }
   ],
@@ -3307,6 +3312,11 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri",
       "status": "OUT"
     }
   ],
@@ -3792,7 +3802,7 @@
       "date": "2026-12-25",
       "day": "Fri",
       "practice_status": "FP",
-      "status": ""
+      "status": "QUESTIONABLE"
     }
   ],
   "13289": [
@@ -3886,6 +3896,11 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
+      "status": "OUT"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri",
       "status": "OUT"
     }
   ],
@@ -4293,7 +4308,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "6798": [
@@ -4315,7 +4330,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "DOUBTFUL"
+      "status": "OUT"
     }
   ],
   "11643": [
@@ -4365,7 +4380,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "DOUBTFUL"
+      "status": "OUT"
     }
   ],
   "7525": [
@@ -5004,7 +5019,7 @@
       "date": "2026-12-25",
       "day": "Fri",
       "practice_status": "FP",
-      "status": ""
+      "status": "QUESTIONABLE"
     }
   ],
   "11604": [
@@ -5043,7 +5058,7 @@
       "day": "Fri",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13281": [
@@ -5097,8 +5112,6 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "practice_status": "FP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -5116,7 +5129,7 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "4046": [
