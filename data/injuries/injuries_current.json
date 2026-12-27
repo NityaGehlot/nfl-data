@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:45:46Z",
+  "generated_at": "2026-12-27T21:45:46Z",
   "season": 2026,
   "week": 16,
   "season_type": "regular",
@@ -6221,12 +6221,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Bengals running back Chase Brown injured vs Ravens in NFL Week 17",
-        "source": "Yahoo Sports",
+        "title": "Chase Brown (ankle) expected to play in Week 17",
+        "source": "NBC Sports",
         "published": "2026-12-27",
-        "impact": "slightly_negative",
-        "summary": "Chase Brown has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://sports.yahoo.com/nfl/articles/bengals-running-back-chase-brown-072916186.html"
+        "impact": "positive",
+        "summary": "Positive health update for Chase Brown (ankle). He is trending toward playing.",
+        "link": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/chase-brown-ankle-expected-to-play-in-week-17"
       },
       "history": [
         {
@@ -6725,6 +6725,76 @@
       ]
     },
     {
+      "player_id": "13404",
+      "gsis_id": null,
+      "full_name": "Garrett Nussmeier",
+      "team": "KC",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "4227",
+      "gsis_id": "00-0033303",
+      "full_name": "Harrison Butker",
+      "team": "KC",
+      "position": "K",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Harrison Butker Won't play against San Francisco",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-27",
+        "impact": "negative",
+        "summary": "Harrison Butker is dealing with an injury that could keep him out. Check his status before lineups lock.",
+        "link": "https://www.thefantasyfootballers.com/news/655482/harrison-butker-wont-play-against-san-francisco/"
+      },
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "13603",
       "gsis_id": null,
       "full_name": "Gregory Desrosiers",
@@ -6943,6 +7013,37 @@
         {
           "date": "2026-12-26",
           "day": "Sat",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "12541",
+      "gsis_id": null,
+      "full_name": "Dont'e Thornton Jr.",
+      "team": "LV",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
           "status": "OUT"
         },
         {
@@ -7672,6 +7773,35 @@
       ]
     },
     {
+      "player_id": "1373",
+      "gsis_id": "00-0030565",
+      "full_name": "Geno Smith",
+      "team": "NYJ",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Knee",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
+        "source": "ESPN",
+        "published": "2026-12-27",
+        "impact": "slightly_negative",
+        "summary": "Geno Smith has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out"
+      },
+      "history": [
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "8219",
       "gsis_id": null,
       "full_name": "Jelani Woods",
@@ -8009,6 +8139,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries - The Tribune-Democrat",
+        "source": "The Tribune-Democrat",
+        "published": "2026-12-27",
+        "impact": "slightly_negative",
+        "summary": "Pat Freiermuth has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://www.tribdem.com/sports/steelers-te-pat-freiermuth-will-miss-sundays-game-against-carolina-with-knee-hamstring-injuries/article_0cc63b96-11cc-514a-a5b3-8ccf7f806288.html"
+      },
       "history": [
         {
           "date": "2026-12-23",
@@ -8274,6 +8412,37 @@
       ]
     },
     {
+      "player_id": "12477",
+      "gsis_id": null,
+      "full_name": "Kurtis Rourke",
+      "team": "SF",
+      "position": "QB",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Coach's Decision",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wed",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "2216",
       "gsis_id": "00-0031408",
       "full_name": "Mike Evans",
@@ -8287,12 +8456,12 @@
       "notes": "Tendinitis",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Is Mike Evans Playing Today? (Injury Update, Betting Impact for 49ers vs. Chiefs in NFL Week 16)",
-        "source": "Sports Illustrated",
+        "title": "Final Injury Report for 49ers-Chiefs: Will Mike Evans, Deebo Samuel Play?",
+        "source": "Yahoo Sports",
         "published": "2026-12-27",
         "impact": "slightly_negative",
         "summary": "Mike Evans has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWNkRkxVZVVJdEMzWEE0TG9yeEUxN3JuVndLaFVmamt1RXBsZVVrSEZoaHJOblJ2TWo5UmdWWDk3aXlSdnRXaDA1NHUydkpRMlMzT0xsSi1yam9xVTN4LXZYOWtWTml3NGR3YnBoZkJGS2NaNl90dXFZakc1cExRUlZoaHBFbWdxMDIwektpa2VmdGQtenpqQlBGei1rTzQ1aktoWm1PWUVOZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUnlsUHVyRlRJcld6emlhTDlWVGIwdTl2SndZVDlUS041bVB5cHZzc1Q0N2g4dVU4WldsVV94MlhveDhuZ3hBUFBjY1BIOG1OZ3BCdl9UVVdTbi1MU0wwUkQ0eGdjd3NaRWxuaHZkLUpJN3BjVmwyYWlfV3hscUpXTEs4dU1UZnFBb3FxdGFn?oc=5"
       },
       "history": [
         {
@@ -8649,7 +8818,7 @@
         "published": "2026-12-26",
         "impact": "slightly_negative",
         "summary": "Dalton Kincaid has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR2R5VkQta0xOSVktS2c0R2JyOEcyUFR2RFBqYkFoSk4xT2hNRzRzaVN4YWFzSWx4bkEtMXZ3Q1ZHRm1UMmtkOHZPdEJ3UUwxU2R6VllCYnBYMF9RcTJQWUJCUDVKNmZwZ2ZvR0lnY2dkcTdKMkttT0dER2pMMlotdUliUlAtUlpaRDJrM2gtVDY?oc=5"
+        "link": "https://sports.yahoo.com/nfl/articles/bills-dalton-kincaid-injury-leaves-170544049.html"
       },
       "history": [
         {
@@ -8691,6 +8860,35 @@
           "day": "Sat",
           "status": "QUESTIONABLE"
         },
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "status": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "player_id": "13346",
+      "gsis_id": null,
+      "full_name": "Denzel Boston",
+      "team": "CLE",
+      "position": "WR",
+      "status": "QUESTIONABLE",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Abdomen",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Denzel Boston no longer listed on injury report",
+        "source": "NBC Sports",
+        "published": "2026-12-24",
+        "impact": "slightly_negative",
+        "summary": "Denzel Boston has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVlaNEFteGV5OWYyT1J3aW43MVMxbW1uS2tHdVBCX3FLUldMZkUyeE1lZVliQks5a0NlLUJSeTZJSk5BLUZhVllJbXRoSG90SzhYRVdtaGhiX294bkRPQjdqM0kxaTctQk9fdXBiQ3lmNkFGeFN1OUJ3N0FWNWhOYjcyYzRtYWJNWDBoMG9PWGNLLXRLM2I1ZmtoVHRObklZUzAtenRLNi1TNWx5ajJhTTF4dw?oc=5"
+      },
+      "history": [
         {
           "date": "2026-12-27",
           "day": "Sun",
@@ -8758,12 +8956,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Week 16 injury report: What should fantasy managers do about Amon-Ra St. Brown?",
+        "title": "Adam Schefter Gives Amon-Ra St. Brown Injury Update",
         "source": "Yahoo Sports",
         "published": "2026-12-27",
         "impact": "slightly_negative",
         "summary": "Amon-Ra St. Brown has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFdYSWw2dEVxdXl4M2hSMGxhc3dpVk9ZdU1wMHVCQ2ZSQ3ZuNy1LYjVjSjktRktiTnpNSVNsaDlSYk1yeXpyTTF3Qm5mSkExZ1lDaE1oLXc1dkN2dTFWUVpQdURxX0VtQS1qWjNnMHNSV1NBU2llSHR2TVQyR3JiZDdsYkhkNFkwZVg1MDNSZl9LYnRjeHBvYnBzYVFfN2IyNVpoQjZvR0hDRW15d285bFdVbkpwa2syTWRMSkk4QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTF9tQ3lRM0FCcXhLN2xYSzdoZmNpTlg1SVhNTVZza1A0a1RpN1hQcjZiaGFXUGwzNmhCaXVPUDlXeG94TzR3YXdTaWZUUnVzRF9WQ1FScU9ZeEc0VFE1d0hJRFA3YWx2MzRZcFFZLVRBSGItM2hPOEdKS2pVSFpMMFFHaFRGSnc?oc=5"
       },
       "history": [
         {
@@ -8923,7 +9121,7 @@
         "published": "2026-12-27",
         "impact": "slightly_negative",
         "summary": "Anthony Richardson Sr. has an injury note (elbow). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnB4bnROSzNNb2NaOFNWOHY5dFBWREpZNno3LTU1YW5xRXduQzZHN2gxWExxSldjeS1Vc1NnZVd2Z0lkdm9GSVAxWkxnbV9NYTN5WnR0MUM2aWtOMWJqQXNmV2hSaFNkeUJPbUNDRnFUWmFFYndhTVZ0ck93THFscEotenVyUVhMVmlLNE41d1JLRWdfUjVtNXhKVW01VVUwcm5MbzNmdGJzckZGMVBFM3lqcGxzR05lREx3a000bjhZTlk?oc=5"
+        "link": "https://bleacherreport.com/articles/25549266-anthony-richardson-returns-after-elbow-injury-latest-updates-colts-qb-vs-bengals"
       },
       "history": [
         {
@@ -8995,18 +9193,26 @@
       ]
     },
     {
-      "player_id": "1373",
-      "gsis_id": "00-0030565",
-      "full_name": "Geno Smith",
+      "player_id": "8146",
+      "gsis_id": null,
+      "full_name": "Garrett Wilson",
       "team": "NYJ",
-      "position": "QB",
+      "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
       "practice_status": null,
-      "injury": "Knee",
+      "injury": "Hand",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "New York Jets wide receiver Garrett Wilson's picture perfect toe-tap catch yields another Jets first down",
+        "source": "NFL.com",
+        "published": "2026-12-27",
+        "impact": "slightly_negative",
+        "summary": "Garrett Wilson has an injury note (toe). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUozdEtiYWtqck5xYk1xTFp2OUx1Q1FjTU9MWi1TeXlFSHZYVkJ6ZTBpOGloS09FVVlJMHNBaTZjS3JUb2VGU1hLUnVrUU1GdVhLbHpPZUVsNllmTTFoWVlGWURYX05BRm9ac29tODV2ejBYdmZKMWJZblVzalFsME1oa3V5QXRKVktoVzFVTDNOdVY5d3pXcmJSOHNRWVpNa3hqX1B5dw?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-27",
@@ -9707,6 +9913,15 @@
       "status_note": null,
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Christian McCaffrey returns to practice Thursday",
+        "source": "Yahoo Sports",
+        "published": "2026-12-25",
+        "impact": "positive",
+        "summary": "Positive health update for Christian McCaffrey. He is trending toward playing.",
+        "link": "https://sports.yahoo.com/nfl/articles/christian-mccaffrey-returns-practice-thursday-021632563.html",
+        "practice": "FP"
+      },
       "history": [
         {
           "date": "2026-12-24",
