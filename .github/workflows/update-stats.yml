@@ -73,8 +73,6 @@ jobs:
           Rscript scripts/generate_defense_rankings.R "${{ github.event.inputs.season_year }}"
       - name: Commit generated JSON (if changed)
         run: |
-          git config --local user.email "github-actions@github.com"
-          git config --local user.name "github-actions"
-          git add data/Stats/**/*.json data/defense/*.json
-          git commit -m "Update player stats JSON" || echo "No changes to commit"
-          git push
+          # Saves this job's output and pushes it on top of the latest main (retries if another
+          # data job pushed meanwhile), so overlapping jobs no longer fail with merge conflicts.
+          bash scripts/publish-data.sh "Update player stats JSON" data/Stats data/defense

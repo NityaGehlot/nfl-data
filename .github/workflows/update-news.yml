@@ -69,13 +69,6 @@ jobs:
 
       - name: Commit updated news
         run: |
-          git config --local user.email "github-actions@github.com"
-          git config --local user.name "github-actions"
-
-          git add data/news/*.json
-
-          git commit -m "Update NFL news" || echo "No changes"
-
-          git pull --rebase origin main
-
-          git push
+          # Saves this job's output and pushes it on top of the latest main (retries if another
+          # data job pushed meanwhile), so overlapping jobs no longer fail with merge conflicts.
+          bash scripts/publish-data.sh "Update NFL news" data/news

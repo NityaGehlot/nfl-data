@@ -48,16 +48,6 @@ jobs:
 
       - name: Commit updated Sleeper files
         run: |
-          git config --local user.email "github-actions@github.com"
-          git config --local user.name "github-actions"
-
-          git add \
-            data/sleeperAPI/sleeper_players.json \
-            data/sleeperAPI/trending_adds.json \
-            data/sleeperAPI/trending_drops.json
-
-          git commit -m "Update Sleeper player database" || echo "No changes"
-
-          git pull --rebase origin main
-
-          git push
+          # Saves this job's output and pushes it on top of the latest main (retries if another
+          # data job pushed meanwhile), so overlapping jobs no longer fail with merge conflicts.
+          bash scripts/publish-data.sh "Update Sleeper player database" data/sleeperAPI/sleeper_players.json data/sleeperAPI/trending_adds.json data/sleeperAPI/trending_drops.json
