@@ -65,6 +65,8 @@ jobs:
           Rscript -e "options(repos='https://cloud.r-project.org'); install.packages(c('dplyr','jsonlite','readr','lubridate','data.table'))"
           Rscript -e "install.packages('nflreadr', repos='https://cloud.r-project.org')"
           Rscript -e "if (!require('nflreadr')) install.packages('nflreadr', repos=c('https://nflverse.r-universe.dev', 'https://cloud.r-project.org'))"
+      - name: Test defense helpers
+        run: Rscript scripts/tests/test_defense_helpers.R
       - name: Run stats generator
         run: |
           Rscript scripts/generate_weekly_stats.R "${{ github.event.inputs.season_year }}"

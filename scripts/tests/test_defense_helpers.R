@@ -38,6 +38,35 @@ j <- defense_json(t, 2026, 2)
 check("json has every defense", sort(names(j$teams)), c("BUF", "KC", "MIA"))
 check("json ranks", j$teams$KC$ranks$pass, 1L)
 
+
+# ---- Team defense weekly files: points allowed, placeholder weeks ----
+sched <- data.frame(
+  season = 2026, week = c(1, 1, 2),
+  home_team = c("CHI", "KC", "CHI"), away_team = c("CAR", "BUF", "DET"),
+  home_score = c(17, 24, NA), away_score = c(35, 20, NA),
+  stringsAsFactors = FALSE
+)
+pa <- points_allowed_table(sched)
+check("CHI allowed CAR's 35 in week 1", pa$points_allowed[pa$team == "CHI" & pa$week == 1], 35)
+check("CAR allowed 17", pa$points_allowed[pa$team == "CAR" & pa$week == 1], 17)
+check("unplayed game has no points allowed yet", is.na(pa$points_allowed[pa$team == "CHI" & pa$week == 2]), TRUE)
+
+check("shutout scores 10", points_allowed_score(0), 10)
+check("1-6 scores 7", points_allowed_score(6), 7)
+check("7-13 scores 4", points_allowed_score(13), 4)
+check("14-20 scores 1", points_allowed_score(20), 1)
+check("21-27 scores 0", points_allowed_score(27), 0)
+check("28-34 scores -1", points_allowed_score(34), -1)
+check("35+ scores -4", points_allowed_score(35), -4)
+check("unknown scores 0", points_allowed_score(NA), 0)
+
+tmp_real <- tempfile(fileext = ".json"); tmp_fake <- tempfile(fileext = ".json")
+writeLines('{"1":{"player_id":"DEF_CHI","opponent_team":"CAR"},"2":{"player_id":"DEF_KC","opponent_team":""}}', tmp_real)
+writeLines('{"1":{"player_id":"DEF_CHI","opponent_team":""},"2":{"player_id":"DEF_KC","opponent_team":""}}', tmp_fake)
+check("a file with real games is kept", defense_file_is_placeholder(tmp_real), FALSE)
+check("an all-placeholder file is rewritten", defense_file_is_placeholder(tmp_fake), TRUE)
+check("a missing file counts as placeholder", defense_file_is_placeholder(tempfile()), TRUE)
+
 if (failures > 0) {
   cat("\n", failures, "test(s) failed\n")
   quit(status = 1)

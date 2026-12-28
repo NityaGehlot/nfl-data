@@ -132,3 +132,40 @@ defense_json <- function(table, season, through_week, recent = NULL) {
     teams = teams
   )
 }
+
+# ---------- Team defense weekly files ----------
+
+# Points each team allowed each week, from final scores (NA until the game has a score).
+# schedules: season, week, home_team, away_team, home_score, away_score.
+points_allowed_table <- function(schedules) {
+  bind_rows(
+    schedules %>% transmute(season, week, team = home_team, points_allowed = away_score),
+    schedules %>% transmute(season, week, team = away_team, points_allowed = home_score)
+  ) %>%
+    mutate(points_allowed = suppressWarnings(as.numeric(points_allowed)))
+}
+
+# Sleeper's default team-defense points for points allowed.
+points_allowed_score <- function(pa) {
+  pa <- suppressWarnings(as.numeric(pa))
+  ifelse(is.na(pa), 0,
+    ifelse(pa == 0, 10,
+    ifelse(pa <= 6, 7,
+    ifelse(pa <= 13, 4,
+    ifelse(pa <= 20, 1,
+    ifelse(pa <= 27, 0,
+    ifelse(pa <= 34, -1, -4)))))))
+}
+
+# TRUE when a written Defense week file holds no real games (only bye/future placeholder rows),
+# or doesn't exist. Such a file must be regenerated even once the week is final: an earlier run
+# wrote it before that week was played.
+defense_file_is_placeholder <- function(path) {
+  if (!file.exists(path)) return(TRUE)
+  rows <- tryCatch(jsonlite::fromJSON(path, simplifyVector = FALSE), error = function(e) NULL)
+  if (is.null(rows) || length(rows) == 0) return(TRUE)
+  !any(vapply(rows, function(r) {
+    o <- r$opponent_team
+    !is.null(o) && length(o) == 1 && !is.na(o) && nzchar(as.character(o))
+  }, logical(1)))
+}

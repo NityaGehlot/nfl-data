@@ -2,6 +2,7 @@
 library(nflreadr)
 library(dplyr)
 library(jsonlite)
+source("scripts/defense_helpers.R")  # points allowed, placeholder-week check
 
 # =====================
 # CONFIG
@@ -180,7 +181,7 @@ POSITION_COLS <- list(
   DEF = c("def_fumbles_forced", "def_sacks", "def_interceptions",
           "def_tds", "def_safeties", "fumble_recovery_opp",
           "passing_yards_allowed", "passing_tds_allowed",
-          "rushing_yards_allowed", "rushing_tds_allowed")
+          "rushing_yards_allowed", "rushing_tds_allowed", "points_allowed")
 )
 
 trim_to_position <- function(row) {
@@ -730,11 +731,14 @@ team_def_played <- team_weekly %>%
          def_tds, def_safeties, fumble_recovery_opp) %>%
   left_join(def_teams,      by = c("season", "week", "team")) %>%
   left_join(opponent_stats, by = c("season", "week", "opponent_team")) %>%
+  # Points allowed = the opponent's final score (from the schedule).
+  left_join(points_allowed_table(schedules), by = c("season", "week", "team")) %>%
   left_join(team_status_lookup, by = c("team", "week")) %>%
   mutate(
     fantasy_points_ppr =
       (def_sacks * 1) + (def_interceptions * 2) + (def_fumbles_forced * 1) +
-      (fumble_recovery_opp * 2) + (def_tds * 6) + (def_safeties * 2),
+      (fumble_recovery_opp * 2) + (def_tds * 6) + (def_safeties * 2) +
+      points_allowed_score(points_allowed),
     team_status = coalesce(team_status, "played")
   ) %>%
   transmute(
@@ -748,6 +752,7 @@ team_def_played <- team_weekly %>%
     def_tds, def_safeties, fumble_recovery_opp,
     passing_yards_allowed, passing_tds_allowed,
     rushing_yards_allowed, rushing_tds_allowed,
+    points_allowed,
     injury_status             = "N/A",
     practice_status           = "",
     primary_injury            = "",
@@ -762,8 +767,10 @@ teams_with_played_entry <- team_def_played %>%
   select(team, week) %>%
   distinct()
 
-# All weeks across the entire season (reg + playoffs)
-all_season_weeks <- sort(unique(schedules_all$week))
+# Weeks that have been played (some team has real stats). Bye/eliminated rows are only made
+# for these: writing placeholder files for weeks not played yet froze them at all zeros once
+# those weeks finished (the export skips existing files for final weeks).
+all_season_weeks <- sort(unique(team_def_played$week))
 
 team_def_missing <- expand.grid(
   team = all_teams,
@@ -791,6 +798,7 @@ team_def_missing <- expand.grid(
     passing_tds_allowed       = 0,
     rushing_yards_allowed     = 0,
     rushing_tds_allowed       = 0,
+    points_allowed            = NA_real_,
     injury_status             = "N/A",
     practice_status           = "",
     primary_injury            = "",
@@ -1051,7 +1059,8 @@ def_dir <- stats_dir("Defense")
 
 for (w in sort(unique(defense_export$week))) {
   file_name <- file.path(def_dir, sprintf("player_stats_%s_week%02d.json", season, as.integer(w)))
-  if (file.exists(file_name) && week_is_final(w)) {
+  # A file holding only placeholder rows was written before the week was played: rewrite it.
+  if (file.exists(file_name) && week_is_final(w) && !defense_file_is_placeholder(file_name)) {
     message("Skipping (already exists, week is final): ", file_name)
     next
   }
