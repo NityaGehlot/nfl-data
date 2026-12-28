@@ -28,7 +28,7 @@ Fantasy platforms show you stats, but they lock them behind paywalls or propriet
 
 | File | Updated | Description |
 |------|---------|-------------|
-| `data/player_stats_{season}_week{NN}.json` | Every Tuesday UTC | Per-player stats for a single week (QB/RB/WR/TE/K/DEF). One file per week. |
+| `data/player_stats_{season}_week{NN}.json` | Every 3 hours in season | Per-player stats for a single week (QB/RB/WR/TE/K/DEF). One file per week. |
 | `data/injuries/injuries_current.json` | Twice daily | Every fantasy-relevant player with an injury designation right now (Sleeper's live status + the NFL's official game status and practice participation), with this week's day-by-day history. |
 | `data/injuries/history/{season}_week{NN}.json` | Twice daily | Day-by-day injury report for the week (Wed/Thu/Fri practice participation and game status), built up one entry per day. |
 | `data/news/news_{position}.json` | Every 6 hours | Recent articles per position group (`qb`, `rb`, `wr`, `te`, `k`, defense and OL groups). Only articles whose headline names the player; each has a category, impact and short summary. |
@@ -52,7 +52,7 @@ These files are deployed to **GitHub Pages** on every push to `main`, making the
 ```
 GitHub Actions (schedule)
         │
-        ├── update-stats.yml  (every Tuesday 06:00 UTC)
+        ├── update-stats.yml  (every 3 hours in season)
         │       └─ scripts/generate_weekly_stats.R
         │               ├── nflreadr::load_player_stats()
         │               ├── nflreadr::load_players()
@@ -77,7 +77,7 @@ GitHub Actions (schedule)
 
 | Workflow | Schedule | Trigger |
 |----------|----------|---------|
-| Update NFL Weekly Stats | Every Tuesday at 06:00 UTC | `schedule` + `workflow_dispatch` |
+| Update NFL Weekly Stats | Every 3 hours (Sept–Feb) | `schedule` + `workflow_dispatch` |
 | Update NFL News | Every 6 hours | `schedule` + `workflow_dispatch` |
 | Deploy Pages | On every push to `main` | `push` |
 
@@ -107,7 +107,7 @@ nfl-data/
 │
 ├── .github/
 │   └── workflows/
-│       ├── update-stats.yml   # Weekly stats automation
+│       ├── update-stats.yml   # Stats automation (every 3 hours in season)
 │       ├── update-news.yml    # News automation
 │       └── pages.yml          # GitHub Pages deployment
 │

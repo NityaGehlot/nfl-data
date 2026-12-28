@@ -11,7 +11,14 @@ on:
         required: false
         default: ''
   schedule:
-    - cron: '0 6 * * TUE'   # Every Tuesday at 06:00 UTC
+    # Every 3 hours in season, so finished games show up within a few hours instead of waiting
+    # for Tuesday. (Games in progress come from Sleeper in the app until the file has them.)
+    # Runs with nothing new commit nothing. The check-season job skips the offseason.
+    - cron: '17 */3 * * *'
+# One run at a time; a run that starts while another is going waits instead of overlapping.
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
 jobs:
   check-season:
     runs-on: ubuntu-latest
