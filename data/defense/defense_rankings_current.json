@@ -1,32 +1,32 @@
 {
   "season": 2026,
-  "through_week": 15,
-  "generated_at": "2026-12-22T06:12:25Z",
+  "through_week": 16,
+  "generated_at": "2026-12-29T00:48:03Z",
   "rank_note": "Rank 1 = allows the fewest yards/points (toughest matchup); rank 32 = allows the most (easiest matchup).",
   "teams": {
     "SEA": {
-      "games": 14,
-      "pass_yds_allowed": 180,
-      "pass_td_allowed": 1,
-      "rush_yds_allowed": 90.9,
-      "rush_td_allowed": 0.6,
-      "total_yds_allowed": 270.9,
+      "games": 15,
+      "pass_yds_allowed": 180.7,
+      "pass_td_allowed": 0.9,
+      "rush_yds_allowed": 89.5,
+      "rush_td_allowed": 0.7,
+      "total_yds_allowed": 270.2,
       "fantasy_points_allowed": {
-        "QB": 11.9,
-        "RB": 17.7,
-        "WR": 23.5,
+        "QB": 11.4,
+        "RB": 18.3,
+        "WR": 23.2,
         "TE": 11.5,
-        "K": 6.1
+        "K": 6.3
       },
       "ranks": {
         "pass": 1,
         "rush": 4,
         "overall": 1,
         "QB": 3,
-        "RB": 2,
+        "RB": 4,
         "WR": 2,
         "TE": 10,
-        "K": 2
+        "K": 3
       },
       "tiers": {
         "pass": "tough",
@@ -35,123 +35,39 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 214.5,
-        "rush_yds_allowed": 101.2,
+        "pass_yds_allowed": 206,
+        "rush_yds_allowed": 93.5,
         "fantasy_points_allowed": {
-          "QB": 14.8,
-          "RB": 12.3,
-          "WR": 28,
-          "TE": 13.3,
-          "K": 4.8
+          "QB": 11.5,
+          "RB": 13.9,
+          "WR": 26.1,
+          "TE": 12.4,
+          "K": 5.2
         }
       }
     },
     "LA": {
-      "games": 14,
-      "pass_yds_allowed": 206.2,
+      "games": 15,
+      "pass_yds_allowed": 204,
       "pass_td_allowed": 1,
-      "rush_yds_allowed": 98.2,
-      "rush_td_allowed": 0.6,
-      "total_yds_allowed": 304.4,
+      "rush_yds_allowed": 101,
+      "rush_td_allowed": 0.7,
+      "total_yds_allowed": 305,
       "fantasy_points_allowed": {
-        "QB": 15.1,
-        "RB": 17.8,
-        "WR": 27,
-        "TE": 9.7,
+        "QB": 14.9,
+        "RB": 17.9,
+        "WR": 27.4,
+        "TE": 9.8,
         "K": 9.3
       },
       "ranks": {
         "pass": 4,
-        "rush": 7,
+        "rush": 9,
         "overall": 2,
-        "QB": 9,
-        "RB": 3,
+        "QB": 10,
+        "RB": 2,
         "WR": 5,
-        "TE": 1,
-        "K": 23
-      },
-      "tiers": {
-        "pass": "tough",
-        "rush": "tough",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 227.8,
-        "rush_yds_allowed": 101.8,
-        "fantasy_points_allowed": {
-          "QB": 17.3,
-          "RB": 18.7,
-          "WR": 29.6,
-          "TE": 7.1,
-          "K": 8.8
-        }
-      }
-    },
-    "MIN": {
-      "games": 14,
-      "pass_yds_allowed": 195.6,
-      "pass_td_allowed": 0.8,
-      "rush_yds_allowed": 109.9,
-      "rush_td_allowed": 0.7,
-      "total_yds_allowed": 305.5,
-      "fantasy_points_allowed": {
-        "QB": 9.8,
-        "RB": 18.9,
-        "WR": 26.2,
-        "TE": 10.5,
-        "K": 6.6
-      },
-      "ranks": {
-        "pass": 2,
-        "rush": 12,
-        "overall": 3,
-        "QB": 1,
-        "RB": 5,
-        "WR": 4,
-        "TE": 8,
-        "K": 5
-      },
-      "tiers": {
-        "pass": "tough",
-        "rush": "average",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 190,
-        "rush_yds_allowed": 110.2,
-        "fantasy_points_allowed": {
-          "QB": 9.1,
-          "RB": 21,
-          "WR": 22.1,
-          "TE": 12.5,
-          "K": 7
-        }
-      }
-    },
-    "KC": {
-      "games": 14,
-      "pass_yds_allowed": 206,
-      "pass_td_allowed": 0.8,
-      "rush_yds_allowed": 107.7,
-      "rush_td_allowed": 0.6,
-      "total_yds_allowed": 313.7,
-      "fantasy_points_allowed": {
-        "QB": 11.9,
-        "RB": 18.9,
-        "WR": 22.1,
-        "TE": 16.3,
-        "K": 9.1
-      },
-      "ranks": {
-        "pass": 3,
-        "rush": 11,
-        "overall": 4,
-        "QB": 3,
-        "RB": 5,
-        "WR": 1,
-        "TE": 29,
+        "TE": 3,
         "K": 19
       },
       "tiers": {
@@ -161,166 +77,82 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 169.8,
-        "rush_yds_allowed": 137.2,
+        "pass_yds_allowed": 221.5,
+        "rush_yds_allowed": 123,
         "fantasy_points_allowed": {
-          "QB": 11.2,
-          "RB": 20.4,
-          "WR": 16.4,
-          "TE": 16.2,
-          "K": 11
-        }
-      }
-    },
-    "PIT": {
-      "games": 14,
-      "pass_yds_allowed": 232.1,
-      "pass_td_allowed": 0.9,
-      "rush_yds_allowed": 83.4,
-      "rush_td_allowed": 0.6,
-      "total_yds_allowed": 315.5,
-      "fantasy_points_allowed": {
-        "QB": 11.6,
-        "RB": 21.8,
-        "WR": 29.9,
-        "TE": 10.4,
-        "K": 9.7
-      },
-      "ranks": {
-        "pass": 13,
-        "rush": 2,
-        "overall": 5,
-        "QB": 2,
-        "RB": 18,
-        "WR": 9,
-        "TE": 6,
-        "K": 26
-      },
-      "tiers": {
-        "pass": "average",
-        "rush": "tough",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 190.8,
-        "rush_yds_allowed": 81.8,
-        "fantasy_points_allowed": {
-          "QB": 6.5,
-          "RB": 22,
-          "WR": 27.8,
-          "TE": 6.4,
-          "K": 6
-        }
-      }
-    },
-    "JAX": {
-      "games": 14,
-      "pass_yds_allowed": 232.2,
-      "pass_td_allowed": 1.1,
-      "rush_yds_allowed": 85.1,
-      "rush_td_allowed": 0.5,
-      "total_yds_allowed": 317.3,
-      "fantasy_points_allowed": {
-        "QB": 14.4,
-        "RB": 15.9,
-        "WR": 34.6,
-        "TE": 9.7,
-        "K": 8.1
-      },
-      "ranks": {
-        "pass": 14,
-        "rush": 3,
-        "overall": 6,
-        "QB": 8,
-        "RB": 1,
-        "WR": 26,
-        "TE": 1,
-        "K": 14
-      },
-      "tiers": {
-        "pass": "average",
-        "rush": "tough",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 238.2,
-        "rush_yds_allowed": 74,
-        "fantasy_points_allowed": {
-          "QB": 15.6,
-          "RB": 11.6,
-          "WR": 40.9,
-          "TE": 7.2,
-          "K": 8.5
-        }
-      }
-    },
-    "SF": {
-      "games": 14,
-      "pass_yds_allowed": 240.4,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 82.6,
-      "rush_td_allowed": 0.4,
-      "total_yds_allowed": 323,
-      "fantasy_points_allowed": {
-        "QB": 16.1,
-        "RB": 18,
-        "WR": 33.1,
-        "TE": 14.2,
-        "K": 8.1
-      },
-      "ranks": {
-        "pass": 18,
-        "rush": 1,
-        "overall": 7,
-        "QB": 12,
-        "RB": 4,
-        "WR": 18,
-        "TE": 22,
-        "K": 14
-      },
-      "tiers": {
-        "pass": "average",
-        "rush": "tough",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 244,
-        "rush_yds_allowed": 88.5,
-        "fantasy_points_allowed": {
-          "QB": 15.7,
-          "RB": 13.9,
+          "QB": 18,
+          "RB": 19.9,
           "WR": 30.8,
-          "TE": 17.5,
-          "K": 5.8
+          "TE": 8.8,
+          "K": 8.8
         }
       }
     },
-    "CLE": {
-      "games": 14,
-      "pass_yds_allowed": 219.9,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 113.3,
-      "rush_td_allowed": 0.8,
-      "total_yds_allowed": 333.2,
+    "KC": {
+      "games": 15,
+      "pass_yds_allowed": 206,
+      "pass_td_allowed": 0.7,
+      "rush_yds_allowed": 103,
+      "rush_td_allowed": 0.6,
+      "total_yds_allowed": 309,
       "fantasy_points_allowed": {
-        "QB": 14.1,
-        "RB": 20.7,
-        "WR": 29.6,
-        "TE": 12.9,
-        "K": 7.7
+        "QB": 11.3,
+        "RB": 18.4,
+        "WR": 22.5,
+        "TE": 15.5,
+        "K": 9.3
       },
       "ranks": {
-        "pass": 8,
-        "rush": 16,
-        "overall": 8,
-        "QB": 6,
-        "RB": 11,
-        "WR": 7,
-        "TE": 17,
-        "K": 10
+        "pass": 6,
+        "rush": 11,
+        "overall": 3,
+        "QB": 2,
+        "RB": 5,
+        "WR": 1,
+        "TE": 27,
+        "K": 19
+      },
+      "tiers": {
+        "pass": "tough",
+        "rush": "tough",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 201,
+        "rush_yds_allowed": 105,
+        "fantasy_points_allowed": {
+          "QB": 11,
+          "RB": 17.3,
+          "WR": 20.8,
+          "TE": 16.6,
+          "K": 11.2
+        }
+      }
+    },
+    "MIN": {
+      "games": 15,
+      "pass_yds_allowed": 197.1,
+      "pass_td_allowed": 0.8,
+      "rush_yds_allowed": 112.1,
+      "rush_td_allowed": 0.7,
+      "total_yds_allowed": 309.2,
+      "fantasy_points_allowed": {
+        "QB": 10,
+        "RB": 19.5,
+        "WR": 25.9,
+        "TE": 10.4,
+        "K": 6.5
+      },
+      "ranks": {
+        "pass": 2,
+        "rush": 14,
+        "overall": 4,
+        "QB": 1,
+        "RB": 7,
+        "WR": 3,
+        "TE": 7,
+        "K": 6
       },
       "tiers": {
         "pass": "tough",
@@ -329,40 +161,40 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 221.5,
-        "rush_yds_allowed": 81.5,
+        "pass_yds_allowed": 200.8,
+        "rush_yds_allowed": 97,
         "fantasy_points_allowed": {
-          "QB": 12.5,
-          "RB": 21.5,
-          "WR": 25.9,
-          "TE": 9.8,
-          "K": 5
+          "QB": 10.8,
+          "RB": 20.9,
+          "WR": 23.3,
+          "TE": 12.6,
+          "K": 7.8
         }
       }
     },
-    "TB": {
-      "games": 14,
-      "pass_yds_allowed": 239.7,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 93.5,
-      "rush_td_allowed": 0.9,
-      "total_yds_allowed": 333.2,
+    "PIT": {
+      "games": 15,
+      "pass_yds_allowed": 228.1,
+      "pass_td_allowed": 0.9,
+      "rush_yds_allowed": 89.3,
+      "rush_td_allowed": 0.7,
+      "total_yds_allowed": 317.4,
       "fantasy_points_allowed": {
-        "QB": 13.3,
-        "RB": 20,
-        "WR": 31.2,
-        "TE": 15.6,
-        "K": 9.2
+        "QB": 11.7,
+        "RB": 21.7,
+        "WR": 30.3,
+        "TE": 9.7,
+        "K": 9.3
       },
       "ranks": {
-        "pass": 17,
-        "rush": 6,
-        "overall": 8,
-        "QB": 5,
-        "RB": 9,
-        "WR": 12,
-        "TE": 26,
-        "K": 22
+        "pass": 12,
+        "rush": 3,
+        "overall": 5,
+        "QB": 4,
+        "RB": 17,
+        "WR": 11,
+        "TE": 1,
+        "K": 19
       },
       "tiers": {
         "pass": "average",
@@ -371,14 +203,308 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 259.2,
-        "rush_yds_allowed": 123.2,
+        "pass_yds_allowed": 191.5,
+        "rush_yds_allowed": 107.5,
         "fantasy_points_allowed": {
-          "QB": 15.1,
-          "RB": 27.4,
-          "WR": 32,
-          "TE": 17.1,
-          "K": 8.8
+          "QB": 9.4,
+          "RB": 22.3,
+          "WR": 31.5,
+          "TE": 5.1,
+          "K": 6
+        }
+      }
+    },
+    "JAX": {
+      "games": 15,
+      "pass_yds_allowed": 235.9,
+      "pass_td_allowed": 1.3,
+      "rush_yds_allowed": 83.9,
+      "rush_td_allowed": 0.5,
+      "total_yds_allowed": 319.8,
+      "fantasy_points_allowed": {
+        "QB": 14.8,
+        "RB": 15.5,
+        "WR": 35.3,
+        "TE": 10.7,
+        "K": 8.1
+      },
+      "ranks": {
+        "pass": 16,
+        "rush": 1,
+        "overall": 6,
+        "QB": 9,
+        "RB": 1,
+        "WR": 26,
+        "TE": 8,
+        "K": 11
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "tough",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 246.8,
+        "rush_yds_allowed": 60,
+        "fantasy_points_allowed": {
+          "QB": 14.4,
+          "RB": 10.3,
+          "WR": 40.6,
+          "TE": 11.9,
+          "K": 8.5
+        }
+      }
+    },
+    "SF": {
+      "games": 15,
+      "pass_yds_allowed": 237.5,
+      "pass_td_allowed": 1.6,
+      "rush_yds_allowed": 84.1,
+      "rush_td_allowed": 0.4,
+      "total_yds_allowed": 321.6,
+      "fantasy_points_allowed": {
+        "QB": 15.9,
+        "RB": 18.2,
+        "WR": 32.8,
+        "TE": 14.2,
+        "K": 8.1
+      },
+      "ranks": {
+        "pass": 20,
+        "rush": 2,
+        "overall": 7,
+        "QB": 11,
+        "RB": 3,
+        "WR": 18,
+        "TE": 22,
+        "K": 11
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "tough",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 240.2,
+        "rush_yds_allowed": 86.8,
+        "fantasy_points_allowed": {
+          "QB": 15.4,
+          "RB": 15.9,
+          "WR": 27.9,
+          "TE": 19.5,
+          "K": 6.2
+        }
+      }
+    },
+    "NYJ": {
+      "games": 15,
+      "pass_yds_allowed": 205.7,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 119.6,
+      "rush_td_allowed": 1,
+      "total_yds_allowed": 325.3,
+      "fantasy_points_allowed": {
+        "QB": 16.5,
+        "RB": 22.2,
+        "WR": 27.7,
+        "TE": 13.1,
+        "K": 6.3
+      },
+      "ranks": {
+        "pass": 5,
+        "rush": 19,
+        "overall": 8,
+        "QB": 16,
+        "RB": 19,
+        "WR": 6,
+        "TE": 18,
+        "K": 3
+      },
+      "tiers": {
+        "pass": "tough",
+        "rush": "average",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 3,
+        "pass_yds_allowed": 210.3,
+        "rush_yds_allowed": 68.7,
+        "fantasy_points_allowed": {
+          "QB": 11.4,
+          "RB": 16.4,
+          "WR": 28.2,
+          "TE": 10.4,
+          "K": 4
+        }
+      }
+    },
+    "TB": {
+      "games": 15,
+      "pass_yds_allowed": 236.8,
+      "pass_td_allowed": 1.3,
+      "rush_yds_allowed": 89.5,
+      "rush_td_allowed": 0.8,
+      "total_yds_allowed": 326.3,
+      "fantasy_points_allowed": {
+        "QB": 12.8,
+        "RB": 19.2,
+        "WR": 30.9,
+        "TE": 15,
+        "K": 9.4
+      },
+      "ranks": {
+        "pass": 17,
+        "rush": 4,
+        "overall": 9,
+        "QB": 5,
+        "RB": 6,
+        "WR": 12,
+        "TE": 25,
+        "K": 24
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "tough",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 232.2,
+        "rush_yds_allowed": 82.8,
+        "fantasy_points_allowed": {
+          "QB": 11.5,
+          "RB": 18.7,
+          "WR": 28,
+          "TE": 15.1,
+          "K": 9.8
+        }
+      }
+    },
+    "GB": {
+      "games": 15,
+      "pass_yds_allowed": 202.3,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 129.3,
+      "rush_td_allowed": 1.2,
+      "total_yds_allowed": 331.6,
+      "fantasy_points_allowed": {
+        "QB": 13.8,
+        "RB": 25.2,
+        "WR": 32.5,
+        "TE": 9.7,
+        "K": 5.9
+      },
+      "ranks": {
+        "pass": 3,
+        "rush": 27,
+        "overall": 10,
+        "QB": 6,
+        "RB": 27,
+        "WR": 17,
+        "TE": 1,
+        "K": 2
+      },
+      "tiers": {
+        "pass": "tough",
+        "rush": "easy",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 150,
+        "rush_yds_allowed": 147.2,
+        "fantasy_points_allowed": {
+          "QB": 17,
+          "RB": 22.1,
+          "WR": 28,
+          "TE": 9.2,
+          "K": 3.5
+        }
+      }
+    },
+    "HOU": {
+      "games": 15,
+      "pass_yds_allowed": 221.8,
+      "pass_td_allowed": 1,
+      "rush_yds_allowed": 111.1,
+      "rush_td_allowed": 1.1,
+      "total_yds_allowed": 332.9,
+      "fantasy_points_allowed": {
+        "QB": 14.5,
+        "RB": 21.1,
+        "WR": 29,
+        "TE": 10.2,
+        "K": 9.3
+      },
+      "ranks": {
+        "pass": 10,
+        "rush": 13,
+        "overall": 11,
+        "QB": 8,
+        "RB": 15,
+        "WR": 8,
+        "TE": 5,
+        "K": 19
+      },
+      "tiers": {
+        "pass": "tough",
+        "rush": "average",
+        "overall": "tough"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 141,
+        "rush_yds_allowed": 144.2,
+        "fantasy_points_allowed": {
+          "QB": 8.9,
+          "RB": 20.9,
+          "WR": 16.4,
+          "TE": 10.8,
+          "K": 9.5
+        }
+      }
+    },
+    "CLE": {
+      "games": 15,
+      "pass_yds_allowed": 219.7,
+      "pass_td_allowed": 1.3,
+      "rush_yds_allowed": 115,
+      "rush_td_allowed": 0.8,
+      "total_yds_allowed": 334.7,
+      "fantasy_points_allowed": {
+        "QB": 14,
+        "RB": 20.5,
+        "WR": 29.9,
+        "TE": 13,
+        "K": 8.1
+      },
+      "ranks": {
+        "pass": 8,
+        "rush": 15,
+        "overall": 12,
+        "QB": 7,
+        "RB": 11,
+        "WR": 9,
+        "TE": 17,
+        "K": 11
+      },
+      "tiers": {
+        "pass": "tough",
+        "rush": "average",
+        "overall": "average"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 232.2,
+        "rush_yds_allowed": 98.5,
+        "fantasy_points_allowed": {
+          "QB": 12.5,
+          "RB": 22,
+          "WR": 33.2,
+          "TE": 8.9,
+          "K": 5.2
         }
       }
     },
@@ -397,140 +523,14 @@
         "K": 7.4
       },
       "ranks": {
-        "pass": 6,
-        "rush": 21,
-        "overall": 10,
-        "QB": 26,
-        "RB": 12,
-        "WR": 13,
-        "TE": 17,
-        "K": 8
-      },
-      "tiers": {
-        "pass": "tough",
-        "rush": "average",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 237,
-        "rush_yds_allowed": 140.2,
-        "fantasy_points_allowed": {
-          "QB": 20.2,
-          "RB": 27,
-          "WR": 28.7,
-          "TE": 14.8,
-          "K": 9.2
-        }
-      }
-    },
-    "GB": {
-      "games": 14,
-      "pass_yds_allowed": 208.1,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 129.8,
-      "rush_td_allowed": 1.1,
-      "total_yds_allowed": 337.9,
-      "fantasy_points_allowed": {
-        "QB": 14.3,
-        "RB": 24.9,
-        "WR": 33.4,
-        "TE": 9.8,
-        "K": 6.1
-      },
-      "ranks": {
-        "pass": 5,
-        "rush": 27,
-        "overall": 11,
-        "QB": 7,
-        "RB": 26,
-        "WR": 20,
-        "TE": 3,
-        "K": 2
-      },
-      "tiers": {
-        "pass": "tough",
-        "rush": "easy",
-        "overall": "tough"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 155,
-        "rush_yds_allowed": 176.8,
-        "fantasy_points_allowed": {
-          "QB": 16,
-          "RB": 25.8,
-          "WR": 26.4,
-          "TE": 8.9,
-          "K": 7
-        }
-      }
-    },
-    "HOU": {
-      "games": 14,
-      "pass_yds_allowed": 229.1,
-      "pass_td_allowed": 1.1,
-      "rush_yds_allowed": 110.7,
-      "rush_td_allowed": 1.1,
-      "total_yds_allowed": 339.8,
-      "fantasy_points_allowed": {
-        "QB": 15.2,
-        "RB": 21.1,
-        "WR": 30,
-        "TE": 10.4,
-        "K": 9.3
-      },
-      "ranks": {
-        "pass": 11,
-        "rush": 13,
-        "overall": 12,
-        "QB": 10,
-        "RB": 13,
-        "WR": 10,
-        "TE": 6,
-        "K": 23
-      },
-      "tiers": {
-        "pass": "tough",
-        "rush": "average",
-        "overall": "average"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 174,
-        "rush_yds_allowed": 147.2,
-        "fantasy_points_allowed": {
-          "QB": 11.2,
-          "RB": 21.5,
-          "WR": 19.9,
-          "TE": 11.5,
-          "K": 10
-        }
-      }
-    },
-    "NYJ": {
-      "games": 14,
-      "pass_yds_allowed": 216.9,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 123.1,
-      "rush_td_allowed": 1.1,
-      "total_yds_allowed": 340,
-      "fantasy_points_allowed": {
-        "QB": 17.5,
-        "RB": 22.9,
-        "WR": 29.3,
-        "TE": 13.8,
-        "K": 6.8
-      },
-      "ranks": {
         "pass": 7,
-        "rush": 22,
+        "rush": 24,
         "overall": 13,
-        "QB": 20,
-        "RB": 23,
-        "WR": 6,
-        "TE": 21,
-        "K": 6
+        "QB": 26,
+        "RB": 13,
+        "WR": 14,
+        "TE": 16,
+        "K": 9
       },
       "tiers": {
         "pass": "tough",
@@ -539,39 +539,39 @@
       },
       "last_4": {
         "games": 3,
-        "pass_yds_allowed": 266.7,
-        "rush_yds_allowed": 70.7,
+        "pass_yds_allowed": 250,
+        "rush_yds_allowed": 124.3,
         "fantasy_points_allowed": {
-          "QB": 14.1,
-          "RB": 18.5,
-          "WR": 32.7,
-          "TE": 16,
-          "K": 6
+          "QB": 21.1,
+          "RB": 24.4,
+          "WR": 34.3,
+          "TE": 15.7,
+          "K": 7.7
         }
       }
     },
     "MIA": {
-      "games": 14,
-      "pass_yds_allowed": 225.8,
-      "pass_td_allowed": 1.9,
-      "rush_yds_allowed": 117.4,
+      "games": 15,
+      "pass_yds_allowed": 224.9,
+      "pass_td_allowed": 1.8,
+      "rush_yds_allowed": 115.8,
       "rush_td_allowed": 0.9,
-      "total_yds_allowed": 343.2,
+      "total_yds_allowed": 340.7,
       "fantasy_points_allowed": {
-        "QB": 17.4,
-        "RB": 24.9,
-        "WR": 30.3,
-        "TE": 12.9,
-        "K": 9.8
+        "QB": 17.6,
+        "RB": 24,
+        "WR": 30.1,
+        "TE": 13.1,
+        "K": 9.7
       },
       "ranks": {
-        "pass": 9,
-        "rush": 17,
+        "pass": 11,
+        "rush": 16,
         "overall": 14,
-        "QB": 19,
-        "RB": 26,
-        "WR": 11,
-        "TE": 17,
+        "QB": 21,
+        "RB": 24,
+        "WR": 10,
+        "TE": 18,
         "K": 27
       },
       "tiers": {
@@ -581,40 +581,40 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 240.8,
-        "rush_yds_allowed": 120.5,
+        "pass_yds_allowed": 233.2,
+        "rush_yds_allowed": 126,
         "fantasy_points_allowed": {
-          "QB": 20.2,
-          "RB": 24.6,
-          "WR": 39.2,
-          "TE": 6.4,
-          "K": 10.5
+          "QB": 21.8,
+          "RB": 24.8,
+          "WR": 39,
+          "TE": 7.8,
+          "K": 10
         }
       }
     },
     "BAL": {
-      "games": 14,
-      "pass_yds_allowed": 244.4,
+      "games": 15,
+      "pass_yds_allowed": 243.5,
       "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 102.1,
-      "rush_td_allowed": 1.2,
-      "total_yds_allowed": 346.5,
+      "rush_yds_allowed": 100.7,
+      "rush_td_allowed": 1.1,
+      "total_yds_allowed": 344.2,
       "fantasy_points_allowed": {
-        "QB": 18.5,
-        "RB": 19.9,
-        "WR": 33.9,
-        "TE": 15.1,
-        "K": 9.9
+        "QB": 18.3,
+        "RB": 19.5,
+        "WR": 33.6,
+        "TE": 15,
+        "K": 9.8
       },
       "ranks": {
-        "pass": 25,
-        "rush": 10,
+        "pass": 24,
+        "rush": 8,
         "overall": 15,
         "QB": 25,
-        "RB": 8,
-        "WR": 22,
-        "TE": 24,
-        "K": 29
+        "RB": 7,
+        "WR": 20,
+        "TE": 25,
+        "K": 28
       },
       "tiers": {
         "pass": "easy",
@@ -623,56 +623,14 @@
       },
       "last_4": {
         "games": 3,
-        "pass_yds_allowed": 287,
-        "rush_yds_allowed": 75,
+        "pass_yds_allowed": 249,
+        "rush_yds_allowed": 77,
         "fantasy_points_allowed": {
-          "QB": 23,
-          "RB": 15.8,
-          "WR": 40.5,
-          "TE": 18.7,
-          "K": 9
-        }
-      }
-    },
-    "NE": {
-      "games": 14,
-      "pass_yds_allowed": 238.4,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 112.1,
-      "rush_td_allowed": 1.1,
-      "total_yds_allowed": 350.5,
-      "fantasy_points_allowed": {
-        "QB": 15.3,
-        "RB": 22.2,
-        "WR": 34.2,
-        "TE": 10.7,
-        "K": 7.9
-      },
-      "ranks": {
-        "pass": 16,
-        "rush": 15,
-        "overall": 16,
-        "QB": 11,
-        "RB": 19,
-        "WR": 24,
-        "TE": 9,
-        "K": 12
-      },
-      "tiers": {
-        "pass": "average",
-        "rush": "average",
-        "overall": "average"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 193,
-        "rush_yds_allowed": 127.2,
-        "fantasy_points_allowed": {
-          "QB": 9.1,
-          "RB": 23.4,
-          "WR": 22.1,
-          "TE": 11.7,
-          "K": 6.2
+          "QB": 19.7,
+          "RB": 15.5,
+          "WR": 34.9,
+          "TE": 18.4,
+          "K": 6.3
         }
       }
     },
@@ -692,11 +650,11 @@
       },
       "ranks": {
         "pass": 31,
-        "rush": 5,
-        "overall": 17,
-        "QB": 31,
-        "RB": 13,
-        "WR": 27,
+        "rush": 6,
+        "overall": 16,
+        "QB": 32,
+        "RB": 15,
+        "WR": 26,
         "TE": 32,
         "K": 1
       },
@@ -706,125 +664,41 @@
         "overall": "average"
       },
       "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 279,
-        "rush_yds_allowed": 86.8,
+        "games": 3,
+        "pass_yds_allowed": 257,
+        "rush_yds_allowed": 67,
         "fantasy_points_allowed": {
-          "QB": 19,
-          "RB": 27.6,
-          "WR": 40.6,
-          "TE": 13.8,
-          "K": 6.5
-        }
-      }
-    },
-    "BUF": {
-      "games": 14,
-      "pass_yds_allowed": 251.5,
-      "pass_td_allowed": 1.5,
-      "rush_yds_allowed": 100.4,
-      "rush_td_allowed": 0.9,
-      "total_yds_allowed": 351.9,
-      "fantasy_points_allowed": {
-        "QB": 16.7,
-        "RB": 22.5,
-        "WR": 33.3,
-        "TE": 12.6,
-        "K": 7.9
-      },
-      "ranks": {
-        "pass": 27,
-        "rush": 8,
-        "overall": 18,
-        "QB": 13,
-        "RB": 22,
-        "WR": 19,
-        "TE": 15,
-        "K": 12
-      },
-      "tiers": {
-        "pass": "easy",
-        "rush": "tough",
-        "overall": "average"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 278,
-        "rush_yds_allowed": 116.5,
-        "fantasy_points_allowed": {
-          "QB": 22.7,
-          "RB": 22.3,
-          "WR": 36,
-          "TE": 15.1,
-          "K": 7
-        }
-      }
-    },
-    "DEN": {
-      "games": 14,
-      "pass_yds_allowed": 229.6,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 124.1,
-      "rush_td_allowed": 0.5,
-      "total_yds_allowed": 353.7,
-      "fantasy_points_allowed": {
-        "QB": 16.9,
-        "RB": 22.4,
-        "WR": 26,
-        "TE": 16.2,
-        "K": 8.6
-      },
-      "ranks": {
-        "pass": 12,
-        "rush": 24,
-        "overall": 19,
-        "QB": 15,
-        "RB": 21,
-        "WR": 3,
-        "TE": 28,
-        "K": 17
-      },
-      "tiers": {
-        "pass": "average",
-        "rush": "easy",
-        "overall": "average"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 174.8,
-        "rush_yds_allowed": 119,
-        "fantasy_points_allowed": {
-          "QB": 15.5,
-          "RB": 17.2,
-          "WR": 21,
-          "TE": 10.9,
-          "K": 11.8
+          "QB": 16.9,
+          "RB": 18.8,
+          "WR": 41,
+          "TE": 14.3,
+          "K": 6
         }
       }
     },
     "CHI": {
-      "games": 14,
-      "pass_yds_allowed": 243.9,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 111.9,
+      "games": 15,
+      "pass_yds_allowed": 245.7,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 106.6,
       "rush_td_allowed": 0.9,
-      "total_yds_allowed": 355.8,
+      "total_yds_allowed": 352.3,
       "fantasy_points_allowed": {
-        "QB": 18,
-        "RB": 21.7,
-        "WR": 33.5,
-        "TE": 10.3,
-        "K": 6.3
+        "QB": 17.8,
+        "RB": 20.6,
+        "WR": 34.7,
+        "TE": 10.2,
+        "K": 6.4
       },
       "ranks": {
-        "pass": 22,
-        "rush": 14,
-        "overall": 20,
+        "pass": 25,
+        "rush": 12,
+        "overall": 17,
         "QB": 22,
-        "RB": 17,
-        "WR": 21,
+        "RB": 12,
+        "WR": 24,
         "TE": 5,
-        "K": 4
+        "K": 5
       },
       "tiers": {
         "pass": "easy",
@@ -833,40 +707,124 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 268.2,
-        "rush_yds_allowed": 156.5,
+        "pass_yds_allowed": 257.5,
+        "rush_yds_allowed": 103.2,
         "fantasy_points_allowed": {
-          "QB": 19.3,
-          "RB": 25.8,
-          "WR": 40.7,
-          "TE": 8.9,
-          "K": 8
+          "QB": 19.1,
+          "RB": 14.3,
+          "WR": 44.6,
+          "TE": 7,
+          "K": 7.8
+        }
+      }
+    },
+    "BUF": {
+      "games": 15,
+      "pass_yds_allowed": 255.5,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 97.9,
+      "rush_td_allowed": 0.9,
+      "total_yds_allowed": 353.4,
+      "fantasy_points_allowed": {
+        "QB": 16.8,
+        "RB": 22.4,
+        "WR": 34.3,
+        "TE": 11.8,
+        "K": 8.2
+      },
+      "ranks": {
+        "pass": 29,
+        "rush": 7,
+        "overall": 18,
+        "QB": 17,
+        "RB": 20,
+        "WR": 22,
+        "TE": 13,
+        "K": 16
+      },
+      "tiers": {
+        "pass": "easy",
+        "rush": "tough",
+        "overall": "average"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 312.2,
+        "rush_yds_allowed": 113.8,
+        "fantasy_points_allowed": {
+          "QB": 25.5,
+          "RB": 22.7,
+          "WR": 45.4,
+          "TE": 11,
+          "K": 9.5
+        }
+      }
+    },
+    "DEN": {
+      "games": 15,
+      "pass_yds_allowed": 233.7,
+      "pass_td_allowed": 1.7,
+      "rush_yds_allowed": 121.3,
+      "rush_td_allowed": 0.5,
+      "total_yds_allowed": 355,
+      "fantasy_points_allowed": {
+        "QB": 17.5,
+        "RB": 22.1,
+        "WR": 26.9,
+        "TE": 16.3,
+        "K": 8.5
+      },
+      "ranks": {
+        "pass": 13,
+        "rush": 22,
+        "overall": 19,
+        "QB": 20,
+        "RB": 18,
+        "WR": 4,
+        "TE": 29,
+        "K": 18
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "easy",
+        "overall": "average"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 212,
+        "rush_yds_allowed": 110.2,
+        "fantasy_points_allowed": {
+          "QB": 19.6,
+          "RB": 19,
+          "WR": 24.4,
+          "TE": 15.2,
+          "K": 10.8
         }
       }
     },
     "IND": {
-      "games": 14,
-      "pass_yds_allowed": 227.2,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 130.9,
+      "games": 15,
+      "pass_yds_allowed": 220.3,
+      "pass_td_allowed": 1.7,
+      "rush_yds_allowed": 134.8,
       "rush_td_allowed": 0.9,
-      "total_yds_allowed": 358.1,
+      "total_yds_allowed": 355.1,
       "fantasy_points_allowed": {
-        "QB": 17,
-        "RB": 21.6,
-        "WR": 31.8,
-        "TE": 13.1,
-        "K": 9.1
+        "QB": 17.4,
+        "RB": 22.7,
+        "WR": 31.3,
+        "TE": 13.2,
+        "K": 9.4
       },
       "ranks": {
-        "pass": 10,
-        "rush": 28,
-        "overall": 21,
-        "QB": 16,
-        "RB": 16,
-        "WR": 15,
+        "pass": 9,
+        "rush": 30,
+        "overall": 20,
+        "QB": 19,
+        "RB": 22,
+        "WR": 13,
         "TE": 20,
-        "K": 19
+        "K": 24
       },
       "tiers": {
         "pass": "tough",
@@ -875,82 +833,82 @@
       },
       "last_4": {
         "games": 3,
-        "pass_yds_allowed": 211,
-        "rush_yds_allowed": 121,
+        "pass_yds_allowed": 163,
+        "rush_yds_allowed": 138.7,
         "fantasy_points_allowed": {
-          "QB": 13.8,
-          "RB": 11.5,
-          "WR": 36.1,
-          "TE": 12,
-          "K": 6
+          "QB": 14.9,
+          "RB": 21,
+          "WR": 26.3,
+          "TE": 15.2,
+          "K": 7
         }
       }
     },
-    "ARI": {
-      "games": 14,
-      "pass_yds_allowed": 233.4,
-      "pass_td_allowed": 2.1,
-      "rush_yds_allowed": 124.9,
-      "rush_td_allowed": 1.2,
-      "total_yds_allowed": 358.3,
+    "NE": {
+      "games": 15,
+      "pass_yds_allowed": 242.2,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 116.5,
+      "rush_td_allowed": 1.1,
+      "total_yds_allowed": 358.7,
       "fantasy_points_allowed": {
-        "QB": 19.1,
-        "RB": 23.4,
-        "WR": 31.7,
-        "TE": 17,
-        "K": 9.1
+        "QB": 15.9,
+        "RB": 22.5,
+        "WR": 35.3,
+        "TE": 10.7,
+        "K": 8.1
       },
       "ranks": {
-        "pass": 15,
-        "rush": 25,
-        "overall": 22,
-        "QB": 27,
-        "RB": 24,
-        "WR": 14,
-        "TE": 30,
-        "K": 19
+        "pass": 22,
+        "rush": 17,
+        "overall": 21,
+        "QB": 11,
+        "RB": 21,
+        "WR": 26,
+        "TE": 8,
+        "K": 11
       },
       "tiers": {
-        "pass": "average",
-        "rush": "easy",
-        "overall": "easy"
+        "pass": "easy",
+        "rush": "average",
+        "overall": "average"
       },
       "last_4": {
-        "games": 3,
-        "pass_yds_allowed": 206,
-        "rush_yds_allowed": 110.7,
+        "games": 4,
+        "pass_yds_allowed": 221.8,
+        "rush_yds_allowed": 136.2,
         "fantasy_points_allowed": {
-          "QB": 11.5,
-          "RB": 26.7,
-          "WR": 28,
-          "TE": 15.6,
-          "K": 10
+          "QB": 14.3,
+          "RB": 23.6,
+          "WR": 28.9,
+          "TE": 14.3,
+          "K": 7.8
         }
       }
     },
     "WAS": {
-      "games": 14,
-      "pass_yds_allowed": 259.9,
-      "pass_td_allowed": 1.9,
-      "rush_yds_allowed": 101,
+      "games": 15,
+      "pass_yds_allowed": 258,
+      "pass_td_allowed": 1.8,
+      "rush_yds_allowed": 102.5,
       "rush_td_allowed": 0.7,
-      "total_yds_allowed": 360.9,
+      "total_yds_allowed": 360.5,
       "fantasy_points_allowed": {
-        "QB": 18.4,
-        "RB": 19.7,
-        "WR": 34.5,
-        "TE": 18.3,
-        "K": 8.3
+        "QB": 18.1,
+        "RB": 19.9,
+        "WR": 34,
+        "TE": 17.7,
+        "K": 8.1
       },
       "ranks": {
         "pass": 30,
-        "rush": 9,
-        "overall": 23,
+        "rush": 10,
+        "overall": 22,
         "QB": 24,
-        "RB": 7,
-        "WR": 25,
+        "RB": 9,
+        "WR": 21,
         "TE": 31,
-        "K": 16
+        "K": 11
       },
       "tiers": {
         "pass": "easy",
@@ -959,40 +917,40 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 253,
-        "rush_yds_allowed": 112.5,
+        "pass_yds_allowed": 269.8,
+        "rush_yds_allowed": 105.8,
         "fantasy_points_allowed": {
-          "QB": 17.3,
-          "RB": 17.9,
-          "WR": 39.1,
-          "TE": 13.3,
-          "K": 7.8
+          "QB": 19.2,
+          "RB": 18.1,
+          "WR": 42.1,
+          "TE": 10.9,
+          "K": 8
         }
       }
     },
     "ATL": {
-      "games": 14,
-      "pass_yds_allowed": 243.8,
+      "games": 15,
+      "pass_yds_allowed": 241.7,
       "pass_td_allowed": 1.7,
-      "rush_yds_allowed": 117.4,
+      "rush_yds_allowed": 120.1,
       "rush_td_allowed": 1.1,
-      "total_yds_allowed": 361.2,
+      "total_yds_allowed": 361.8,
       "fantasy_points_allowed": {
-        "QB": 17.5,
-        "RB": 25.9,
-        "WR": 33.9,
-        "TE": 12.5,
-        "K": 7.3
+        "QB": 17.2,
+        "RB": 25.6,
+        "WR": 34.4,
+        "TE": 12.1,
+        "K": 7.9
       },
       "ranks": {
-        "pass": 20,
-        "rush": 17,
-        "overall": 24,
-        "QB": 20,
-        "RB": 29,
-        "WR": 22,
+        "pass": 21,
+        "rush": 21,
+        "overall": 23,
+        "QB": 18,
+        "RB": 28,
+        "WR": 23,
         "TE": 14,
-        "K": 7
+        "K": 10
       },
       "tiers": {
         "pass": "average",
@@ -1001,165 +959,165 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 223.5,
-        "rush_yds_allowed": 113,
+        "pass_yds_allowed": 230,
+        "rush_yds_allowed": 125.8,
         "fantasy_points_allowed": {
-          "QB": 13.7,
-          "RB": 26.4,
-          "WR": 29.9,
-          "TE": 12.6,
-          "K": 6
+          "QB": 14.9,
+          "RB": 25.1,
+          "WR": 34.4,
+          "TE": 8.8,
+          "K": 9
         }
       }
     },
     "LAC": {
-      "games": 14,
-      "pass_yds_allowed": 243.8,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 118.2,
+      "games": 15,
+      "pass_yds_allowed": 243.1,
+      "pass_td_allowed": 1.5,
+      "rush_yds_allowed": 119.7,
       "rush_td_allowed": 1.3,
-      "total_yds_allowed": 362,
+      "total_yds_allowed": 362.8,
       "fantasy_points_allowed": {
-        "QB": 16.8,
+        "QB": 16,
         "RB": 25.8,
-        "WR": 32.3,
-        "TE": 12.4,
-        "K": 9.4
+        "WR": 32.8,
+        "TE": 11.7,
+        "K": 9.3
       },
       "ranks": {
-        "pass": 20,
-        "rush": 19,
-        "overall": 25,
-        "QB": 14,
-        "RB": 28,
-        "WR": 17,
-        "TE": 13,
-        "K": 25
+        "pass": 23,
+        "rush": 20,
+        "overall": 24,
+        "QB": 13,
+        "RB": 29,
+        "WR": 18,
+        "TE": 12,
+        "K": 19
       },
       "tiers": {
-        "pass": "average",
+        "pass": "easy",
         "rush": "average",
         "overall": "easy"
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 263,
-        "rush_yds_allowed": 125.5,
+        "pass_yds_allowed": 274.2,
+        "rush_yds_allowed": 122.8,
         "fantasy_points_allowed": {
-          "QB": 18.5,
-          "RB": 31.4,
-          "WR": 25,
-          "TE": 15.6,
-          "K": 8.5
+          "QB": 16.3,
+          "RB": 26.4,
+          "WR": 30.8,
+          "TE": 11.3,
+          "K": 9.2
         }
       }
     },
-    "CIN": {
-      "games": 14,
-      "pass_yds_allowed": 247.9,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 125.7,
-      "rush_td_allowed": 0.9,
-      "total_yds_allowed": 373.6,
+    "ARI": {
+      "games": 15,
+      "pass_yds_allowed": 237.3,
+      "pass_td_allowed": 2.2,
+      "rush_yds_allowed": 126.7,
+      "rush_td_allowed": 1.3,
+      "total_yds_allowed": 364,
       "fantasy_points_allowed": {
-        "QB": 18,
-        "RB": 20.5,
-        "WR": 32.2,
-        "TE": 15.3,
-        "K": 8.6
+        "QB": 19.5,
+        "RB": 24.5,
+        "WR": 31.9,
+        "TE": 16.9,
+        "K": 9.4
       },
       "ranks": {
-        "pass": 26,
-        "rush": 26,
-        "overall": 26,
-        "QB": 22,
-        "RB": 10,
+        "pass": 18,
+        "rush": 25,
+        "overall": 25,
+        "QB": 30,
+        "RB": 25,
         "WR": 16,
-        "TE": 25,
-        "K": 17
+        "TE": 30,
+        "K": 24
       },
       "tiers": {
-        "pass": "easy",
+        "pass": "average",
         "rush": "easy",
         "overall": "easy"
       },
       "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 261.8,
-        "rush_yds_allowed": 123.8,
+        "games": 3,
+        "pass_yds_allowed": 250.3,
+        "rush_yds_allowed": 134.3,
         "fantasy_points_allowed": {
-          "QB": 20,
-          "RB": 19.9,
-          "WR": 37,
-          "TE": 15.8,
-          "K": 7.8
+          "QB": 17.4,
+          "RB": 32.2,
+          "WR": 31.8,
+          "TE": 18.6,
+          "K": 10
+        }
+      }
+    },
+    "CAR": {
+      "games": 15,
+      "pass_yds_allowed": 247.7,
+      "pass_td_allowed": 1.4,
+      "rush_yds_allowed": 118.5,
+      "rush_td_allowed": 1.5,
+      "total_yds_allowed": 366.2,
+      "fantasy_points_allowed": {
+        "QB": 16.3,
+        "RB": 26.1,
+        "WR": 36.3,
+        "TE": 11.5,
+        "K": 7.2
+      },
+      "ranks": {
+        "pass": 27,
+        "rush": 18,
+        "overall": 26,
+        "QB": 15,
+        "RB": 30,
+        "WR": 30,
+        "TE": 10,
+        "K": 7
+      },
+      "tiers": {
+        "pass": "easy",
+        "rush": "average",
+        "overall": "easy"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 289,
+        "rush_yds_allowed": 85.2,
+        "fantasy_points_allowed": {
+          "QB": 18.2,
+          "RB": 17.8,
+          "WR": 45.2,
+          "TE": 8.6,
+          "K": 6.8
         }
       }
     },
     "PHI": {
-      "games": 14,
-      "pass_yds_allowed": 243.9,
+      "games": 15,
+      "pass_yds_allowed": 235.2,
       "pass_td_allowed": 1.7,
-      "rush_yds_allowed": 132,
-      "rush_td_allowed": 1,
-      "total_yds_allowed": 375.9,
+      "rush_yds_allowed": 132.7,
+      "rush_td_allowed": 0.9,
+      "total_yds_allowed": 367.9,
       "fantasy_points_allowed": {
-        "QB": 19.5,
-        "RB": 21.1,
-        "WR": 39,
-        "TE": 10.2,
-        "K": 10.9
+        "QB": 19.2,
+        "RB": 20.9,
+        "WR": 38.1,
+        "TE": 10,
+        "K": 10.4
       },
       "ranks": {
-        "pass": 22,
+        "pass": 14,
         "rush": 29,
         "overall": 27,
-        "QB": 28,
-        "RB": 13,
+        "QB": 27,
+        "RB": 14,
         "WR": 31,
         "TE": 4,
-        "K": 32
-      },
-      "tiers": {
-        "pass": "easy",
-        "rush": "easy",
-        "overall": "easy"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 259.2,
-        "rush_yds_allowed": 160.8,
-        "fantasy_points_allowed": {
-          "QB": 22.6,
-          "RB": 26,
-          "WR": 42.4,
-          "TE": 8.8,
-          "K": 11.8
-        }
-      }
-    },
-    "NO": {
-      "games": 14,
-      "pass_yds_allowed": 242.1,
-      "pass_td_allowed": 1.6,
-      "rush_yds_allowed": 133.9,
-      "rush_td_allowed": 1.4,
-      "total_yds_allowed": 376,
-      "fantasy_points_allowed": {
-        "QB": 17.2,
-        "RB": 27.9,
-        "WR": 29.7,
-        "TE": 15,
-        "K": 10.5
-      },
-      "ranks": {
-        "pass": 19,
-        "rush": 30,
-        "overall": 28,
-        "QB": 17,
-        "RB": 32,
-        "WR": 8,
-        "TE": 23,
         "K": 31
       },
       "tiers": {
@@ -1169,40 +1127,82 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 241,
-        "rush_yds_allowed": 140.2,
+        "pass_yds_allowed": 215,
+        "rush_yds_allowed": 158.5,
         "fantasy_points_allowed": {
-          "QB": 18.7,
-          "RB": 27.7,
-          "WR": 32.8,
-          "TE": 12.6,
-          "K": 11.8
+          "QB": 19.7,
+          "RB": 21.4,
+          "WR": 37.5,
+          "TE": 10.3,
+          "K": 10.5
         }
       }
     },
-    "CAR": {
-      "games": 14,
-      "pass_yds_allowed": 252.7,
+    "NO": {
+      "games": 15,
+      "pass_yds_allowed": 235.7,
       "pass_td_allowed": 1.5,
-      "rush_yds_allowed": 123.4,
-      "rush_td_allowed": 1.6,
-      "total_yds_allowed": 376.1,
+      "rush_yds_allowed": 136.1,
+      "rush_td_allowed": 1.3,
+      "total_yds_allowed": 371.8,
       "fantasy_points_allowed": {
-        "QB": 17.2,
-        "RB": 27.3,
-        "WR": 37.2,
-        "TE": 11.9,
-        "K": 7.8
+        "QB": 16,
+        "RB": 28,
+        "WR": 28.8,
+        "TE": 14.2,
+        "K": 10.7
       },
       "ranks": {
-        "pass": 28,
-        "rush": 23,
+        "pass": 15,
+        "rush": 31,
+        "overall": 28,
+        "QB": 13,
+        "RB": 32,
+        "WR": 7,
+        "TE": 22,
+        "K": 32
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "easy",
+        "overall": "easy"
+      },
+      "last_4": {
+        "games": 4,
+        "pass_yds_allowed": 242.2,
+        "rush_yds_allowed": 150.5,
+        "fantasy_points_allowed": {
+          "QB": 14,
+          "RB": 32.4,
+          "WR": 32.2,
+          "TE": 10.9,
+          "K": 13.2
+        }
+      }
+    },
+    "CIN": {
+      "games": 15,
+      "pass_yds_allowed": 245.7,
+      "pass_td_allowed": 1.4,
+      "rush_yds_allowed": 128.9,
+      "rush_td_allowed": 0.9,
+      "total_yds_allowed": 374.6,
+      "fantasy_points_allowed": {
+        "QB": 17.9,
+        "RB": 20.3,
+        "WR": 31.5,
+        "TE": 15.7,
+        "K": 8.3
+      },
+      "ranks": {
+        "pass": 25,
+        "rush": 26,
         "overall": 29,
-        "QB": 17,
-        "RB": 30,
-        "WR": 30,
-        "TE": 11,
-        "K": 11
+        "QB": 23,
+        "RB": 10,
+        "WR": 15,
+        "TE": 28,
+        "K": 17
       },
       "tiers": {
         "pass": "easy",
@@ -1211,39 +1211,39 @@
       },
       "last_4": {
         "games": 4,
-        "pass_yds_allowed": 325.2,
-        "rush_yds_allowed": 113.8,
+        "pass_yds_allowed": 256,
+        "rush_yds_allowed": 145.2,
         "fantasy_points_allowed": {
-          "QB": 21,
-          "RB": 25.1,
-          "WR": 49.3,
-          "TE": 11.5,
-          "K": 7
+          "QB": 20.9,
+          "RB": 20.2,
+          "WR": 33,
+          "TE": 20.7,
+          "K": 8
         }
       }
     },
     "LV": {
-      "games": 14,
-      "pass_yds_allowed": 255.1,
-      "pass_td_allowed": 2.1,
-      "rush_yds_allowed": 134.1,
-      "rush_td_allowed": 1.4,
-      "total_yds_allowed": 389.2,
+      "games": 15,
+      "pass_yds_allowed": 253.1,
+      "pass_td_allowed": 2,
+      "rush_yds_allowed": 129.5,
+      "rush_td_allowed": 1.3,
+      "total_yds_allowed": 382.6,
       "fantasy_points_allowed": {
-        "QB": 20.1,
-        "RB": 24.8,
-        "WR": 35.6,
-        "TE": 15.9,
-        "K": 7.4
+        "QB": 19.3,
+        "RB": 24.5,
+        "WR": 35.2,
+        "TE": 14.9,
+        "K": 7.3
       },
       "ranks": {
-        "pass": 29,
-        "rush": 31,
+        "pass": 28,
+        "rush": 28,
         "overall": 30,
-        "QB": 30,
+        "QB": 28,
         "RB": 25,
-        "WR": 28,
-        "TE": 27,
+        "WR": 25,
+        "TE": 24,
         "K": 8
       },
       "tiers": {
@@ -1253,82 +1253,40 @@
       },
       "last_4": {
         "games": 3,
-        "pass_yds_allowed": 289.3,
-        "rush_yds_allowed": 84,
+        "pass_yds_allowed": 274.3,
+        "rush_yds_allowed": 80.3,
         "fantasy_points_allowed": {
-          "QB": 23.7,
-          "RB": 19.2,
-          "WR": 43.8,
-          "TE": 13.6,
-          "K": 7.3
+          "QB": 20.7,
+          "RB": 21.1,
+          "WR": 41.8,
+          "TE": 10.2,
+          "K": 6.7
         }
       }
     },
     "TEN": {
-      "games": 14,
-      "pass_yds_allowed": 270.6,
-      "pass_td_allowed": 1.4,
-      "rush_yds_allowed": 120.4,
+      "games": 15,
+      "pass_yds_allowed": 268.6,
+      "pass_td_allowed": 1.3,
+      "rush_yds_allowed": 122.1,
       "rush_td_allowed": 1.7,
-      "total_yds_allowed": 391,
+      "total_yds_allowed": 390.7,
       "fantasy_points_allowed": {
-        "QB": 20.6,
-        "RB": 22.2,
-        "WR": 40.6,
-        "TE": 12,
-        "K": 10.4
+        "QB": 20,
+        "RB": 22.8,
+        "WR": 38.1,
+        "TE": 13.5,
+        "K": 10.3
       },
       "ranks": {
         "pass": 32,
-        "rush": 20,
+        "rush": 23,
         "overall": 31,
-        "QB": 32,
-        "RB": 19,
-        "WR": 32,
-        "TE": 12,
-        "K": 30
-      },
-      "tiers": {
-        "pass": "easy",
-        "rush": "average",
-        "overall": "easy"
-      },
-      "last_4": {
-        "games": 4,
-        "pass_yds_allowed": 232.2,
-        "rush_yds_allowed": 104.5,
-        "fantasy_points_allowed": {
-          "QB": 19.6,
-          "RB": 22,
-          "WR": 30.2,
-          "TE": 9.6,
-          "K": 9
-        }
-      }
-    },
-    "DAL": {
-      "games": 14,
-      "pass_yds_allowed": 244.1,
-      "pass_td_allowed": 1.9,
-      "rush_yds_allowed": 152.4,
-      "rush_td_allowed": 1.6,
-      "total_yds_allowed": 396.5,
-      "fantasy_points_allowed": {
-        "QB": 19.8,
-        "RB": 27.7,
-        "WR": 37,
-        "TE": 12.6,
-        "K": 9.8
-      },
-      "ranks": {
-        "pass": 24,
-        "rush": 32,
-        "overall": 32,
-        "QB": 29,
-        "RB": 31,
-        "WR": 29,
-        "TE": 15,
-        "K": 27
+        "QB": 31,
+        "RB": 23,
+        "WR": 31,
+        "TE": 21,
+        "K": 29
       },
       "tiers": {
         "pass": "easy",
@@ -1336,15 +1294,57 @@
         "overall": "easy"
       },
       "last_4": {
-        "games": 3,
-        "pass_yds_allowed": 216,
-        "rush_yds_allowed": 155.3,
+        "games": 4,
+        "pass_yds_allowed": 228,
+        "rush_yds_allowed": 120.2,
         "fantasy_points_allowed": {
-          "QB": 17.3,
-          "RB": 27.4,
-          "WR": 36.2,
-          "TE": 13.2,
-          "K": 9.7
+          "QB": 18.3,
+          "RB": 21.5,
+          "WR": 24.4,
+          "TE": 15.3,
+          "K": 7.8
+        }
+      }
+    },
+    "DAL": {
+      "games": 15,
+      "pass_yds_allowed": 237.3,
+      "pass_td_allowed": 1.9,
+      "rush_yds_allowed": 154,
+      "rush_td_allowed": 1.5,
+      "total_yds_allowed": 391.3,
+      "fantasy_points_allowed": {
+        "QB": 19.4,
+        "RB": 27.8,
+        "WR": 35.9,
+        "TE": 12.4,
+        "K": 10.3
+      },
+      "ranks": {
+        "pass": 18,
+        "rush": 32,
+        "overall": 32,
+        "QB": 29,
+        "RB": 31,
+        "WR": 29,
+        "TE": 15,
+        "K": 29
+      },
+      "tiers": {
+        "pass": "average",
+        "rush": "easy",
+        "overall": "easy"
+      },
+      "last_4": {
+        "games": 3,
+        "pass_yds_allowed": 152.7,
+        "rush_yds_allowed": 191.7,
+        "fantasy_points_allowed": {
+          "QB": 11.6,
+          "RB": 35.4,
+          "WR": 19.7,
+          "TE": 15.8,
+          "K": 11.7
         }
       }
     }
