@@ -1834,6 +1834,8 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -1972,7 +1974,7 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "10228": [
@@ -2304,7 +2306,7 @@
       "date": "2026-12-30",
       "day": "Wed",
       "practice_status": "LP",
-      "status": "QUESTIONABLE"
+      "status": ""
     }
   ],
   "13346": [
@@ -2361,6 +2363,8 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -2373,6 +2377,8 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
+      "practice_status": "LP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -2474,6 +2480,62 @@
       "day": "Wed",
       "practice_status": "FP",
       "status": ""
+    }
+  ],
+  "10857": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "SUSPENDED"
+    }
+  ],
+  "10225": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "OUT"
+    }
+  ],
+  "7553": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "5906": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "13322": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "13299": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "12495": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "7611": [
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "status": "QUESTIONABLE"
     }
   ]
 }
