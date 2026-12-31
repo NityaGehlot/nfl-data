@@ -2899,8 +2899,6 @@
     {
       "date": "2026-12-31",
       "day": "Thu",
-      "practice_status": "LP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -3063,6 +3061,11 @@
       "date": "2026-12-30",
       "day": "Wed",
       "status": "QUESTIONABLE"
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu",
+      "status": "OUT"
     }
   ],
   "13418": [
@@ -3090,7 +3093,7 @@
       "day": "Thu",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "10236": [
@@ -3588,6 +3591,8 @@
     {
       "date": "2026-12-31",
       "day": "Thu",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],

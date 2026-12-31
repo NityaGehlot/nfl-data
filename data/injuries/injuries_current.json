@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:46:08Z",
+  "generated_at": "2026-12-31T18:45:41Z",
   "season": 2026,
   "week": 17,
   "season_type": "regular",
@@ -4377,6 +4377,82 @@
       ]
     },
     {
+      "player_id": "6803",
+      "gsis_id": null,
+      "full_name": "Brandon Aiyuk",
+      "team": "WAS",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": null,
+      "injury": "Lower Body",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-30",
+          "day": "Wed",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-31",
+          "day": "Thu",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
+      "player_id": "8135",
+      "gsis_id": null,
+      "full_name": "Treylon Burks",
+      "team": "WAS",
+      "position": "WR",
+      "status": "OUT",
+      "game_status": null,
+      "practice_status": "DNP",
+      "injury": "Quadriceps",
+      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
+      "notes": null,
+      "injury_start_date": null,
+      "latest_news": {
+        "title": "Treylon Burks (quad) DNP again on Wednesday",
+        "source": "NBC Sports",
+        "published": "2026-12-30",
+        "impact": "slightly_negative",
+        "summary": "Treylon Burks wasn't practicing (quad). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXJzN1pzZF9sR0xUZHNDTDRGODM0ZnBxc3JqR0NJRUJTeGZYelhVVm1PY3MtRXl1SzlJUFVvMVZUN0hUX2RuUUtvX1FHbks4SzZ5aVhyM24xY2RoeEgyUFNNbk5yMkZQM25uVUgxcXdmM0JHc2V0b3k2N3VqVTZ5V3U2Q3E3aGNhLXNRbVM4Z2oxNTdyU3JFUEVhbmQtNmxYVVktcW1nNTFCR1E?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "day": "Tue",
+          "status": "OUT"
+        },
+        {
+          "date": "2026-12-30",
+          "day": "Wed",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "QUESTIONABLE"
+        },
+        {
+          "date": "2026-12-31",
+          "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
+          "status": "OUT"
+        }
+      ]
+    },
+    {
       "player_id": "11648",
       "gsis_id": null,
       "full_name": "Kedon Slovis",
@@ -4423,7 +4499,7 @@
       "latest_news": {
         "title": "Trey McBride (knee) appears on injury report, LP",
         "source": "NBC Sports",
-        "published": "2026-12-30",
+        "published": "2026-12-31",
         "impact": "slightly_negative",
         "summary": "Trey McBride has an injury note (knee). Monitor practice reports before kickoff.",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVW0zeHVBYUJOWmM3ZUYyVDRadWFjYkhTR0g0WGdhYXloOWpsdE1UN3JBazVtTFVLUkFRb29oY1JjM2Jub093ZTdpY092TGdSVzJiZDFlTHdPTVFFUkVKQ3h3MDNhNE1uVlZsQjRMNjY3OGpfNjM0eTJnS0Q1NFlHSHJfNTZ5eFBFTDRvZXhkTzdnZHl3d3hrVUNEek5HQmp1N1V3YkNGNXRqY014MU1DRg?oc=5"
@@ -4676,14 +4752,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": "Soreness",
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Darren Waller returns to Panthers practice",
-        "source": "NBC Sports",
-        "published": "2026-12-30",
-        "impact": "positive",
-        "summary": "Positive health update for Darren Waller. He is trending toward playing.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjVYaVVVRW5jaW9GT1FUcWpna01IVmJaekNPeGpKM1p4TFdJaklWaVRoS1BjTVlNX2FFLUxacms1Y1cwQmZyeWlsdmlfMjg2NnZKcnM3cHFuczVRVjQzX1JVQmJqZWVLdVF3bkM3RWl5dVp6STVPUHdsSUJNWFptNG1hNXdoTWVKY1NYTDBNMWJkOHpUZU9QVkp4SXhmdHhocFcwQzU1UQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-29",
@@ -5387,12 +5455,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Stevenson (knee) limited in first practice of W17",
-        "source": "NBC Sports",
+        "title": "Rhamondre Stevenson listed as limited Wednesday",
+        "source": "Yahoo Sports",
         "published": "2026-12-31",
         "impact": "slightly_negative",
-        "summary": "Rhamondre Stevenson has an injury note (knee). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0tVeVZwWi1yZzdlNlVYa0VHaFhwNGdRRjgySDVOQ3BSODVfUVliWmNyc29ENktPeWV4b2NzNXZfay1XWnYzTk5GUWVrM3hFNTkxaWxXUVpOVTdVZnhBT21CdTZhNjlzV0lwTmRjbExyZEN2bjc5RzdmaVl5QTRKXzVjeU96V0NlaUpBQWlwQ2UyQ0FTSmN2Yjcwa1ZsVUFORnE4N3dIUFFKMng4eHNYallaUQ?oc=5",
+        "summary": "Rhamondre Stevenson has an injury note. Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3FVal93MGd3Wi0zdUhPbzEyc3VvalFaRWI3T0NUa3puaDhSZnFxR0V6YndxTmQtNkZ0UmczOVNxT2JOdDY0ZkMtQ3BmNVhiSkRnSklkQmxGc09GU3otS0kyV1FxWVUtZVVqeTlFRVRZWDVEU280cXl3WmVHdVdCMF8wR1NNaUdUbkpGVDhablRySy1UazZ3ZkxXTWRIQQ?oc=5",
         "practice": "LP"
       },
       "practice_source": "news",
@@ -5607,11 +5675,21 @@
       "position": "WR",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Calf",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "DeVonta Smith DNP with new calf injury Wednesday",
+        "source": "NBC Sports",
+        "published": "2026-12-31",
+        "impact": "negative",
+        "summary": "DeVonta Smith wasn't practicing (calf). That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2NDR1BIc1pZRkd5d3puWnkzNGdmV1ZEUkRtcTJ1WFdvUE1kRDlCNjluV2FObERGQkszRTAxeGEyYlJoSXNHNGlJMnRORWo2NWRKejZVNDRaTFRYTGltU1FZSU9ZNUl3VzNudnh0aTlaNmFLZFUxRldSbjJBOVVHNTByTE00Y0lNQWNXRXVuS3NuR013U21NTVZPZ1Z0LTgwbkRpd2I3NzNIajFDYnJmaHRHM2s?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-30",
@@ -5623,6 +5701,8 @@
         {
           "date": "2026-12-31",
           "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5640,14 +5720,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Will Shipley (abdomen) still out Wednesday",
-        "source": "NBC Sports",
-        "published": "2026-12-31",
-        "impact": "slightly_negative",
-        "summary": "Will Shipley has an injury note (abdomen). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYldjVUNhcVVHYUZyY3FGLWJFV3ZQTXFVNGNPaGkyWlM1WDNhSVpjVVBhZWZQQzFjNlB6SlprazduaUlET2VJMHBQSFRVNG1vRHFSQ014NllvTmlJbWY2VTU2TVBqdEdyN0tkYXp4SklHM1hacVVONXFMOXR6aHlNYTRYSEROYVczRGVYV0prM1pRal9ZQ0Nrd0d2Rk9KcWZNY0NtMi1HNVRCUQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-29",
@@ -5711,21 +5783,19 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": "LP",
+      "practice_status": null,
       "injury": "Knee",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Limited practice for Pat Freiermuth Wednesday",
+        "title": "Arrow Up for Pat Freiermuth Injury Return",
         "source": "Yahoo Sports",
         "published": "2026-12-31",
         "impact": "slightly_negative",
         "summary": "Pat Freiermuth has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSW5XaF9ZcG15Z0l2bUdaSVJIX0RfMjB4VEVsV2h1aFZnaU5rQ0tCZW9JdWhBMnF3TFJXbEJOMnlGRmJvUDJTTGxjZW90U0IycHBuYmNncGoyOXhNWVBuMVNfLXBUSjhMek9PYTBWVllaR1ItaVRrYUxScHpuQVozWHhqRGZrYjZwWVZRdTQ5enE2eHJnZWZBNXpB?oc=5",
-        "practice": "LP"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcHdOaEI3ZmVBZ0I5MmFmZmNmd1RteVJFWnIxbjlIQnJzQk5WSm1TTXBYbUdYZ29rc0VHb1RmRjdxQjZoSmJVdG5GSTF3V1N0YXpudDM5UkFaOVh6d3VFSkE2MlAzNzE1S1VSSnhLMzJQeXFWOWRKMGdWT1BlU0JRNTFjUllOLU9kSk1sTXlVTC0?oc=5"
       },
-      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-29",
@@ -5742,8 +5812,6 @@
         {
           "date": "2026-12-31",
           "day": "Thu",
-          "practice_status": "LP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -5859,14 +5927,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Zach Charbonnet Back At Seahawks Practice After Concussion",
-        "source": "Dallas Hoops Journal",
-        "published": "2026-12-31",
-        "impact": "slightly_negative",
-        "summary": "Zach Charbonnet has an injury note (concussion). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTJwTHNQZHV1TlNTQzI4UDBNdWJwT0ZhaEFVdzFMQmhSV3NOOEVIUmNNZUZkZDJDc0otQm0wMzJWVFRkTm9Jb0tMSy0yM1RJSVVzanBXa1g1X3ZmbUxpMTJpZ0FocDhQT0tXbndnOGo5SjhTd2NnZjBzWG05eDBBaGVuUXV1dkxWblRETjZvQ3JMUVlqNVJHRDB3?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-29",
@@ -6041,12 +6101,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Stefon Diggs Fantasy Injury Update Week 17",
-        "source": "Yahoo Sports",
-        "published": "2026-12-30",
+        "title": "Stefon Diggs Illness Trending in the Right Direction, but Fantasy Value Continues to Decline",
+        "source": "RotoBaller",
+        "published": "2026-12-31",
         "impact": "slightly_negative",
-        "summary": "Stefon Diggs has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmwwb1lZenY0YVJDeGZOVTZPUmVCY1VNUWZHejFLTXFydmZtR3ZZdnlrdm9hVW1WeTZIeDk4UUkyYTh0VVp1ZF8xOWVTQ3AtLTB1enVQczE4eV90VDB6QlhsU3FQWW9uTzVlYnN0bW12QzU5RXFVb080VERFSE1nNHBxYm8xejhzaXlybDNoODc?oc=5"
+        "summary": "Stefon Diggs has an injury note (illness). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOERRMjh4dGxnYjNLZUxqM1pxbEk1VzJnVDFOdGNIOWQ0YTFveUlWU1p0dTBGa3o0enExVWRwNlNsNm1QcFNtYU83Ulc4OGVGM2VHUWtkU1laRVBzUjY2M2h5UV9FTEhlUEUzVURzNHhoN2oxR0l5U05MZW1pZUxGeVlGaDI3bUtGNXc5WjJ1ZnhMQQ?oc=5"
       },
       "history": [
         {
@@ -6064,51 +6124,6 @@
           "date": "2026-12-31",
           "day": "Thu",
           "practice_status": "DNP",
-          "status": "QUESTIONABLE"
-        }
-      ]
-    },
-    {
-      "player_id": "8135",
-      "gsis_id": null,
-      "full_name": "Treylon Burks",
-      "team": "WAS",
-      "position": "WR",
-      "status": "QUESTIONABLE",
-      "game_status": null,
-      "practice_status": "DNP",
-      "injury": "Quadriceps",
-      "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
-      "notes": null,
-      "injury_start_date": null,
-      "latest_news": {
-        "title": "Treylon Burks (quad) DNP again on Wednesday",
-        "source": "NBC Sports",
-        "published": "2026-12-30",
-        "impact": "slightly_negative",
-        "summary": "Treylon Burks wasn't practicing (quad). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXJzN1pzZF9sR0xUZHNDTDRGODM0ZnBxc3JqR0NJRUJTeGZYelhVVm1PY3MtRXl1SzlJUFVvMVZUN0hUX2RuUUtvX1FHbks4SzZ5aVhyM24xY2RoeEgyUFNNbk5yMkZQM25uVUgxcXdmM0JHc2V0b3k2N3VqVTZ5V3U2Q3E3aGNhLXNRbVM4Z2oxNTdyU3JFUEVhbmQtNmxYVVktcW1nNTFCR1E?oc=5",
-        "practice": "DNP"
-      },
-      "practice_source": "news",
-      "history": [
-        {
-          "date": "2026-12-29",
-          "day": "Tue",
-          "status": "OUT"
-        },
-        {
-          "date": "2026-12-30",
-          "day": "Wed",
-          "practice_status": "DNP",
-          "practice_source": "news",
-          "status": "QUESTIONABLE"
-        },
-        {
-          "date": "2026-12-31",
-          "day": "Thu",
-          "practice_status": "DNP",
-          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
