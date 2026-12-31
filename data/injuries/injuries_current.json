@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:46:04Z",
+  "generated_at": "2026-12-31T12:45:55Z",
   "season": 2026,
   "week": 17,
   "season_type": "regular",
@@ -4716,11 +4716,21 @@
       "position": "TE",
       "status": "QUESTIONABLE",
       "game_status": null,
-      "practice_status": null,
+      "practice_status": "DNP",
       "injury": "Abdomen",
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Sam Roush Deemed DNP due to kidney issue",
+        "source": "Fantasy Footballers Podcast",
+        "published": "2026-12-30",
+        "impact": "slightly_negative",
+        "summary": "Sam Roush wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNksyaEVubGlzMjZPVjBzZjFGQ19nMzUtb0dEWEN0WGltTC1VeERwakwxNndsbnJwa2wteURjeVNlVUpiNTBuLXBXSVBEbVNnWkRraDFQNnNKamFQeVYzSkhtakNEdzRJdHBQU3ZpeDF3QmU2N0p3V0kxbDJRUE5JX1o1UzQ3SDdtMlBBWmhKUXFjbHJIdGc?oc=5",
+        "practice": "DNP"
+      },
+      "practice_source": "news",
       "history": [
         {
           "date": "2026-12-30",
@@ -4732,6 +4742,8 @@
         {
           "date": "2026-12-31",
           "day": "Thu",
+          "practice_status": "DNP",
+          "practice_source": "news",
           "status": "QUESTIONABLE"
         }
       ]
@@ -4919,12 +4931,12 @@
       "notes": null,
       "injury_start_date": null,
       "latest_news": {
-        "title": "Brian Thomas (hamstring) DNP on Tuesday",
-        "source": "NBC Sports",
-        "published": "2026-12-30",
+        "title": "Brian Thomas Jr. Misses Practice Again on Wednesday - NFL News | Fantasy Football",
+        "source": "RotoBaller",
+        "published": "2026-12-31",
         "impact": "slightly_negative",
-        "summary": "Brian Thomas Jr. wasn't practicing (hamstring). That's a bad sign for this week: check the final injury report on Friday before you start him.",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVNPNXNmT1pzQUlXRHoycXZTVHBZTEtDMkJDR3NsN0NMeE5RVGt5bHZZSE12TlV2TW5WUmZuWXFMeElNdjJqYXBxNl9iRmd1MXZWNUhEYm1ZUUp4OGQ0Q2c5algwUEhTandNUGdTS2R1WUF1RzNucGJ0UzEzTnB5VFJHMWpQeGNXRjZZRjhvTkpkUVVsQk42Ukh4UFpIeW1vQ3FRalRn?oc=5",
+        "summary": "Brian Thomas Jr. wasn't practicing. That's a bad sign for this week: check the final injury report on Friday before you start him.",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVU1IN283dy16NnRQOFFrUlV6U3puSDZuNmJfcko1TXpmUEJ2b01xMHZUa3pkOTRLUnViSlJrb09OWmdjSnY4UHA4WHd0QXBLTWhLcm9qVklaUkRjYk85WGN1VS1TTVRfSlMtTDFNdG9iUE51S1IwVDc1RVZ2STNfUHZlU1pYWkIxWlktQUNhSjF0MGR0OWg2enJJeE0?oc=5",
         "practice": "DNP"
       },
       "practice_source": "news",
@@ -5065,6 +5077,14 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
+      "latest_news": {
+        "title": "Xavier Worthy shoulder injury news clouds $17M Chiefs decision",
+        "source": "Lyndy's Sports Annuals",
+        "published": "2026-12-31",
+        "impact": "slightly_negative",
+        "summary": "Xavier Worthy has an injury note (shoulder). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbFNTQXdPSm02WnliYjc1dGhuNjdKbkQ5U0RGZURZQmE1NEZhWDBNb1pMTl8wLWNaOGFzS3ZDVXJkTWVXclJwS3Vtc294cHZJcjRZZExkdTNLaldIZFgwLXJXV084WFlnNk03amwzeC0weGx1dk1hOWZYRWZqRVRQVVlnRUN4dEtBcXZJR2JXM0tOU05oQ0MySDBUOW41T2IyRDZFbkRHalNBMEpzeWc?oc=5"
+      },
       "history": [
         {
           "date": "2026-12-29",
@@ -5144,7 +5164,7 @@
       "latest_news": {
         "title": "Colby Parkinson (hip) limited on Wednesday",
         "source": "NBC Sports",
-        "published": "2026-12-30",
+        "published": "2026-12-31",
         "impact": "slightly_negative",
         "summary": "Colby Parkinson has an injury note (hip). Monitor practice reports before kickoff.",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0FiMU1oNTlJcWZ1VFZqMWo2ODNnSGJtUnFyX3c3NWpzSmFXWk1ILXpiSy1KaGVqZWxwUl9vdmktc1JwX3BEUktYajYtRVFEUWlKSkhLZURhSGlLTkdxcnhSMUNCYy1EMlBqdHNUNDgtbEJ5cVlXZV9mcXR6R2dxa1RjZUdaZFdvTDZWeXQ0ZDMwZlBRTElacEsxSmNWSkJKdkFvNjhURFJXUQ?oc=5",
@@ -5515,12 +5535,12 @@
       "notes": "Sprain",
       "injury_start_date": null,
       "latest_news": {
-        "title": "Jets' Geno Smith injury update doesn't offer up much Week 17 clarity with Cade Klubnik waiting in wings",
-        "source": "ClutchPoints",
+        "title": "Jets’ Geno Smith says Patriots’ low hit that injured his knee ‘has no place in the game’",
+        "source": "Baltimore Sun",
         "published": "2026-12-31",
         "impact": "slightly_negative",
-        "summary": "Geno Smith has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlNXeVMwMHhrUWdtaXd1MkVBMVdWdmUwbHhIc2sxbG1RQ21iQ1NKajdFdy1YemFXb2M4YWFBYzlNVXpxLW55T255eDhSUk10Y1ZwMk04Z0lnVGJ3UUt4dzZ2V1FJeWMzcV96c0dOMExZWmh2ZW1mNXVNSThKSGxOSDZSMjZENVh6eEt1SkNicGdlQ1ZfMHhUYnctYkxKTFVtOTc5MjRtSzFwMG5EM3FhQWF1LXdhUEtTV2ZV?oc=5"
+        "summary": "Geno Smith has an injury note (knee). Monitor practice reports before kickoff.",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3FvdWxDczhaZlZUVE5CNUJyX3NRQk9HRjlBQkdadUtMRGZjc1RpeTllU1BtZEpLelBzcDRONFpXQmdFd2ppbFBMSi1ZTWNpbDV2TW5iS2NBQWo1OWVzV2dVc0dfbnBGR1dmaUxsVl9vLXRFVDlUeDZBbUtRdTNfVWk2OWxSN2Q4RmZSU2FtR2lKWXZGNm8xYXowcnJ4VXF3d1hlcmdXdXpIdXRMRnNHWUxiRHJLWWdVcnZmMzhhN3pPVGs?oc=5"
       },
       "history": [
         {
@@ -5633,14 +5653,6 @@
       "status_note": "Carried over from his last game. This week's official status comes out on Friday (Thursday or Saturday for other game days).",
       "notes": null,
       "injury_start_date": null,
-      "latest_news": {
-        "title": "Will Shipley (abdomen) still out Wednesday",
-        "source": "NBC Sports",
-        "published": "2026-12-31",
-        "impact": "slightly_negative",
-        "summary": "Will Shipley has an injury note (abdomen). Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYldjVUNhcVVHYUZyY3FGLWJFV3ZQTXFVNGNPaGkyWlM1WDNhSVpjVVBhZWZQQzFjNlB6SlprazduaUlET2VJMHBQSFRVNG1vRHFSQ014NllvTmlJbWY2VTU2TVBqdEdyN0tkYXp4SklHM1hacVVONXFMOXR6aHlNYTRYSEROYVczRGVYV0prM1pRal9ZQ0Nrd0d2Rk9KcWZNY0NtMi1HNVRCUQ?oc=5"
-      },
       "history": [
         {
           "date": "2026-12-29",
@@ -5678,7 +5690,7 @@
         "published": "2026-12-30",
         "impact": "slightly_negative",
         "summary": "Chris Boswell has an injury note. Monitor practice reports before kickoff.",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnN2T2hTOTFHMHZtTkhkSzdtVXU4VUxhdlN1UkRvenVmOFR3UkRuYWZRQ0RLQXJfUTVLU05zdHM3RUdVbzB4WEk4X1pXZGotTGpUNTJiQ1FIeE05djFCSy1MMl9EOGt3Qmd6RFBjdl9ub0pLUy1aLW80YlJhWTFLT3d4MXp5b1VXNXdIbXRSMlFOZw?oc=5"
+        "link": "https://sports.yahoo.com/nfl/articles/steelers-injury-recap-chris-boswell-223033998.html"
       },
       "history": [
         {
