@@ -2784,7 +2784,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13402": [
@@ -3060,6 +3060,11 @@
       "date": "2026-12-29",
       "day": "Tue",
       "status": "OUT"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "status": "OUT"
     }
   ],
   "13603": [
@@ -3141,6 +3146,11 @@
       "date": "2026-12-29",
       "day": "Tue",
       "status": "OUT"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "status": "OUT"
     }
   ],
   "4995": [
@@ -3166,7 +3176,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "9482": [
@@ -3212,7 +3222,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "12538": [
@@ -3854,7 +3864,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13557": [
@@ -3964,7 +3974,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "4147": [
@@ -4034,7 +4044,7 @@
       "day": "Fri",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "DOUBTFUL"
     }
   ],
   "9221": [
@@ -4056,6 +4066,8 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
+      "practice_status": "DNP",
+      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4386,7 +4398,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13322": [
@@ -4409,7 +4421,7 @@
       "day": "Fri",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13299": [
@@ -4620,7 +4632,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "LP",
-      "status": "QUESTIONABLE"
+      "status": ""
     }
   ],
   "4602": [
@@ -4639,7 +4651,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "LP",
-      "status": "QUESTIONABLE"
+      "status": ""
     }
   ],
   "11435": [
@@ -4829,6 +4841,20 @@
       "day": "Fri",
       "practice_status": "DNP",
       "status": ""
+    }
+  ],
+  "11201": [
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "8180": [
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "status": "QUESTIONABLE"
     }
   ]
 }
