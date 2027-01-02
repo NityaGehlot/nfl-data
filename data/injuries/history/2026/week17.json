@@ -2698,7 +2698,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13292": [
@@ -2815,7 +2815,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "13415": [
@@ -3014,8 +3014,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -3579,8 +3577,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "LP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -3612,7 +3608,7 @@
       "day": "Fri",
       "practice_status": "DNP",
       "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "4574": [
@@ -3782,7 +3778,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "12477": [
@@ -3813,7 +3809,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "11584": [
@@ -3948,8 +3944,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4066,8 +4060,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4191,7 +4183,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "OUT"
+      "status": "IR"
     }
   ],
   "8146": [
@@ -4419,8 +4411,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "OUT"
     }
   ],
@@ -4470,8 +4460,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4588,8 +4576,6 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
       "status": "QUESTIONABLE"
     }
   ],
@@ -4609,9 +4595,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "practice_status": "DNP",
-      "practice_source": "news",
-      "status": "QUESTIONABLE"
+      "status": "OUT"
     }
   ],
   "1945": [
@@ -4751,7 +4735,7 @@
       "date": "2027-01-01",
       "day": "Fri",
       "practice_status": "DNP",
-      "status": "DOUBTFUL"
+      "status": "OUT"
     }
   ],
   "1479": [
@@ -4820,7 +4804,7 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "status": "QUESTIONABLE"
+      "status": "IR"
     }
   ],
   "12547": [
@@ -4851,6 +4835,13 @@
     }
   ],
   "8180": [
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "status": "QUESTIONABLE"
+    }
+  ],
+  "12510": [
     {
       "date": "2027-01-01",
       "day": "Fri",
